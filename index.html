@@ -388,7 +388,7 @@ function reglagesHTML(){
       `<div>Pour recevoir les rappels, installe l'application gratuite <b>ntfy</b>, abonne-toi à ton sujet, puis écris ce même nom ici :</div>`}
       <input id="ntfy-in" class="search" placeholder="nom du sujet ntfy" value="${esc(sujet)}" autocapitalize="off" autocorrect="off" spellcheck="false">
       <button class="bigbtn" onclick="enregistrerSujet()">Enregistrer</button>
-      ${sujet?'<button class="bigbtn sec" onclick="testNtfy(this)">Envoyer une notification de test</button>':''}
+      ${sujet?'<button class="bigbtn sec" onclick="testNtfy(this)">Tester l’alarme</button>':''}
     </div>`;
 }
 function enregistrerSujet(){
@@ -399,7 +399,7 @@ function enregistrerSujet(){
 }
 async function testNtfy(btn){
   btn.disabled=true;
-  try{await ntfyPost(sujetNtfy(),'Les rappels de séance arriveront comme ceci.',{title:'Test – Mes séances',tags:'movie_camera'});toast('Test envoyé, regarde tes notifications')}
+  try{await ntfyPost(sujetNtfy(),'Les rappels de séance sonneront comme ceci. Touche la notification pour arrêter.',{title:'⏰ Test – Mes séances',tags:'alarm_clock,movie_camera',priority:'5'});toast('Test envoyé, regarde tes notifications')}
   catch(e){alert('Échec de l’envoi : vérifie ta connexion.')}
   btn.disabled=false;
 }
