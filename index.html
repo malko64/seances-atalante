@@ -295,36 +295,116 @@ function lienGoogle(f,s){
     location:"Cinéma l'Atalante, 3-5 quai Amiral Antoine Sala, 64100 Bayonne",details:(s.billetterie?'Billetterie : '+s.billetterie+'\n':'')+f.url,ctz:'Europe/Paris'});
   return 'https://calendar.google.com/calendar/render?'+p;
 }
+/* Rappels par notification ntfy (fonctionne sur Android et iPhone) */
+const LS_NTFY='atalante.ntfy';
+const NTFY_MAX=70*3600e3; // ntfy.sh ne diffère pas un message de plus de 3 jours
+function sujetNtfy(){return localStorage.getItem(LS_NTFY)||''}
+async function ntfyPost(sujet,msg,params={}){
+  const r=await fetch('https://ntfy.sh/'+encodeURIComponent(sujet)+'?'+new URLSearchParams(params),{method:'POST',body:msg});
+  if(!r.ok)throw new Error('ntfy '+r.status);
+}
+function rappelsDe(f,s){
+  const t=dateSeance(s).getTime(), v=s.version?' ('+s.version+')':'';
+  return [
+    {cle:s.id+'|veille',at:Math.floor((t-864e5)/1000),titre:'Demain : '+f.titre,priorite:4,
+     msg:`Séance demain à ${s.heure}${v} au cinéma l'Atalante.`+(s.evenement?' '+s.evenement+'.':''),lien:s.billetterie||f.url},
+    {cle:s.id+'|1h',at:Math.floor((t-36e5)/1000),titre:'Dans 1 h : '+f.titre,priorite:5,
+     msg:`Séance à ${s.heure}${v} — 3-5 quai Amiral Antoine Sala.`,lien:s.billetterie||f.url},
+  ].filter(r=>r.at*1000>Date.now()+60e3);
+}
+async function programmerNtfy(slug,id,btn){
+  const sujet=sujetNtfy(); if(!sujet){allerReglages();return}
+  const f=FILMS[slug],s=trouverSeance(slug,id);
+  btn.disabled=true;btn.textContent='Programmation…';
+  try{
+    const rs=rappelsDe(f,s);
+    for(const r of rs){
+      if(r.at*1000<=Date.now()+NTFY_MAX){
+        await ntfyPost(sujet,r.msg,{at:String(r.at),title:r.titre,priority:String(r.priorite),tags:'movie_camera',click:r.lien});
+        r.envoye=true;
+      }
+    }
+    // les rappels plus lointains seront programmés par le robot GitHub
+    await ntfyPost(sujet+'-choix',JSON.stringify({action:'add',id,rappels:rs}));
+    marquer(slug,id,'ntfy');
+    toast(rs.length?'Rappels programmés ✔':'Séance trop proche pour un rappel');
+  }catch(e){
+    btn.disabled=false;btn.textContent='Réessayer';
+    alert("Impossible de joindre ntfy. Vérifie ta connexion internet puis réessaie.");
+  }
+}
+function allerReglages(){
+  fermerModal();tab='mes';
+  document.querySelectorAll('nav.tabs button').forEach(x=>x.classList.toggle('on',x.dataset.tab==='mes'));
+  if(location.hash)location.hash='';else route();
+  setTimeout(()=>document.getElementById('ntfy-in')?.focus(),300);
+}
 function choisirAlarme(slug,id){
   const f=FILMS[slug], s=trouverSeance(slug,id);if(!s)return;
-  const deja=!!alarmes[id];
+  const deja=alarmes[id];
   const ics='data/ics/'+id+'.ics';
   const veille=new Date(dateSeance(s).getTime()-864e5), h1=new Date(dateSeance(s).getTime()-36e5);
   const f2=d=>d.toLocaleString('fr-FR',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+  const cloche=c=>ICON_BELL.replace('<svg',`<svg width="20" height="20" style="stroke:${c};fill:none;stroke-width:2"`);
+  const sujet=sujetNtfy();
   $('#mbox').innerHTML=`
     <h3>${esc(f.titre)}</h3>
     <div class="sub">${fmtJour(s.date)} à ${s.heure}${s.version?' · '+esc(s.version):''}${s.evenement?' · <b style="color:var(--accent)">'+esc(s.evenement)+'</b>':''}</div>
-    <div class="meta">Deux rappels seront programmés sur ton téléphone :<br>
+    <div class="meta">Deux rappels :<br>
       🔔 la veille — ${f2(veille)}${veille<new Date()?' <i>(déjà passé, ne sonnera pas)</i>':''}<br>🔔 1 h avant — ${f2(h1)}</div>
-    <a class="bigbtn" href="${ics}" onclick="marquer('${slug}','${id}')">${ICON_BELL.replace('<svg','<svg width="20" height="20" style="stroke:#1b1408;fill:none;stroke-width:2"')} Ajouter à mon agenda avec les 2 alarmes</a>
-    ${isAndroid?`<a class="bigbtn sec" href="${lienGoogle(f,s)}" target="_blank" rel="noopener" onclick="marquer('${slug}','${id}')">Ouvrir dans Google Agenda</a>
-      <div class="note">Avec Google Agenda, ajoute toi-même les rappels « 1 jour avant » et « 1 heure avant » dans l'événement (Google n'accepte pas qu'un lien les règle).</div>`:''}
+    ${deja?.via==='ntfy'?'<div class="note" style="color:var(--ok)">✔ Rappels déjà programmés sur ntfy pour cette séance.</div>':''}
+    ${sujet
+      ?(deja?.via==='ntfy'?'':`<button class="bigbtn" onclick="programmerNtfy('${slug}','${id}',this)">${cloche('#1b1408')} Programmer les 2 rappels sur mon téléphone</button>`)
+      :`<button class="bigbtn" onclick="allerReglages()">${cloche('#1b1408')} Activer les rappels (une seule fois)</button>`}
+    ${isAndroid
+      ?`<a class="bigbtn sec" href="${lienGoogle(f,s)}" target="_blank" rel="noopener" onclick="marquer('${slug}','${id}','google')">Ajouter aussi à Google Agenda</a>`
+      :`<a class="bigbtn sec" href="${ics}" onclick="marquer('${slug}','${id}','ics')">${cloche('currentColor')} Ajouter à mon agenda (avec les 2 alertes)</a>`}
     ${s.billetterie?`<a class="bigbtn sec" href="${esc(s.billetterie)}" target="_blank" rel="noopener">${ICON_TICKET.replace('<svg','<svg width="20" height="20" style="stroke:currentColor;fill:none;stroke-width:2"')} Réserver ma place</a>`:''}
     ${deja?`<button class="bigbtn dng" onclick="retirer('${id}')">Retirer de « Mes alarmes »</button>`:''}
     <button class="bigbtn sec" onclick="fermerModal()">Fermer</button>
-    <div class="note">${isIOS?'iPhone : touche « Ajouter » dans la fenêtre Calendrier qui s’ouvre, les 2 alertes sont déjà réglées.':isAndroid?'Android : le fichier s’ouvre avec ton application Agenda (Samsung Agenda, Google Agenda…) ; les 2 rappels sont inclus.':'Le fichier .ics s’ouvre dans ton agenda avec les 2 rappels déjà réglés.'}</div>`;
+    <div class="note">Les rappels arrivent comme des notifications de l'application <b>ntfy</b>.${isAndroid?' Google Agenda ajoute l’événement avec tes rappels habituels de l’agenda.':''}</div>`;
   $('#modal').classList.add('open');
 }
-function marquer(slug,id){
+function marquer(slug,id,via){
   const f=FILMS[slug],s=trouverSeance(slug,id);
-  alarmes[id]={slug,id,titre:f.titre,date:s.date,heure:s.heure,version:s.version,evenement:s.evenement,affiche:f.affiche,billetterie:s.billetterie,quand:dateSeance(s).toISOString()};
+  const avant=alarmes[id]?.via;
+  alarmes[id]={slug,id,titre:f.titre,date:s.date,heure:s.heure,version:s.version,evenement:s.evenement,affiche:f.affiche,billetterie:s.billetterie,quand:dateSeance(s).toISOString(),via:avant==='ntfy'?'ntfy':via};
   sauverAlarmes();
-  setTimeout(()=>{fermerModal();rafraichir();toast('Séance ajoutée à « Mes alarmes »')},400);
+  setTimeout(()=>{fermerModal();rafraichir();if(via!=='ntfy')toast('Séance ajoutée à « Mes alarmes »')},400);
 }
-function retirer(id){
+async function retirer(id){
+  const a=alarmes[id];
   delete alarmes[id];sauverAlarmes();fermerModal();rafraichir();
-  toast("Retirée de la liste (pense à supprimer l'événement de ton agenda)");
+  if(a?.via==='ntfy'&&sujetNtfy()){
+    try{await ntfyPost(sujetNtfy()+'-choix',JSON.stringify({action:'remove',id}))}catch(e){}
+    toast('Retirée. Un rappel des 3 prochains jours peut encore arriver.');
+  }else toast("Retirée de la liste (pense à supprimer l'événement de ton agenda)");
 }
+function reglagesHTML(){
+  const sujet=sujetNtfy();
+  return `<h2>Rappels sur le téléphone</h2>
+    <div class="evt" style="border-color:var(--line)">
+      ${sujet?`<div>✔ Rappels activés avec le sujet ntfy <b>${esc(sujet)}</b></div>`:
+      `<div>Pour recevoir les rappels, installe l'application gratuite <b>ntfy</b>, abonne-toi à ton sujet, puis écris ce même nom ici :</div>`}
+      <input id="ntfy-in" class="search" placeholder="nom du sujet ntfy" value="${esc(sujet)}" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <button class="bigbtn" onclick="enregistrerSujet()">Enregistrer</button>
+      ${sujet?'<button class="bigbtn sec" onclick="testNtfy(this)">Envoyer une notification de test</button>':''}
+    </div>`;
+}
+function enregistrerSujet(){
+  const v=$('#ntfy-in').value.trim().replace(/^https?:\/\/ntfy\.sh\//,'');
+  if(v&&!/^[\w-]{1,64}$/.test(v)){alert('Nom invalide : lettres, chiffres, - et _ seulement.');return}
+  if(v)localStorage.setItem(LS_NTFY,v);else localStorage.removeItem(LS_NTFY);
+  vueMes();toast(v?'Rappels activés ✔':'Rappels désactivés');
+}
+async function testNtfy(btn){
+  btn.disabled=true;
+  try{await ntfyPost(sujetNtfy(),'Les rappels de séance arriveront comme ceci.',{title:'Test – Mes séances',tags:'movie_camera'});toast('Test envoyé, regarde tes notifications')}
+  catch(e){alert('Échec de l’envoi : vérifie ta connexion.')}
+  btn.disabled=false;
+}
+// lien d'activation : …/#ntfy=nom-du-sujet
+(function(){const m=location.hash.match(/^#ntfy=([\w-]{1,64})$/);if(m){localStorage.setItem(LS_NTFY,m[1]);history.replaceState(null,'',location.pathname);setTimeout(()=>toast('Rappels activés ✔'),800)}})();
 function fermerModal(){$('#modal').classList.remove('open')}
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')fermerModal()});
 
@@ -366,9 +446,10 @@ function vueMes(){
         ${a.billetterie&&new Date(a.quand)>now?`<a class="ibtn" href="${esc(a.billetterie)}" target="_blank" rel="noopener" aria-label="Réserver">${ICON_TICKET}</a>`:''}
         ${FILMS[a.slug]&&trouverSeance(a.slug,a.id)&&new Date(a.quand)>now?`<button class="ibtn on" onclick="choisirAlarme('${a.slug}','${a.id}')">${ICON_BELL}</button>`:`<button class="ibtn" onclick="retirer('${a.id}')" aria-label="Retirer">✕</button>`}
       </div></div>`;
-  $('#view').innerHTML=`<h2>Séances programmées</h2>
+  $('#view').innerHTML=`${sujetNtfy()?'':reglagesHTML()}<h2>Séances programmées</h2>
     ${avenir.length?avenir.map(ligne).join(''):'<p class="empty">Aucune alarme pour l’instant.<br>Ouvre un film et touche la cloche 🔔 à côté d’une séance.</p>'}
     ${passees.length?'<h2>Déjà vues</h2>'+passees.map(ligne).join(''):''}
+    ${sujetNtfy()?reglagesHTML():''}
     ${pied()}`;
 }
 

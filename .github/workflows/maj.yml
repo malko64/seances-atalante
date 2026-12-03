@@ -25,6 +25,22 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           APP_URL: https://malko64.github.io/seances-atalante/
         run: python3 scraper/scrape.py
+      - name: Récupérer l'état des rappels
+        uses: actions/cache/restore@v4
+        with:
+          path: .state
+          key: rappels-${{ github.run_id }}
+          restore-keys: rappels-
+      - name: Programmer les rappels de séance
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scraper/rappels.py
+      - name: Garder l'état des rappels
+        if: always() && hashFiles('.state/rappels.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .state
+          key: rappels-${{ github.run_id }}
       - name: Enregistrer les changements
         run: |
           git config user.name "robot-seances"
