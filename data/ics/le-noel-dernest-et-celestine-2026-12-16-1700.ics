@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:le-noel-dernest-et-celestine-2026-12-16-1700@seances-atalante
+DTSTAMP:20261216T160000Z
+DTSTART:20261216T160000Z
+DTEND:20261216T171100Z
+SUMMARY:🎬 Le Noël d’Ernest et Célestine
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Le Noël d’Ernest et Célestine\nde Aurélie Raphaël\nBille
+ tterie : https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=ems
+ x054100036472&ps=EMS0541\nhttps://atalante-cinema.org/film/le-noel-dernes
+ t-et-celestine/
+URL:https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx05410
+ 0036472&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Le Noël d’Ernest et Célestine à 17:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Le Noël d’Ernest et Célestine
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

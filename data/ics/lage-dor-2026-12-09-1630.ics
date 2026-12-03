@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lage-dor-2026-12-09-1630@seances-atalante
+DTSTAMP:20261209T153000Z
+DTSTART:20261209T153000Z
+DTEND:20261209T172300Z
+SUMMARY:🎬 L’Âge d’or
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:L’Âge d’or\nde Bérenger Thouin\nBilletterie : https://ww
+ w.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036321&ps=EM
+ S0541\nhttps://atalante-cinema.org/film/lage-dor/
+URL:https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx05410
+ 0036321&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : L’Âge d’or à 16:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : L’Âge d’or
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

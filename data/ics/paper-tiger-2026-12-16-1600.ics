@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:paper-tiger-2026-12-16-1600@seances-atalante
+DTSTAMP:20261216T150000Z
+DTSTART:20261216T150000Z
+DTEND:20261216T165500Z
+SUMMARY:🎬 Paper Tiger (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Paper Tiger\nde James Gray\nBilletterie : https://www.ticketin
+ gcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036446&ps=EMS0541\nhtt
+ ps://atalante-cinema.org/film/paper-tiger/
+URL:https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx05410
+ 0036446&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Paper Tiger (VOST) à 16:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Paper Tiger (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:les-braves-coward-2026-12-07-1800@seances-atalante
+DTSTAMP:20261207T170000Z
+DTSTART:20261207T170000Z
+DTEND:20261207T190800Z
+SUMMARY:🎬 Les Braves (Coward)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Les Braves (Coward)\nde Lukas Dhont\nBilletterie : https://www
+ .ticketingcine.com/EMS0541/FRU24LR#showsession?id=emsx054100036282&ps=EMS
+ 0541\nhttps://atalante-cinema.org/film/les-braves-coward/
+URL:https://www.ticketingcine.com/EMS0541/FRU24LR#showsession?id=emsx05410
+ 0036282&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Les Braves (Coward) à 18:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Les Braves (Coward)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

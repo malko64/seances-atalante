@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:behemoth-2026-12-22-2030@seances-atalante
+DTSTAMP:20261222T193000Z
+DTSTART:20261222T193000Z
+DTEND:20261222T213700Z
+SUMMARY:🎬 Behemoth! (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Behemoth!\nde Tony Gilroy\nBilletterie : https://www.ticketing
+ cine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036426&ps=EMS0541\nhttp
+ s://atalante-cinema.org/film/behemoth/
+URL:https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx05410
+ 0036426&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Behemoth! (VOST) à 20:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Behemoth! (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

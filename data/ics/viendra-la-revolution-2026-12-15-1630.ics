@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:viendra-la-revolution-2026-12-15-1630@seances-atalante
+DTSTAMP:20261215T153000Z
+DTSTART:20261215T153000Z
+DTEND:20261215T170500Z
+SUMMARY:🎬 Viendra la révolution (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Viendra la révolution\nde Pegah Ahangarani\nBilletterie : htt
+ ps://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx05410003634
+ 2&ps=EMS0541\nhttps://atalante-cinema.org/film/viendra-la-revolution/
+URL:https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx05410
+ 0036342&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Viendra la révolution (VOST) à 16:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Viendra la révolution (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

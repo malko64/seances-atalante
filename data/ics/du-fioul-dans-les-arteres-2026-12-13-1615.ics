@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:du-fioul-dans-les-arteres-2026-12-13-1615@seances-atalante
+DTSTAMP:20261213T151500Z
+DTSTART:20261213T151500Z
+DTEND:20261213T164500Z
+SUMMARY:🎬 Du fioul dans les artères
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Du fioul dans les artères\nde Pierre le Gall\nBilletterie : h
+ ttps://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036
+ 353&ps=EMS0541\nhttps://atalante-cinema.org/film/du-fioul-dans-les-artere
+ s/
+URL:https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx05410
+ 0036353&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Du fioul dans les artères à 16:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Du fioul dans les artères
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

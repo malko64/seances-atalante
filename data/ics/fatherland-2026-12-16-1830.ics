@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fatherland-2026-12-16-1830@seances-atalante
+DTSTAMP:20261216T173000Z
+DTSTART:20261216T173000Z
+DTEND:20261216T185200Z
+SUMMARY:🎬 Fatherland (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Fatherland\nde Paweł Pawlikowski\nBilletterie : https://www.t
+ icketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036455&ps=EMS05
+ 41\nhttps://atalante-cinema.org/film/fatherland/
+URL:https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx05410
+ 0036455&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Fatherland (VOST) à 18:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Fatherland (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

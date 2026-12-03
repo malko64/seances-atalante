@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:la-bola-negra-2-2026-12-16-2015@seances-atalante
+DTSTAMP:20261216T191500Z
+DTSTART:20261216T191500Z
+DTEND:20261216T215500Z
+SUMMARY:🎬 La Bola Negra (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:La Bola Negra\nde Javier Ambrossi\, Javier Calvo\nSéance pré
+ sentée\nBilletterie : https://www.ticketingcine.com/EMS0541/FRI2R5U#show
+ session?id=emsx054100036461&ps=EMS0541\nhttps://atalante-cinema.org/film/
+ la-bola-negra-2/
+URL:https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx05410
+ 0036461&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : La Bola Negra (VOST) à 20:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : La Bola Negra (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

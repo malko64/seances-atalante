@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:il-faut-bruler-maman-2026-12-03-1645@seances-atalante
+DTSTAMP:20261203T154500Z
+DTSTART:20261203T154500Z
+DTEND:20261203T170600Z
+SUMMARY:🎬 Il faut brûler Maman
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Il faut brûler Maman\nde Albert Dupontel\nBilletterie : https
+ ://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036315&
+ ps=EMS0541\nhttps://atalante-cinema.org/film/il-faut-bruler-maman/
+URL:https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx05410
+ 0036315&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Il faut brûler Maman à 16:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Il faut brûler Maman
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

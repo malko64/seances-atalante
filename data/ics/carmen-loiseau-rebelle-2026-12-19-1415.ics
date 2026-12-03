@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:carmen-loiseau-rebelle-2026-12-19-1415@seances-atalante
+DTSTAMP:20261219T131500Z
+DTSTART:20261219T131500Z
+DTEND:20261219T144500Z
+SUMMARY:🎬 Carmen\, l’oiseau rebelle
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Carmen\, l’oiseau rebelle\nde Sébastien Laudenbach\nBillett
+ erie : https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx0
+ 54100036430&ps=EMS0541\nhttps://atalante-cinema.org/film/carmen-loiseau-r
+ ebelle/
+URL:https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx05410
+ 0036430&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Carmen\, l’oiseau rebelle à 14:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Carmen\, l’oiseau rebelle
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

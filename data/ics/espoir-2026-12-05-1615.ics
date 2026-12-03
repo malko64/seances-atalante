@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:espoir-2026-12-05-1615@seances-atalante
+DTSTAMP:20261205T151500Z
+DTSTART:20261205T151500Z
+DTEND:20261205T163200Z
+SUMMARY:🎬 Espoir – Sierra de Teruel (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Espoir – Sierra de Teruel\nde André Malraux\, Boris Peskine
+ \nBilletterie : https://www.ticketingcine.com/EMS0541/FR95ZPU#showsession
+ ?id=emsx054100036273&ps=EMS0541\nhttps://atalante-cinema.org/film/espoir/
+URL:https://www.ticketingcine.com/EMS0541/FR95ZPU#showsession?id=emsx05410
+ 0036273&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Espoir – Sierra de Teruel (VOST) à 16:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Espoir – Sierra de Teruel (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barca-zou-2026-12-10-1900@seances-atalante
+DTSTAMP:20261210T180000Z
+DTSTART:20261210T180000Z
+DTEND:20261210T192600Z
+SUMMARY:🎬 Barça Zou
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Barça Zou\nde Paul Nouhet\nBilletterie : https://www.ticketin
+ gcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036583&ps=EMS0541\nhtt
+ ps://atalante-cinema.org/film/barca-zou/
+URL:https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx05410
+ 0036583&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Barça Zou à 19:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Barça Zou
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

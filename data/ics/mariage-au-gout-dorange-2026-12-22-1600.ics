@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mariage-au-gout-dorange-2026-12-22-1600@seances-atalante
+DTSTAMP:20261222T150000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T165500Z
+SUMMARY:🎬 Mariage au goût d’orange
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Mariage au goût d’orange\nde Christophe Honoré\nBilletteri
+ e : https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx0541
+ 00036483&ps=EMS0541\nhttps://atalante-cinema.org/film/mariage-au-gout-dor
+ ange/
+URL:https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx05410
+ 0036483&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Mariage au goût d’orange à 16:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Mariage au goût d’orange
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

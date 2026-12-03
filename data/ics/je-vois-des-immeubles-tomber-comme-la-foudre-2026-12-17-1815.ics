@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-17-1815@seances-a
+ talante
+DTSTAMP:20261217T171500Z
+DTSTART:20261217T171500Z
+DTEND:20261217T190400Z
+SUMMARY:🎬 Je vois des immeubles tomber comme la foudre (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Je vois des immeubles tomber comme la foudre\nde Clio Barnard\
+ nBilletterie : https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?
+ id=emsx054100036437&ps=EMS0541\nhttps://atalante-cinema.org/film/je-vois-
+ des-immeubles-tomber-comme-la-foudre/
+URL:https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx05410
+ 0036437&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Je vois des immeubles tomber comme la foudre (VOST) 
+ à 18:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Je vois des immeubles tomber comme la foudre (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:les-horizons-disparus-2026-12-10-2045@seances-atalante
+DTSTAMP:20261210T194500Z
+DTSTART:20261210T194500Z
+DTEND:20261210T212500Z
+SUMMARY:🎬 Les Horizons disparus (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Les Horizons disparus\nde Julien Elie\nBilletterie : https://w
+ ww.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036326&ps=E
+ MS0541\nhttps://atalante-cinema.org/film/les-horizons-disparus/
+URL:https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx05410
+ 0036326&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Les Horizons disparus (VOST) à 20:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Les Horizons disparus (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

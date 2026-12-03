@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:congo-boy-2026-12-03-2030@seances-atalante
+DTSTAMP:20261203T193000Z
+DTSTART:20261203T193000Z
+DTEND:20261203T210000Z
+SUMMARY:🎬 Congo Boy (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Congo Boy\nde Rafiki Fariala\nBilletterie : https://www.ticket
+ ingcine.com/EMS0541/FR3CNW1#showsession?id=emsx054100036244&ps=EMS0541\nh
+ ttps://atalante-cinema.org/film/congo-boy/
+URL:https://www.ticketingcine.com/EMS0541/FR3CNW1#showsession?id=emsx05410
+ 0036244&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Congo Boy (VOST) à 20:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Congo Boy (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

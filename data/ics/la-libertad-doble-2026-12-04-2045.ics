@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:la-libertad-doble-2026-12-04-2045@seances-atalante
+DTSTAMP:20261204T194500Z
+DTSTART:20261204T194500Z
+DTEND:20261204T212500Z
+SUMMARY:🎬 La libertad doble (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:La libertad doble\nde Lisandro Alonso\nBilletterie : https://w
+ ww.ticketingcine.com/EMS0541/FRPK28I#showsession?id=emsx054100036247&ps=E
+ MS0541\nhttps://atalante-cinema.org/film/la-libertad-doble/
+URL:https://www.ticketingcine.com/EMS0541/FRPK28I#showsession?id=emsx05410
+ 0036247&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : La libertad doble (VOST) à 20:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : La libertad doble (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

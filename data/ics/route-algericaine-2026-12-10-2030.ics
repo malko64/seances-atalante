@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:route-algericaine-2026-12-10-2030@seances-atalante
+DTSTAMP:20261210T193000Z
+DTSTART:20261210T193000Z
+DTEND:20261210T211800Z
+SUMMARY:🎬 Route Algéricaine (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Route Algéricaine\nde Rabah Ameur-Zaïmeche\nRencontre\nBille
+ tterie : https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=ems
+ x054100036360&ps=EMS0541\nhttps://atalante-cinema.org/film/route-algerica
+ ine/
+URL:https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx05410
+ 0036360&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Route Algéricaine (VOST) à 20:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Route Algéricaine (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

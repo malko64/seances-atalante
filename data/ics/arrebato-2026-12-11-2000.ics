@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arrebato-2026-12-11-2000@seances-atalante
+DTSTAMP:20261211T190000Z
+DTSTART:20261211T190000Z
+DTEND:20261211T205500Z
+SUMMARY:🎬 Arrebato (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Arrebato\nde Iván Zulueta\nRencontre\nBilletterie : https://w
+ ww.ticketingcine.com/EMS0541/FR1D0OJ#showsession?id=emsx054100036363&ps=E
+ MS0541\nhttps://atalante-cinema.org/film/arrebato/
+URL:https://www.ticketingcine.com/EMS0541/FR1D0OJ#showsession?id=emsx05410
+ 0036363&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Arrebato (VOST) à 20:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Arrebato (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

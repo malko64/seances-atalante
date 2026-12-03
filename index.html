@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mes séances – Atalante</title>
+<meta name="theme-color" content="#14110f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Séances">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{
+  --bg:#14110f; --panel:#1f1a17; --panel2:#2a2420; --line:#3a322c;
+  --txt:#f3ece4; --muted:#a89c90; --accent:#e8b04a; --accent2:#c0392b; --ok:#5fb37a;
+  --r:14px; --safe-b:env(safe-area-inset-bottom,0px); --safe-t:env(safe-area-inset-top,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:rgba(20,17,15,.94);backdrop-filter:blur(8px);padding:calc(var(--safe-t) + 10px) 16px 8px;border-bottom:1px solid var(--line)}
+header h1{margin:0;font-size:20px;letter-spacing:.3px}
+header h1 small{color:var(--muted);font-weight:400;font-size:13px;margin-left:6px}
+main{padding:12px 14px calc(90px + var(--safe-b));max-width:1100px;margin:0 auto}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;font-size:14px;white-space:nowrap}
+.chip.on{background:var(--accent);color:#1b1408;border-color:var(--accent);font-weight:600}
+.search{width:100%;margin-top:8px;padding:10px 13px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--txt);font-size:16px}
+h2{font-size:17px;margin:20px 0 10px;color:var(--accent);text-transform:uppercase;letter-spacing:.8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{position:relative;background:none;border:0;padding:0;text-align:left}
+.poster{position:relative;aspect-ratio:2/3;border-radius:10px;overflow:hidden;background:var(--panel2)}
+.poster img{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;right:8px;bottom:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.65);display:grid;place-items:center}
+.play svg{width:16px;height:16px;fill:#fff;margin-left:3px}
+.badge{position:absolute;left:8px;top:8px;background:var(--accent2);color:#fff;font-size:11px;font-weight:700;padding:3px 7px;border-radius:6px;text-transform:uppercase;letter-spacing:.5px}
+.badge.ev{background:var(--accent);color:#1b1408;top:auto;bottom:8px}
+.card .t{font-weight:650;margin-top:7px;line-height:1.25}
+.card .d{color:var(--muted);font-size:13px}
+.card .n{color:var(--muted);font-size:12px;margin-top:2px}
+.empty{color:var(--muted);text-align:center;padding:40px 10px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;background:rgba(31,26,23,.97);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
+nav.tabs button{flex:1;background:none;border:0;padding:9px 0 8px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px}
+nav.tabs button.on{color:var(--accent)}
+nav.tabs svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8}
+nav.tabs .cnt{background:var(--accent2);color:#fff;border-radius:9px;font-size:10px;padding:0 5px;margin-left:2px}
+/* fiche film */
+.sheet{position:fixed;inset:0;z-index:10;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;display:none}
+.sheet.open{display:block}
+.back{position:fixed;top:calc(var(--safe-t) + 10px);left:10px;z-index:11;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.6);display:grid;place-items:center}
+.back svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.2}
+.hero{position:relative;aspect-ratio:16/8;max-height:420px;width:100%;background:var(--panel2) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,var(--bg))}
+.fiche{max-width:820px;margin:-60px auto 0;position:relative;padding:0 16px calc(40px + var(--safe-b))}
+.fiche .top{display:flex;gap:14px;align-items:flex-end}
+.fiche .top img{width:105px;border-radius:9px;box-shadow:0 6px 20px rgba(0,0,0,.5);flex:none}
+.fiche h1{font-size:24px;margin:0 0 4px;line-height:1.15}
+.meta{color:var(--muted);font-size:14px}
+.blk{margin-top:18px}
+.blk h3{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin:0 0 6px}
+.blk p{margin:0 0 10px;white-space:pre-line}
+.dist{background:var(--panel);border-left:3px solid var(--accent);padding:8px 12px;border-radius:6px;font-size:14px;white-space:pre-line}
+.evt{background:var(--panel);border:1px solid var(--accent);border-radius:var(--r);padding:10px 12px;margin-bottom:8px}
+.evt b{color:var(--accent)}
+video,.yt{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;border:0;display:block}
+.jour{border-top:1px solid var(--line);padding:10px 0}
+.jour .dt{font-weight:650;margin-bottom:8px;text-transform:capitalize}
+.seances{display:flex;flex-wrap:wrap;gap:8px}
+.s{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.s .h{padding:7px 10px;font-weight:700;font-variant-numeric:tabular-nums;text-decoration:none;color:var(--txt);display:flex;flex-direction:column;justify-content:center;line-height:1.1}
+.s .h small{font-size:10px;color:var(--muted);font-weight:600}
+.s .h small.e{color:var(--accent)}
+.s .al{border:0;border-left:1px solid var(--line);background:var(--panel2);padding:0 11px;display:grid;place-items:center}
+.s .al svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2}
+.s.set .al{background:var(--accent)}
+.s.set .al svg{stroke:#1b1408}
+.s.past{opacity:.38}
+/* programme */
+.prog-row{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.prog-row .h{font-size:20px;font-weight:750;width:58px;flex:none;font-variant-numeric:tabular-nums}
+.prog-row img{width:46px;aspect-ratio:2/3;object-fit:cover;border-radius:5px;flex:none;background:var(--panel2)}
+.prog-row .i{flex:1;min-width:0}
+.prog-row .i b{display:block;line-height:1.2;cursor:pointer}
+.prog-row .i span{color:var(--muted);font-size:13px}
+.prog-row .i .e{color:var(--accent);font-size:13px}
+.prog-row .btns{display:flex;gap:6px;flex:none}
+.ibtn{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center;text-decoration:none}
+.ibtn svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2}
+.ibtn.on{background:var(--accent);border-color:var(--accent)}
+.ibtn.on svg{stroke:#1b1408}
+/* modales */
+.modal{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.75);display:none;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}
+.modal .box{background:var(--panel);width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:18px 18px calc(18px + var(--safe-b));max-height:90vh;overflow:auto}
+@media(min-width:700px){.modal{align-items:center}.modal .box{border-radius:18px}}
+.modal h3{margin:0 0 4px}
+.modal .sub{color:var(--muted);font-size:14px;margin-bottom:14px}
+.bigbtn{display:flex;align-items:center;gap:10px;justify-content:center;width:100%;padding:13px;border-radius:12px;border:0;background:var(--accent);color:#1b1408;font-weight:700;text-decoration:none;margin-top:10px;font-size:16px}
+.bigbtn.sec{background:var(--panel2);color:var(--txt);border:1px solid var(--line)}
+.bigbtn.dng{background:none;color:#e57368;border:1px solid #5a2b27}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.trailer-box{width:100%;max-width:900px;padding:0 10px}
+.modal.tr{align-items:center}
+.close{position:absolute;top:calc(var(--safe-t) + 12px);right:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:22px}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:30px}
+.toast{position:fixed;left:50%;bottom:calc(80px + var(--safe-b));transform:translateX(-50%);background:var(--ok);color:#06210f;padding:10px 16px;border-radius:10px;font-weight:600;z-index:30;display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Mes séances <small>Atalante · Bayonne</small></h1>
+</header>
+
+<main id="view"></main>
+
+<nav class="tabs">
+  <button data-tab="films" class="on"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>Films</button>
+  <button data-tab="prog"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Programme</button>
+  <button data-tab="mes"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg><span>Mes alarmes<span class="cnt" id="cnt" hidden></span></span></button>
+</nav>
+
+<div class="sheet" id="sheet"></div>
+<div class="modal" id="modal"><div class="box" id="mbox"></div></div>
+<div class="modal tr" id="trailer"><button class="close" aria-label="Fermer">×</button><div class="trailer-box" id="tbox"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const ICON_BELL='<svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>';
+const ICON_TICKET='<svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>';
+const ICON_PLAY='<svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg>';
+const ICON_BACK='<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>';
+
+const LS_ALARMES='atalante.alarmes', LS_VU='atalante.dernierPassage';
+let DATA=null, FILMS={}, tab='films', filtre='tous', recherche='', jourChoisi=null;
+let alarmes=JSON.parse(localStorage.getItem(LS_ALARMES)||'{}');
+const vuAvant=localStorage.getItem(LS_VU); // pour les badges "Nouveau"
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const isAndroid=/Android/i.test(navigator.userAgent);
+
+function dateSeance(s){return new Date(s.date+'T'+s.heure+':00')}
+function estPassee(s){return dateSeance(s)<new Date()}
+function fmtJour(iso,long=true){
+  const d=new Date(iso+'T12:00:00');
+  const auj=new Date();auj.setHours(12,0,0,0);
+  const diff=Math.round((d-auj)/864e5);
+  const txt=d.toLocaleDateString('fr-FR',long?{weekday:'long',day:'numeric',month:'long'}:{weekday:'short',day:'numeric'});
+  if(diff===0)return long?"Aujourd'hui · "+txt:"Auj.";
+  if(diff===1)return long?'Demain · '+txt:'Demain';
+  return txt;
+}
+function prochaine(f){return f.seances.find(s=>!estPassee(s))}
+function estNouveau(f){return vuAvant && f.ajoute>vuAvant}
+function sauverAlarmes(){localStorage.setItem(LS_ALARMES,JSON.stringify(alarmes));majCompteur()}
+function majCompteur(){
+  const n=Object.values(alarmes).filter(a=>new Date(a.quand)>new Date()).length;
+  const c=$('#cnt');c.hidden=!n;c.textContent=n;
+}
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)}
+
+async function charger(){
+  try{
+    const r=await fetch('data/films.json?'+Date.now(),{cache:'no-store'});
+    DATA=await r.json();
+  }catch(e){$('#view').innerHTML='<p class="empty">Impossible de charger les films. Vérifie ta connexion.</p>';return}
+  FILMS=Object.fromEntries(DATA.films.map(f=>[f.slug,f]));
+  majCompteur();
+  route();
+  // on mémorise la visite après un court délai, pour que les badges restent visibles cette fois-ci
+  setTimeout(()=>localStorage.setItem(LS_VU,DATA.misAJour),4000);
+}
+
+/* ---------- Films ---------- */
+function carte(f){
+  const p=prochaine(f);
+  const ev=f.seances.some(s=>s.evenement&&!estPassee(s));
+  return `<div class="card">
+    <div class="poster" onclick="ouvrirFilm('${f.slug}')">
+      ${f.affiche?`<img src="${esc(f.affiche)}" alt="" loading="lazy">`:''}
+      ${estNouveau(f)?'<span class="badge">Nouveau</span>':''}
+      ${ev?'<span class="badge ev">Événement</span>':''}
+      ${f.bandeAnnonce?`<button class="play" aria-label="Bande-annonce" onclick="event.stopPropagation();bandeAnnonce('${f.slug}')">${ICON_PLAY}</button>`:''}
+    </div>
+    <div onclick="ouvrirFilm('${f.slug}')">
+      <div class="t">${esc(f.titre)}</div>
+      ${f.realisateur?`<div class="d">de ${esc(f.realisateur)}</div>`:''}
+      <div class="n">${p?'Prochaine : '+fmtJour(p.date,false)+' '+p.heure:'Plus de séance prévue'}</div>
+    </div>
+  </div>`;
+}
+function vueFilms(){
+  const chips=[['tous','Tous'],...(DATA.films.some(estNouveau)?[['nouveau','Nouveautés']]:[]),
+    ...DATA.categories.filter(c=>DATA.films.some(f=>f.categories.includes(c.id))).map(c=>[c.id,c.nom])];
+  if(!chips.some(c=>c[0]===filtre))filtre='tous';
+  const q=recherche.trim().toLowerCase();
+  let films=DATA.films.filter(f=>{
+    if(filtre==='nouveau'&&!estNouveau(f))return false;
+    if(!['tous','nouveau'].includes(filtre)&&!f.categories.includes(filtre))return false;
+    if(q&&!(f.titre+' '+f.realisateur+' '+f.acteurs+' '+f.pays).toLowerCase().includes(q))return false;
+    return true;
+  });
+  let corps='';
+  if(filtre==='tous'||filtre==='nouveau'){
+    const sections=[...new Set(films.map(f=>f.section))];
+    corps=sections.map(s=>`<h2>${esc(s)}</h2><div class="grid">${films.filter(f=>f.section===s).map(carte).join('')}</div>`).join('');
+  }else{
+    corps=`<h2>${esc(chips.find(c=>c[0]===filtre)?.[1]||'')}</h2><div class="grid">${films.map(carte).join('')}</div>`;
+  }
+  if(!films.length)corps=`<p class="empty">${filtre==='nouveau'?'Aucun nouveau film depuis ta dernière visite.':'Aucun film.'}</p>`;
+  $('#view').innerHTML=`
+    <div class="chips">${chips.map(([id,n])=>`<button class="chip ${filtre===id?'on':''}" onclick="filtre='${id}';vueFilms()">${esc(n)}</button>`).join('')}</div>
+    <input class="search" type="search" placeholder="Rechercher un film, un réalisateur…" value="${esc(recherche)}" oninput="recherche=this.value;clearTimeout(window._q);window._q=setTimeout(()=>{vueFilms();const i=$('.search');i.focus();i.setSelectionRange(i.value.length,i.value.length)},250)">
+    ${corps}
+    ${pied()}`;
+}
+function pied(){
+  const d=new Date(DATA.misAJour);
+  return `<footer>Application personnelle non officielle · programme lu sur <a href="${DATA.source}" target="_blank" rel="noopener">atalante-cinema.org</a><br>Dernière mise à jour : ${d.toLocaleString('fr-FR',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}</footer>`;
+}
+
+/* ---------- Fiche film ---------- */
+function boutonSeance(f,s){
+  const set=!!alarmes[s.id], past=estPassee(s);
+  return `<div class="s ${set?'set':''} ${past?'past':''}">
+    ${s.billetterie&&!past?`<a class="h" href="${esc(s.billetterie)}" target="_blank" rel="noopener" title="Réserver">`:'<span class="h">'}
+      ${s.heure}${s.version?`<small>${esc(s.version)}</small>`:''}${s.evenement?`<small class="e">${esc(s.evenement)}</small>`:''}
+    ${s.billetterie&&!past?'</a>':'</span>'}
+    ${past?'':`<button class="al" aria-label="Programmer une alarme" onclick="choisirAlarme('${f.slug}','${s.id}')">${ICON_BELL}</button>`}
+  </div>`;
+}
+function ouvrirFilm(slug){location.hash='#/film/'+slug}
+function afficherFilm(slug){
+  const f=FILMS[slug];
+  if(!f){location.hash='';return}
+  const jours={};
+  f.seances.forEach(s=>(jours[s.date]=jours[s.date]||[]).push(s));
+  const futurs=Object.entries(jours).filter(([d,ss])=>ss.some(s=>!estPassee(s)));
+  const meta=[f.pays&&f.pays.charAt(0)+f.pays.slice(1).toLowerCase(),f.annee,f.duree].filter(Boolean).join(' · ');
+  let ba='';
+  if(f.bandeAnnonce?.type==='mp4')ba=`<video controls preload="none" playsinline poster="${esc(f.image||'')}" src="${esc(f.bandeAnnonce.url)}"></video>`;
+  else if(f.bandeAnnonce?.type==='youtube')ba=`<iframe class="yt" src="https://www.youtube-nocookie.com/embed/${esc(f.bandeAnnonce.id)}" allow="fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>`;
+  const sh=$('#sheet');
+  const garde=sh.classList.contains('open')&&sh.dataset.slug===slug?sh.scrollTop:0;
+  sh.dataset.slug=slug;
+  sh.innerHTML=`
+    <button class="back" onclick="history.length>1?history.back():location.hash=''" aria-label="Retour">${ICON_BACK}</button>
+    <div class="hero" style="background-image:url('${esc(f.image||f.affiche||'')}')"></div>
+    <div class="fiche">
+      <div class="top">
+        ${f.affiche?`<img src="${esc(f.affiche)}" alt="">`:''}
+        <div><h1>${esc(f.titre)}</h1>
+          <div class="meta">${f.realisateur?'de <b>'+esc(f.realisateur)+'</b><br>':''}${esc(meta)}</div></div>
+      </div>
+      ${f.acteurs?`<div class="blk meta">avec ${esc(f.acteurs)}</div>`:''}
+      ${f.distinctions?`<div class="blk dist">🏆 ${esc(f.distinctions)}</div>`:''}
+      <div class="blk"><h3>Séances</h3>
+        <div class="note" style="margin:0 0 8px">Touche une heure pour réserver, la cloche pour programmer les alarmes.</div>
+        ${futurs.length?futurs.map(([d,ss])=>`<div class="jour"><div class="dt">${fmtJour(d)}</div><div class="seances">${ss.map(s=>boutonSeance(f,s)).join('')}</div></div>`).join(''):'<p class="meta">Aucune séance à venir pour le moment.</p>'}
+      </div>
+      ${(f.evenements||[]).length?`<div class="blk"><h3>Événements</h3>${f.evenements.map(e=>`<div class="evt"><b>${esc(e.titre)}</b> · ${esc(e.quand)}<br><span class="meta">${esc(e.texte)}</span></div>`).join('')}</div>`:''}
+      ${f.synopsis?`<div class="blk"><h3>Synopsis</h3><p>${esc(f.synopsis)}</p></div>`:''}
+      ${f.avis?`<div class="blk"><h3>L'avis de l'Atalante</h3><p>${esc(f.avis)}</p></div>`:''}
+      ${ba?`<div class="blk"><h3>Bande-annonce</h3>${ba}</div>`:''}
+      <div class="blk"><a href="${esc(f.url)}" target="_blank" rel="noopener">Voir la fiche sur le site du cinéma ↗</a></div>
+    </div>`;
+  sh.classList.add('open');sh.scrollTop=garde;
+  document.body.style.overflow='hidden';
+}
+function fermerFilm(){const sh=$('#sheet');sh.classList.remove('open');sh.innerHTML='';document.body.style.overflow=''}
+
+/* ---------- Bande-annonce ---------- */
+function bandeAnnonce(slug){
+  const b=FILMS[slug].bandeAnnonce;if(!b)return;
+  $('#tbox').innerHTML=b.type==='mp4'
+    ?`<video controls autoplay playsinline src="${esc(b.url)}"></video>`
+    :`<iframe class="yt" src="https://www.youtube-nocookie.com/embed/${esc(b.id)}?autoplay=1" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>`;
+  $('#trailer').classList.add('open');
+}
+function fermerBA(){$('#trailer').classList.remove('open');$('#tbox').innerHTML=''}
+$('#trailer').addEventListener('click',e=>{if(e.target.id==='trailer'||e.target.classList.contains('close'))fermerBA()});
+
+/* ---------- Alarmes ---------- */
+function trouverSeance(slug,id){return FILMS[slug]?.seances.find(s=>s.id===id)}
+function lienGoogle(f,s){
+  const d=dateSeance(s), mins=(parseInt(f.duree)||2)*60+(parseInt((f.duree||'').split('h')[1])||0);
+  const fin=new Date(d.getTime()+mins*6e4);
+  const z=x=>x.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+  const p=new URLSearchParams({action:'TEMPLATE',text:'🎬 '+f.titre+(s.version?' ('+s.version+')':''),dates:z(d)+'/'+z(fin),
+    location:"Cinéma l'Atalante, 3-5 quai Amiral Antoine Sala, 64100 Bayonne",details:(s.billetterie?'Billetterie : '+s.billetterie+'\n':'')+f.url,ctz:'Europe/Paris'});
+  return 'https://calendar.google.com/calendar/render?'+p;
+}
+function choisirAlarme(slug,id){
+  const f=FILMS[slug], s=trouverSeance(slug,id);if(!s)return;
+  const deja=!!alarmes[id];
+  const ics='data/ics/'+id+'.ics';
+  const veille=new Date(dateSeance(s).getTime()-864e5), h1=new Date(dateSeance(s).getTime()-36e5);
+  const f2=d=>d.toLocaleString('fr-FR',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+  $('#mbox').innerHTML=`
+    <h3>${esc(f.titre)}</h3>
+    <div class="sub">${fmtJour(s.date)} à ${s.heure}${s.version?' · '+esc(s.version):''}${s.evenement?' · <b style="color:var(--accent)">'+esc(s.evenement)+'</b>':''}</div>
+    <div class="meta">Deux rappels seront programmés sur ton téléphone :<br>
+      🔔 la veille — ${f2(veille)}${veille<new Date()?' <i>(déjà passé, ne sonnera pas)</i>':''}<br>🔔 1 h avant — ${f2(h1)}</div>
+    <a class="bigbtn" href="${ics}" onclick="marquer('${slug}','${id}')">${ICON_BELL.replace('<svg','<svg width="20" height="20" style="stroke:#1b1408;fill:none;stroke-width:2"')} Ajouter à mon agenda avec les 2 alarmes</a>
+    ${isAndroid?`<a class="bigbtn sec" href="${lienGoogle(f,s)}" target="_blank" rel="noopener" onclick="marquer('${slug}','${id}')">Ouvrir dans Google Agenda</a>
+      <div class="note">Avec Google Agenda, ajoute toi-même les rappels « 1 jour avant » et « 1 heure avant » dans l'événement (Google n'accepte pas qu'un lien les règle).</div>`:''}
+    ${s.billetterie?`<a class="bigbtn sec" href="${esc(s.billetterie)}" target="_blank" rel="noopener">${ICON_TICKET.replace('<svg','<svg width="20" height="20" style="stroke:currentColor;fill:none;stroke-width:2"')} Réserver ma place</a>`:''}
+    ${deja?`<button class="bigbtn dng" onclick="retirer('${id}')">Retirer de « Mes alarmes »</button>`:''}
+    <button class="bigbtn sec" onclick="fermerModal()">Fermer</button>
+    <div class="note">${isIOS?'iPhone : touche « Ajouter » dans la fenêtre Calendrier qui s’ouvre, les 2 alertes sont déjà réglées.':isAndroid?'Android : le fichier s’ouvre avec ton application Agenda (Samsung Agenda, Google Agenda…) ; les 2 rappels sont inclus.':'Le fichier .ics s’ouvre dans ton agenda avec les 2 rappels déjà réglés.'}</div>`;
+  $('#modal').classList.add('open');
+}
+function marquer(slug,id){
+  const f=FILMS[slug],s=trouverSeance(slug,id);
+  alarmes[id]={slug,id,titre:f.titre,date:s.date,heure:s.heure,version:s.version,evenement:s.evenement,affiche:f.affiche,billetterie:s.billetterie,quand:dateSeance(s).toISOString()};
+  sauverAlarmes();
+  setTimeout(()=>{fermerModal();rafraichir();toast('Séance ajoutée à « Mes alarmes »')},400);
+}
+function retirer(id){
+  delete alarmes[id];sauverAlarmes();fermerModal();rafraichir();
+  toast("Retirée de la liste (pense à supprimer l'événement de ton agenda)");
+}
+function fermerModal(){$('#modal').classList.remove('open')}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')fermerModal()});
+
+/* ---------- Programme par jour ---------- */
+function vueProg(){
+  const toutes=DATA.films.flatMap(f=>f.seances.filter(s=>!estPassee(s)).map(s=>({f,s})));
+  const jours=[...new Set(toutes.map(x=>x.s.date))].sort();
+  if(!jours.length){$('#view').innerHTML='<p class="empty">Aucune séance à venir.</p>'+pied();return}
+  if(!jours.includes(jourChoisi))jourChoisi=jours[0];
+  const liste=toutes.filter(x=>x.s.date===jourChoisi).sort((a,b)=>a.s.heure.localeCompare(b.s.heure));
+  $('#view').innerHTML=`
+    <div class="chips">${jours.map(d=>`<button class="chip ${d===jourChoisi?'on':''}" onclick="jourChoisi='${d}';vueProg()">${fmtJour(d,false)}</button>`).join('')}</div>
+    <h2>${fmtJour(jourChoisi)}</h2>
+    ${liste.map(({f,s})=>`<div class="prog-row">
+      <div class="h">${s.heure}</div>
+      <img src="${esc(f.affiche||'')}" alt="" loading="lazy" onclick="ouvrirFilm('${f.slug}')">
+      <div class="i"><b onclick="ouvrirFilm('${f.slug}')">${esc(f.titre)}</b>
+        <span>${[f.duree,s.version].filter(Boolean).join(' · ')}</span>
+        ${s.evenement?`<div class="e">★ ${esc(s.evenement)}</div>`:''}</div>
+      <div class="btns">
+        ${s.billetterie?`<a class="ibtn" href="${esc(s.billetterie)}" target="_blank" rel="noopener" aria-label="Réserver">${ICON_TICKET}</a>`:''}
+        <button class="ibtn ${alarmes[s.id]?'on':''}" aria-label="Alarme" onclick="choisirAlarme('${f.slug}','${s.id}')">${ICON_BELL}</button>
+      </div></div>`).join('')}
+    ${pied()}`;
+}
+
+/* ---------- Mes alarmes ---------- */
+function vueMes(){
+  const now=new Date();
+  const liste=Object.values(alarmes).sort((a,b)=>a.quand.localeCompare(b.quand));
+  const avenir=liste.filter(a=>new Date(a.quand)>now), passees=liste.filter(a=>new Date(a.quand)<=now).reverse().slice(0,10);
+  const ligne=a=>`<div class="prog-row" style="${new Date(a.quand)<=now?'opacity:.45':''}">
+      <img src="${esc(a.affiche||'')}" alt="" onclick="${FILMS[a.slug]?`ouvrirFilm('${a.slug}')`:''}">
+      <div class="i"><b onclick="${FILMS[a.slug]?`ouvrirFilm('${a.slug}')`:''}">${esc(a.titre)}</b>
+        <span>${fmtJour(a.date)} à ${a.heure}${a.version?' · '+esc(a.version):''}</span>
+        ${a.evenement?`<div class="e">★ ${esc(a.evenement)}</div>`:''}
+        ${FILMS[a.slug]&&!trouverSeance(a.slug,a.id)&&new Date(a.quand)>now?'<div class="e" style="color:#e57368">⚠ Cette séance n’apparaît plus sur le site : vérifie l’horaire.</div>':''}</div>
+      <div class="btns">
+        ${a.billetterie&&new Date(a.quand)>now?`<a class="ibtn" href="${esc(a.billetterie)}" target="_blank" rel="noopener" aria-label="Réserver">${ICON_TICKET}</a>`:''}
+        ${FILMS[a.slug]&&trouverSeance(a.slug,a.id)&&new Date(a.quand)>now?`<button class="ibtn on" onclick="choisirAlarme('${a.slug}','${a.id}')">${ICON_BELL}</button>`:`<button class="ibtn" onclick="retirer('${a.id}')" aria-label="Retirer">✕</button>`}
+      </div></div>`;
+  $('#view').innerHTML=`<h2>Séances programmées</h2>
+    ${avenir.length?avenir.map(ligne).join(''):'<p class="empty">Aucune alarme pour l’instant.<br>Ouvre un film et touche la cloche 🔔 à côté d’une séance.</p>'}
+    ${passees.length?'<h2>Déjà vues</h2>'+passees.map(ligne).join(''):''}
+    ${pied()}`;
+}
+
+/* ---------- Navigation ---------- */
+function rafraichir(){
+  const m=location.hash.match(/^#\/film\/(.+)$/);
+  if(m)afficherFilm(decodeURIComponent(m[1]));
+  ({films:vueFilms,prog:vueProg,mes:vueMes})[tab]();
+}
+function route(){
+  const m=location.hash.match(/^#\/film\/(.+)$/);
+  if(m){afficherFilm(decodeURIComponent(m[1]));}
+  else{fermerFilm();}
+  ({films:vueFilms,prog:vueProg,mes:vueMes})[tab]();
+}
+window.addEventListener('hashchange',route);
+document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  tab=b.dataset.tab;
+  document.querySelectorAll('nav.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  if(location.hash)location.hash='';else route();
+  window.scrollTo(0,0);
+}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){fermerBA();fermerModal();if(location.hash)history.back()}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&DATA)charger()});
+charger();
+</script>
+</body>
+</html>
