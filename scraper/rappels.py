@@ -30,8 +30,8 @@ def lire_choix(since):
 
 def programmer(r):
     q = urllib.parse.urlencode({
-        "at": str(int(r["at"])), "title": r["titre"], "priority": str(r.get("priorite", 4)),
-        "tags": "movie_camera", **({"click": r["lien"]} if r.get("lien") else {}),
+        "at": str(int(r["at"])), "title": r["titre"], "priority": "5",  # max : sonnerie insistante (alarme)
+        "tags": "alarm_clock,movie_camera", **({"click": r["lien"]} if r.get("lien") else {}),
     })
     req = urllib.request.Request(f"https://ntfy.sh/{TOPIC}?{q}", data=r["msg"].encode(), method="POST")
     urllib.request.urlopen(req, timeout=30).read()

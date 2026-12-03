@@ -306,9 +306,9 @@ async function ntfyPost(sujet,msg,params={}){
 function rappelsDe(f,s){
   const t=dateSeance(s).getTime(), v=s.version?' ('+s.version+')':'';
   return [
-    {cle:s.id+'|veille',at:Math.floor((t-864e5)/1000),titre:'Demain : '+f.titre,priorite:4,
+    {cle:s.id+'|veille',at:Math.floor((t-864e5)/1000),titre:'⏰ Demain : '+f.titre,priorite:5,
      msg:`Séance demain à ${s.heure}${v} au cinéma l'Atalante.`+(s.evenement?' '+s.evenement+'.':''),lien:s.billetterie||f.url},
-    {cle:s.id+'|1h',at:Math.floor((t-36e5)/1000),titre:'Dans 1 h : '+f.titre,priorite:5,
+    {cle:s.id+'|1h',at:Math.floor((t-36e5)/1000),titre:'⏰ Dans 1 h : '+f.titre,priorite:5,
      msg:`Séance à ${s.heure}${v} — 3-5 quai Amiral Antoine Sala.`,lien:s.billetterie||f.url},
   ].filter(r=>r.at*1000>Date.now()+60e3);
 }
@@ -320,7 +320,7 @@ async function programmerNtfy(slug,id,btn){
     const rs=rappelsDe(f,s);
     for(const r of rs){
       if(r.at*1000<=Date.now()+NTFY_MAX){
-        await ntfyPost(sujet,r.msg,{at:String(r.at),title:r.titre,priority:String(r.priorite),tags:'movie_camera',click:r.lien});
+        await ntfyPost(sujet,r.msg,{at:String(r.at),title:r.titre,priority:String(r.priorite),tags:'alarm_clock,movie_camera',click:r.lien});
         r.envoye=true;
       }
     }
