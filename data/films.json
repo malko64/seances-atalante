@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-03T19:59:09+00:00",
+ "misAJour": "2026-12-04T10:38:32+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -48,16 +48,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-03",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036287&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-03-1830"
-    },
     {
      "date": "2026-12-04",
      "heure": "16:30",
@@ -324,35 +314,8 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654e90a938a2a648cacbedde8a5898c6.mp4"
    },
-   "evenements": [
-    {
-     "titre": "Ciné-bébé",
-     "texte": "Séance ouverte à tous, conçue pour les parents et leurs nouveau-nés",
-     "quand": "jeudi 3 décembre 14:30",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036232&ps=EMS0541"
-    }
-   ],
+   "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-03",
-     "heure": "14:30",
-     "version": "",
-     "info": "",
-     "evenement": "Ciné-bébé",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036232&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-03-1430"
-    },
-    {
-     "date": "2026-12-03",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036233&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-03-1845"
-    },
     {
      "date": "2026-12-04",
      "heure": "14:00",
@@ -602,16 +565,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-03",
-     "heure": "15:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036260&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-03-1500"
-    },
-    {
      "date": "2026-12-04",
      "heure": "17:30",
      "version": "VOST",
@@ -860,26 +813,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-03",
-     "heure": "14:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036301&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-03-1445"
-    },
-    {
-     "date": "2026-12-03",
-     "heure": "20:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036302&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-03-2015"
-    },
-    {
      "date": "2026-12-04",
      "heure": "14:30",
      "version": "",
@@ -1085,25 +1018,8 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776548ada938a4d475b89ddbcca14498c6.mp4"
    },
-   "evenements": [
-    {
-     "titre": "Séance présentée",
-     "texte": "par Costis Filippou, de l'équipe du cinéma",
-     "quand": "jeudi 3 décembre 20:00",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036284&ps=EMS0541"
-    }
-   ],
+   "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-03",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": "Séance présentée",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036284&ps=EMS0541",
-     "passee": true,
-     "id": "les-horizons-disparus-2026-12-03-2000"
-    },
     {
      "date": "2026-12-05",
      "heure": "18:45",
@@ -1281,16 +1197,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-03",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036315&ps=EMS0541",
-     "passee": true,
-     "id": "il-faut-bruler-maman-2026-12-03-1645"
-    },
-    {
      "date": "2026-12-04",
      "heure": "19:00",
      "version": "",
@@ -1398,16 +1304,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-03",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR3CNW1#showsession?id=emsx054100036244&ps=EMS0541",
-     "passee": true,
-     "id": "congo-boy-2026-12-03-2030"
-    },
     {
      "date": "2026-12-05",
      "heure": "16:45",
@@ -1573,16 +1469,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-03",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRC8QWG#showsession?id=emsx054100036245&ps=EMS0541",
-     "passee": true,
-     "id": "gabin-2026-12-03-1630"
-    },
-    {
      "date": "2026-12-04",
      "heure": "16:45",
      "version": "",
@@ -1629,18 +1515,7 @@
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656aa4a9388dea70b78bd7ec8f6698c6.mp4"
    },
    "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-03",
-     "heure": "17:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRU22DQ#showsession?id=emsx054100036486&ps=EMS0541",
-     "passee": true,
-     "id": "fini-de-rire-lhumour-politique-au-garde-a-vous-2026-12-03-1745"
-    }
-   ],
+   "seances": [],
    "titre": "Fini de rire ! L’humour politique au garde-à-vous ?",
    "section": "A l'affiche en ce moment",
    "categories": [
