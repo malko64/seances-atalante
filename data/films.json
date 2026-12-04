@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-04T10:38:32+00:00",
+ "misAJour": "2026-12-04T20:44:46+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036288&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-04-1630"
     },
     {
@@ -323,7 +323,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036270&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-04-1400"
     },
     {
@@ -571,7 +571,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036262&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-04-1730"
     },
     {
@@ -819,7 +819,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036303&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-04-1430"
     },
     {
@@ -829,7 +829,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036304&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-04-1815"
     },
     {
@@ -1125,7 +1125,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRU24LR#showsession?id=emsx054100036249&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-braves-coward-2026-12-04-1415"
     },
     {
@@ -1203,7 +1203,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036248&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "il-faut-bruler-maman-2026-12-04-1900"
     },
     {
@@ -1369,7 +1369,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPK28I#showsession?id=emsx054100036247&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-libertad-doble-2026-12-04-2045"
     },
     {
@@ -1427,7 +1427,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR9AKWK#showsession?id=emsx054100036275&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "hope-2026-12-04-2000"
     },
     {
@@ -1475,7 +1475,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRC8QWG#showsession?id=emsx054100036246&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "gabin-2026-12-04-1645"
     },
     {
@@ -1588,7 +1588,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR95ZPU#showsession?id=emsx054100036272&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "espoir-2026-12-04-1600"
     },
     {
@@ -1650,7 +1650,7 @@
      "info": "",
      "evenement": "Soirée adhérents",
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036314&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-04-2015"
     },
     {
