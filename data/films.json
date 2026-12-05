@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-05T02:54:14+00:00",
+ "misAJour": "2026-12-05T20:24:13+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036289&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-05-1400"
     },
     {
@@ -65,7 +65,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036290&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-05-2100"
     },
     {
@@ -313,7 +313,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036234&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-05-2045"
     },
     {
@@ -551,7 +551,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036263&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-05-1345"
     },
     {
@@ -561,7 +561,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036264&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-05-2030"
     },
     {
@@ -789,7 +789,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036305&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-05-1900"
     },
     {
@@ -977,7 +977,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036240&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-horizons-disparus-2026-12-05-1845"
     },
     {
@@ -1075,7 +1075,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRU24LR#showsession?id=emsx054100036281&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-braves-coward-2026-12-05-1800"
     },
     {
@@ -1143,7 +1143,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036313&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "il-faut-bruler-maman-2026-12-05-1715"
     },
     {
@@ -1241,7 +1241,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR3CNW1#showsession?id=emsx054100036250&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "congo-boy-2026-12-05-1645"
     },
     {
@@ -1488,7 +1488,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR95ZPU#showsession?id=emsx054100036273&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "espoir-2026-12-05-1615"
     }
    ],
@@ -1702,7 +1702,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036251&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "si-tu-tends-loreille-2026-12-05-1415"
     },
     {
@@ -1781,7 +1781,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRILX2C#showsession?id=emsx054100036312&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-merveilleux-hiver-de-tom-le-chat-2026-12-05-1545"
     },
     {
