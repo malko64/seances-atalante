@@ -67,8 +67,9 @@ nav.tabs .cnt{background:var(--accent2);color:#fff;border-radius:9px;font-size:1
 .evt{background:var(--panel);border:1px solid var(--accent);border-radius:var(--r);padding:10px 12px;margin-bottom:8px}
 .evt b{color:var(--accent)}
 video,.yt{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;border:0;display:block}
-.jour{border-top:1px solid var(--line);padding:10px 0}
-.jour .dt{font-weight:650;margin-bottom:8px;text-transform:capitalize}
+.jour{border-top:1px solid var(--line);padding:8px 0;display:flex;align-items:center;gap:10px}
+.jour .dt{font-weight:650;flex:0 0 90px;font-size:14px;line-height:1.15;text-transform:capitalize}
+.jour .seances{flex:1}
 .seances{display:flex;flex-wrap:wrap;gap:8px}
 .s{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
 .s .h{padding:7px 10px;font-weight:700;font-variant-numeric:tabular-nums;text-decoration:none;color:var(--txt);display:flex;flex-direction:column;justify-content:center;line-height:1.1}
@@ -146,6 +147,13 @@ const isAndroid=/Android/i.test(navigator.userAgent);
 
 function dateSeance(s){return new Date(s.date+'T'+s.heure+':00')}
 function estPassee(s){return dateSeance(s)<new Date()}
+function jourCourt(iso){
+  const d=new Date(iso+'T12:00:00'),auj=new Date();auj.setHours(12,0,0,0);
+  const diff=Math.round((d-auj)/864e5);
+  if(diff===0)return "Aujourd'hui";
+  if(diff===1)return 'Demain';
+  return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'});
+}
 function fmtJour(iso,long=true){
   const d=new Date(iso+'T12:00:00');
   const auj=new Date();auj.setHours(12,0,0,0);
@@ -263,7 +271,7 @@ function afficherFilm(slug){
       ${f.avis?`<div class="blk"><h3>L'avis de l'Atalante</h3><p>${esc(f.avis)}</p></div>`:''}
       <div class="blk"><h3>Séances</h3>
         <div class="note" style="margin:0 0 8px">Touche une heure pour réserver, la cloche pour programmer les alarmes.</div>
-        ${futurs.length?futurs.map(([d,ss])=>`<div class="jour"><div class="dt">${fmtJour(d)}</div><div class="seances">${ss.map(s=>boutonSeance(f,s)).join('')}</div></div>`).join(''):'<p class="meta">Aucune séance à venir pour le moment.</p>'}
+        ${futurs.length?futurs.map(([d,ss])=>`<div class="jour"><div class="dt">${jourCourt(d)}</div><div class="seances">${ss.map(s=>boutonSeance(f,s)).join('')}</div></div>`).join(''):'<p class="meta">Aucune séance à venir pour le moment.</p>'}
       </div>
       ${(f.evenements||[]).length?`<div class="blk"><h3>Événements</h3>${f.evenements.map(e=>`<div class="evt"><b>${esc(e.titre)}</b> · ${esc(e.quand)}<br><span class="meta">${esc(e.texte)}</span></div>`).join('')}</div>`:''}
       ${ba?`<div class="blk"><h3>Bande-annonce</h3>${ba}</div>`:''}
