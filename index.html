@@ -68,7 +68,8 @@ nav.tabs .cnt{background:var(--accent2);color:#fff;border-radius:9px;font-size:1
 .evt b{color:var(--accent)}
 video,.yt{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;border:0;display:block}
 .jour{border-top:1px solid var(--line);padding:8px 0;display:flex;align-items:center;gap:10px}
-.jour .dt{font-weight:650;flex:0 0 90px;font-size:14px;line-height:1.15;text-transform:capitalize}
+.jour .dt{font-weight:650;flex:0 0 90px;font-size:14px;line-height:1.15;white-space:nowrap}
+.jour .dt::first-letter{text-transform:uppercase}
 .jour .seances{flex:1}
 .seances{display:flex;flex-wrap:wrap;gap:8px}
 .s{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
@@ -100,7 +101,7 @@ video,.yt{width:100%;aspect-ratio:16/9;border-radius:10px;background:#000;border
 @media(min-width:700px){.modal{align-items:center}.modal .box{border-radius:18px}}
 @media(max-width:699px){
   .jour{gap:6px}
-  .jour .dt{flex-basis:72px;font-size:12.5px}
+  .jour .dt{flex-basis:80px;font-size:12.5px}
   .seances{gap:5px}
   .s{border-radius:8px}
   .s .h{padding:4px 6px;font-size:13.5px}
