@@ -280,12 +280,12 @@ function afficherFilm(slug){
       ${f.distinctions?`<div class="blk dist">🏆 ${esc(f.distinctions)}</div>`:''}
       ${f.synopsis?`<div class="blk"><h3>Synopsis</h3><p>${esc(f.synopsis)}</p></div>`:''}
       ${f.avis?`<div class="blk"><h3>L'avis de l'Atalante</h3><p>${esc(f.avis)}</p></div>`:''}
+      ${ba?`<div class="blk"><h3>Bande-annonce</h3>${ba}</div>`:''}
       <div class="blk"><h3>Séances</h3>
         <div class="note" style="margin:0 0 8px">Touche une heure pour réserver, la cloche pour programmer les alarmes.</div>
         ${futurs.length?futurs.map(([d,ss])=>`<div class="jour"><div class="dt">${jourCourt(d)}</div><div class="seances">${ss.map(s=>boutonSeance(f,s)).join('')}</div></div>`).join(''):'<p class="meta">Aucune séance à venir pour le moment.</p>'}
       </div>
       ${(f.evenements||[]).length?`<div class="blk"><h3>Événements</h3>${f.evenements.map(e=>`<div class="evt"><b>${esc(e.titre)}</b> · ${esc(e.quand)}<br><span class="meta">${esc(e.texte)}</span></div>`).join('')}</div>`:''}
-      ${ba?`<div class="blk"><h3>Bande-annonce</h3>${ba}</div>`:''}
       <div class="blk"><a href="${esc(f.url)}" target="_blank" rel="noopener">Voir la fiche sur le site du cinéma ↗</a></div>
     </div>`;
   sh.classList.add('open');sh.scrollTop=garde;
