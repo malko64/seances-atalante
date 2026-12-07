@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-06T20:26:46+00:00",
+ "misAJour": "2026-12-07T02:30:40+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -48,26 +48,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-06",
-     "heure": "11:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036291&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-06-1115"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036292&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-06-1830"
-    },
     {
      "date": "2026-12-07",
      "heure": "16:45",
@@ -287,26 +267,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-06",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036235&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-06-1100"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036236&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-06-1845"
-    },
-    {
      "date": "2026-12-07",
      "heure": "16:00",
      "version": "",
@@ -515,26 +475,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-06",
-     "heure": "11:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036265&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-06-1100"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036266&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-06-1745"
-    },
-    {
      "date": "2026-12-07",
      "heure": "14:15",
      "version": "VOST",
@@ -733,26 +673,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-06",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036306&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-06-1400"
-    },
-    {
-     "date": "2026-12-06",
-     "heure": "20:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036307&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-06-2015"
-    },
-    {
      "date": "2026-12-07",
      "heure": "14:00",
      "version": "",
@@ -911,16 +831,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-06",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036241&ps=EMS0541",
-     "passee": true,
-     "id": "les-horizons-disparus-2026-12-06-2045"
-    },
-    {
      "date": "2026-12-07",
      "heure": "14:45",
      "version": "VOST",
@@ -999,16 +909,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-06",
-     "heure": "16:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRU24LR#showsession?id=emsx054100036311&ps=EMS0541",
-     "passee": true,
-     "id": "les-braves-coward-2026-12-06-1600"
-    },
-    {
      "date": "2026-12-07",
      "heure": "18:00",
      "version": "",
@@ -1056,16 +956,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-06",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036277&ps=EMS0541",
-     "passee": true,
-     "id": "il-faut-bruler-maman-2026-12-06-1415"
-    },
     {
      "date": "2026-12-07",
      "heure": "19:00",
@@ -1144,16 +1034,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-06",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR3CNW1#showsession?id=emsx054100036269&ps=EMS0541",
-     "passee": true,
-     "id": "congo-boy-2026-12-06-2030"
-    },
     {
      "date": "2026-12-08",
      "heure": "16:15",
@@ -1277,18 +1157,7 @@
     "url": "${url}"
    },
    "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-06",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRC8QWG#showsession?id=emsx054100036253&ps=EMS0541",
-     "passee": true,
-     "id": "gabin-2026-12-06-1630"
-    }
-   ],
+   "seances": [],
    "titre": "Gabin",
    "section": "A l'affiche en ce moment",
    "categories": [
@@ -1585,16 +1454,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-06",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036252&ps=EMS0541",
-     "passee": true,
-     "id": "si-tu-tends-loreille-2026-12-06-1415"
-    },
-    {
      "date": "2026-12-09",
      "heure": "14:15",
      "version": "",
@@ -1653,16 +1512,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-06",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRILX2C#showsession?id=emsx054100036279&ps=EMS0541",
-     "passee": true,
-     "id": "le-merveilleux-hiver-de-tom-le-chat-2026-12-06-1615"
-    },
     {
      "date": "2026-12-09",
      "heure": "16:30",
