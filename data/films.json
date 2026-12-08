@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-07T13:11:53+00:00",
+ "misAJour": "2026-12-08T04:20:44+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -48,26 +48,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-07",
-     "heure": "16:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036293&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-07-1645"
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036294&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-07-2100"
-    },
     {
      "date": "2026-12-08",
      "heure": "14:45",
@@ -267,26 +247,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-07",
-     "heure": "16:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036271&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-07-1600"
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036237&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-07-2045"
-    },
-    {
      "date": "2026-12-08",
      "heure": "18:00",
      "version": "",
@@ -475,26 +435,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-07",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036298&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-07-1415"
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036267&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-07-2030"
-    },
-    {
      "date": "2026-12-08",
      "heure": "14:30",
      "version": "VOST",
@@ -673,26 +613,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-07",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036285&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-07-1400"
-    },
-    {
-     "date": "2026-12-07",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036308&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-07-1845"
-    },
-    {
      "date": "2026-12-08",
      "heure": "16:30",
      "version": "",
@@ -831,16 +751,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-07",
-     "heure": "14:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036242&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-07-1445"
-    },
-    {
      "date": "2026-12-10",
      "heure": "20:45",
      "version": "VOST",
@@ -909,16 +819,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-07",
-     "heure": "18:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRU24LR#showsession?id=emsx054100036282&ps=EMS0541",
-     "passee": false,
-     "id": "les-braves-coward-2026-12-07-1800"
-    },
-    {
      "date": "2026-12-08",
      "heure": "20:15",
      "version": "",
@@ -956,16 +856,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-07",
-     "heure": "19:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036255&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-07-1900"
-    },
     {
      "date": "2026-12-09",
      "heure": "14:30",
@@ -1072,16 +962,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-07",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPK28I#showsession?id=emsx054100036254&ps=EMS0541",
-     "passee": false,
-     "id": "la-libertad-doble-2026-12-07-1700"
-    },
     {
      "date": "2026-12-08",
      "heure": "14:15",
