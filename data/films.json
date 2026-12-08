@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-08T04:20:44+00:00",
+ "misAJour": "2026-12-08T18:13:22+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036295&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-08-1445"
     },
     {
@@ -65,7 +65,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036296&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-08-1845"
     },
     {
@@ -253,7 +253,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036238&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-08-1800"
     },
     {
@@ -441,7 +441,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036268&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-08-1430"
     },
     {
@@ -619,7 +619,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036309&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-08-1630"
     },
     {
@@ -931,7 +931,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR3CNW1#showsession?id=emsx054100036258&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "congo-boy-2026-12-08-1615"
     }
    ],
@@ -969,7 +969,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPK28I#showsession?id=emsx054100036257&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-libertad-doble-2026-12-08-1415"
     }
    ],
@@ -1007,7 +1007,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR9AKWK#showsession?id=emsx054100036276&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "hope-2026-12-08-1715"
     }
    ],
