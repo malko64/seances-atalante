@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-09T03:43:57+00:00",
+ "misAJour": "2026-12-09T20:47:03+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -28,784 +28,6 @@
   }
  ],
  "films": [
-  {
-   "slug": "fatherland",
-   "url": "https://atalante-cinema.org/film/fatherland/",
-   "titreFiche": "FATHERLAND",
-   "pays": "ALLEMAGNE",
-   "annee": "2026",
-   "duree": "1h22",
-   "realisateur": "Paweł Pawlikowski",
-   "acteurs": "Sandra Hüller, Hanns Zischler, August Diehl",
-   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
-   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d’une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide…",
-   "avis": "On retrouve ici toute la beauté formelle des précédents films de Pawel Pawlikowski, remarqué avec iDA (2013) et COLD WAR (2018). Dans un noir et blanc ciselé, le cinéaste polonais signe avec FATHERLAND un film à la beauté tranchante sur la reconstruction et les fantômes de l’après-guerre. Cadrages impeccables, narration épurée et jeu subtil de comédiens d’exception, tout concourt à faire de ce film d’une concision rare une échappée mélancolique et le portrait d’un monde fracturé qui reste à reconstruire. L’écrivain Thomas Mann est ici dépeint dans son aveuglement, encore persuadé, seize ans après son exil, que ce peuple complice des pires atrocités peut se guérir par la beauté de l’art. A ses côtés, sa fille Erika – interprétée par la merveilleuse Sandra Hüller – brille par sa lucidité dans cet après-guerre en pleine recomposition.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/9infxw0d-433x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/fatherland-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654d83a938bde942bcbdf9eee96a98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036370&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-09-1830"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036371&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-10-2100"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036362&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-11-1400"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036372&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-11-1615"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036373&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-12-1830"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036367&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-13-1430"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036374&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-13-2045"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036375&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-14-1845"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036369&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-15-1615"
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036455&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-16-1830"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036456&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-17-2100"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "19:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036457&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-18-1900"
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036458&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-19-1830"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036421&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-20-1615"
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036459&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-21-1830"
-    }
-   ],
-   "titre": "Fatherland",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "du-fioul-dans-les-arteres",
-   "url": "https://atalante-cinema.org/film/du-fioul-dans-les-arteres/",
-   "titreFiche": "DU FIOUL DANS LES ARTÈRES",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h30",
-   "realisateur": "Pierre le Gall",
-   "acteurs": "Alexis Manenti, Julian Świeżewski, Armindo Alves, Stéphanie Chamot",
-   "distinctions": "Festival de Cannes 2026 - Semaine de la Critique",
-   "synopsis": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu’il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d’exister…\n\nTous publics, avec avertissement",
-   "avis": "Gros coup de cœur pour ce film de Pierre Le Gall découvert à Cannes, qui nous fait explorer un univers assez méconnu, tout en jouant à fond la carte de la romance. Proposant une immersion quasi documentaire dans le milieu routier, DU FiOUL DANS LES ARTÈRES s’attache aussi bien aux détails – l’intérieur d’un camion, un repas entre collègues – qu’aux enjeux qui le traversent, comme la concurrence entre travailleurs européens. Mais c’est aussi, et surtout, une formidable histoire d’amour entre un gars plutôt timide et solitaire – l’excellent Alexis Manenti – et un routier polonais exubérant, incarné par la révolution Julian Swiezewski. Tous deux nous rappellent que l’amour est indubitablement le plus puissant des carburants (la formule est de l’American Cosmograph).\n\nUn film beau comme un camion !",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/ac40cbn5-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/du-fioul-dans-les-arteres-1_1-scaled.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654e90a938a2a648cacbedde8a5898c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036318&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-09-1845"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "15:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036350&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-10-1500"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036351&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-10-1845"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "15:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036352&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-11-1545"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036319&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-11-2045"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036590&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-12-1645"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036353&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-13-1615"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036354&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-14-1615"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036355&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-14-2045"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "18:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036356&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-15-1815"
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "14:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036591&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-16-1445"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036400&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-17-1615"
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "17:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036402&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-19-1700"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036454&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-20-2045"
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036403&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-21-1845"
-    }
-   ],
-   "titre": "Du fioul dans les artères",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "behemoth",
-   "url": "https://atalante-cinema.org/film/behemoth/",
-   "titreFiche": "BEHEMOTH!",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "2h07",
-   "realisateur": "Tony Gilroy",
-   "acteurs": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Alexa Swinton",
-   "distinctions": "",
-   "synopsis": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais…",
-   "avis": "Un thriller sophistiqué sur le monde de la musique, avec un Pedro Pascal en virtuose du violoncelle, voilà de quoi intriguer. BEHEMOTH ! pourrait bien être l’une des bonnes surprises de cette fin d’année, si l’on se fie à nos amis d’Utopia : « Tony Gilroy signe une déclaration d’amour à la musique de film, à son histoire et à sa puissance émotionnelle. Pour incarner Alex, Pedro Pascal s’est astreint à un apprentissage intensif du violoncelle, pratiquant trois à quatre heures par jour pendant six semaines. Neuf compositeurs de premier plan ont créé des morceaux originaux, au cœur d’un récit où la partition ne se contente jamais d’accompagner les images : elle révèle les blessures, fait surgir les secrets et donne corps aux émotions. Derrière le portrait d’un musicien en exil, le film interroge sur l’héritage familial, sur le passé qui continue de hanter le présent. Et finalement, la musique ouvrira la voie d’une libération qui nous fera vibrer autant le cœur que les oreilles ».",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/wp3v413y-434x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/behemoth-1-scaled.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036343&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-09-1800"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036316&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-10-1415"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036317&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-11-1400"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036344&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-11-1730"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036345&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-12-1400"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036346&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-12-1800"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036397&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-13-1400"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036347&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-13-2015"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036348&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-14-1815"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036349&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-15-2015"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036417&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-18-1615"
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036418&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-19-1430"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036453&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-20-1400"
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036426&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-22-2030"
-    }
-   ],
-   "titre": "Behemoth!",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "un-bon-petit-soldat",
-   "url": "https://atalante-cinema.org/film/un-bon-petit-soldat/",
-   "titreFiche": "UN BON PETIT SOLDAT",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h41",
-   "realisateur": "Stéphane Brizé",
-   "acteurs": "Alba Rohrwacher, Vincent Lindon, David Talbot",
-   "distinctions": "",
-   "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite…",
-   "avis": "Le moins que l’on puisse dire est que Stéphane Brizé fait preuve de constance dans ses préoccupations. Après LA LOi DU MARCHE, EN GUERRE, UN AUTRE MONDE, voici un nouveau chapitre de l’exploration du monde du travail et de l’entreprise, aussi implacable qu’à l’habitude. Cette fois c’est une femme, Alba Rohrwacher, qui incarne le rôle principal, la présence de Vincent Lindon se faisant plus discrète (dans un rôle pourtant ô combien marquant de PDG sans scrupules). Dès la première séquence, qui frappe fort par son ironie sur la communication d’entreprise, le film nous plonge dans ce monde impitoyable qui soumet les individus en prétendant les émanciper. Dans ce quasi-huis clos où la caméra reste rivée au regard de Carla, « bon petit soldat » de plus en plus lucide et désenchanté, on ne peut qu’être saisis par le constat tranchant, rendu d’autant plus efficace par l’humour vachard, qui perce çà et là…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/tojoi999-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/un-bon-petit-soldat-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656ad0a938b9a77bb4a3f5ccb70398c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036376&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-09-1400"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036361&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-10-1645"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036377&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-11-2030"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036379&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-13-1630"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036380&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-14-1415"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036381&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-15-1645"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036382&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-15-2030"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036422&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-20-1100"
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036423&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-21-1645"
-    }
-   ],
-   "titre": "Un bon petit soldat",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "les-horizons-disparus",
-   "url": "https://atalante-cinema.org/film/les-horizons-disparus/",
-   "titreFiche": "LES HORIZONS DISPARUS",
-   "pays": "CANADA",
-   "annee": "2025",
-   "duree": "1h40",
-   "realisateur": "Julien Elie",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Boca Chica, Texas. Ce hameau, enclavé entre le golfe du Mexique et le Rio Grande, vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage : les marais ont été asséchés, les plages fermées, les maisons rachetées. L’ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX, d’Elon Musk, en attente d’être lancée dans l’espace…",
-   "avis": "Le cinéaste approche son sujet d’une double manière, à la fois sensorielle et scientifique. En interrogeant des amateurs qui campent pendant de longues semaines à côté des pistes de lancement des fusées, il crée le profil d’une Amérique toujours fascinée par la grandeur. Parallèlement, il accueille la parole des universitaires et autres chercheurs qui alertent sur les dangers écologiques aux conséquences néfastes dus à la libéralisation de la science de l’espace. Au-delà de son sujet, le film nous saisit surtout par les images qui rappellent les œuvres futuristes des années 60. Le noir et blanc choisi donne une dimension intemporelle nous rappelant la cupidité de l’espèce humaine à vouloir sans cesse dominer…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/8ckwfo3y-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/les-horizons-diparus-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776548ada938a4d475b89ddbcca14498c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-10",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036326&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-10-2045"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036327&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-12-1845"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "16:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036328&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-13-1645"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036329&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-15-2045"
-    }
-   ],
-   "titre": "Les Horizons disparus",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "il-faut-bruler-maman",
-   "url": "https://atalante-cinema.org/film/il-faut-bruler-maman/",
-   "titreFiche": "IL FAUT BRÛLER MAMAN",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h21",
-   "realisateur": "Albert Dupontel",
-   "acteurs": "Louise Coldefy, Julia Piaton, Artus, Albert Dupontel...",
-   "distinctions": "",
-   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
-   "avis": "Comme le soulignent nos amis d’Utopia, Albert Dupontel et le cinéma, c’est une longue histoire d’amour vache de trente ans, et née avec BERNiE, manifeste-punk en 1996. Depuis, il prend soin de peaufiner ses films, en auteur inclassable et artisan consciencieux, dont l’humour noir grinçant se teinte d’une irrépressible tendresse pour les marginaux. Il s’est essayé au classicisme flamboyant avec le multi-césarisé AU REVOiR LÀ-HAUT, nous a emballé avec NEUF MOiS FERME, et moins convaincu avec SECOND TOUR, un peu trop sérieux pour convaincre. C’est dire qu’on l’attend donc au tournant avec ce nouvel opus qui revient aux sources de son cinéma, la comédie grinçante…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/10/d2z39n5c-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/10/il-faut-bruler-maman.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377650bbaa93892fd41819c96ca930b98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "14:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036357&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-09-1430"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "17:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036395&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-10-1700"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "14:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036320&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-12-1430"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036398&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-15-1845"
-    }
-   ],
-   "titre": "Il faut brûler Maman",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
   {
    "slug": "mariage-au-gout-dorange",
    "url": "https://atalante-cinema.org/film/mariage-au-gout-dorange/",
@@ -840,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036383&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-09-1615"
     },
     {
@@ -850,7 +72,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036384&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-09-2015"
     },
     {
@@ -1072,6 +294,530 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
+   "slug": "fatherland",
+   "url": "https://atalante-cinema.org/film/fatherland/",
+   "titreFiche": "FATHERLAND",
+   "pays": "ALLEMAGNE",
+   "annee": "2026",
+   "duree": "1h22",
+   "realisateur": "Paweł Pawlikowski",
+   "acteurs": "Sandra Hüller, Hanns Zischler, August Diehl",
+   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
+   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d’une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide…",
+   "avis": "On retrouve ici toute la beauté formelle des précédents films de Pawel Pawlikowski, remarqué avec iDA (2013) et COLD WAR (2018). Dans un noir et blanc ciselé, le cinéaste polonais signe avec FATHERLAND un film à la beauté tranchante sur la reconstruction et les fantômes de l’après-guerre. Cadrages impeccables, narration épurée et jeu subtil de comédiens d’exception, tout concourt à faire de ce film d’une concision rare une échappée mélancolique et le portrait d’un monde fracturé qui reste à reconstruire. L’écrivain Thomas Mann est ici dépeint dans son aveuglement, encore persuadé, seize ans après son exil, que ce peuple complice des pires atrocités peut se guérir par la beauté de l’art. A ses côtés, sa fille Erika – interprétée par la merveilleuse Sandra Hüller – brille par sa lucidité dans cet après-guerre en pleine recomposition.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/9infxw0d-433x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/fatherland-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654d83a938bde942bcbdf9eee96a98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-09",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036370&ps=EMS0541",
+     "passee": true,
+     "id": "fatherland-2026-12-09-1830"
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036371&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-10-2100"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036362&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-11-1400"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036372&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-11-1615"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036373&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-12-1830"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036367&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-13-1430"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036374&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-13-2045"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036375&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-14-1845"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036369&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-15-1615"
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036455&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-16-1830"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036456&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-17-2100"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "19:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036457&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-18-1900"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036458&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-19-1830"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036421&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-20-1615"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036459&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-21-1830"
+    }
+   ],
+   "titre": "Fatherland",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "du-fioul-dans-les-arteres",
+   "url": "https://atalante-cinema.org/film/du-fioul-dans-les-arteres/",
+   "titreFiche": "DU FIOUL DANS LES ARTÈRES",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h30",
+   "realisateur": "Pierre le Gall",
+   "acteurs": "Alexis Manenti, Julian Świeżewski, Armindo Alves, Stéphanie Chamot",
+   "distinctions": "Festival de Cannes 2026 - Semaine de la Critique",
+   "synopsis": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu’il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d’exister…\n\nTous publics, avec avertissement",
+   "avis": "Gros coup de cœur pour ce film de Pierre Le Gall découvert à Cannes, qui nous fait explorer un univers assez méconnu, tout en jouant à fond la carte de la romance. Proposant une immersion quasi documentaire dans le milieu routier, DU FiOUL DANS LES ARTÈRES s’attache aussi bien aux détails – l’intérieur d’un camion, un repas entre collègues – qu’aux enjeux qui le traversent, comme la concurrence entre travailleurs européens. Mais c’est aussi, et surtout, une formidable histoire d’amour entre un gars plutôt timide et solitaire – l’excellent Alexis Manenti – et un routier polonais exubérant, incarné par la révolution Julian Swiezewski. Tous deux nous rappellent que l’amour est indubitablement le plus puissant des carburants (la formule est de l’American Cosmograph).\n\nUn film beau comme un camion !",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/ac40cbn5-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/du-fioul-dans-les-arteres-1_1-scaled.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654e90a938a2a648cacbedde8a5898c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-09",
+     "heure": "18:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036318&ps=EMS0541",
+     "passee": true,
+     "id": "du-fioul-dans-les-arteres-2026-12-09-1845"
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "15:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036350&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-10-1500"
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "18:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036351&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-10-1845"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "15:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036352&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-11-1545"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "20:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036319&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-11-2045"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036590&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-12-1645"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036353&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-13-1615"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036354&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-14-1615"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "20:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036355&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-14-2045"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "18:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036356&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-15-1815"
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "14:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036591&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-16-1445"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036400&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-17-1615"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036402&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-19-1700"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "20:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036454&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-20-2045"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "18:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036403&ps=EMS0541",
+     "passee": false,
+     "id": "du-fioul-dans-les-arteres-2026-12-21-1845"
+    }
+   ],
+   "titre": "Du fioul dans les artères",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "behemoth",
+   "url": "https://atalante-cinema.org/film/behemoth/",
+   "titreFiche": "BEHEMOTH!",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "2h07",
+   "realisateur": "Tony Gilroy",
+   "acteurs": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Alexa Swinton",
+   "distinctions": "",
+   "synopsis": "Violoncelliste de talent, Alex Serian revient à Los Angeles, après vingt années passées sur les routes. La musique, qui a toujours été le fil conducteur de son existence, une force aussi omniprésente que dévorante, entraîne Alex dans une aventure qui le changera à jamais…",
+   "avis": "Un thriller sophistiqué sur le monde de la musique, avec un Pedro Pascal en virtuose du violoncelle, voilà de quoi intriguer. BEHEMOTH ! pourrait bien être l’une des bonnes surprises de cette fin d’année, si l’on se fie à nos amis d’Utopia : « Tony Gilroy signe une déclaration d’amour à la musique de film, à son histoire et à sa puissance émotionnelle. Pour incarner Alex, Pedro Pascal s’est astreint à un apprentissage intensif du violoncelle, pratiquant trois à quatre heures par jour pendant six semaines. Neuf compositeurs de premier plan ont créé des morceaux originaux, au cœur d’un récit où la partition ne se contente jamais d’accompagner les images : elle révèle les blessures, fait surgir les secrets et donne corps aux émotions. Derrière le portrait d’un musicien en exil, le film interroge sur l’héritage familial, sur le passé qui continue de hanter le présent. Et finalement, la musique ouvrira la voie d’une libération qui nous fera vibrer autant le cœur que les oreilles ».",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/wp3v413y-434x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/behemoth-1-scaled.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-09",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036343&ps=EMS0541",
+     "passee": true,
+     "id": "behemoth-2026-12-09-1800"
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036316&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-10-1415"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036317&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-11-1400"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036344&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-11-1730"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036345&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-12-1400"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036346&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-12-1800"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036397&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-13-1400"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036347&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-13-2015"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036348&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-14-1815"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036349&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-15-2015"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036417&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-18-1615"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036418&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-19-1430"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036453&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-20-1400"
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036426&ps=EMS0541",
+     "passee": false,
+     "id": "behemoth-2026-12-22-2030"
+    }
+   ],
+   "titre": "Behemoth!",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
    "slug": "viendra-la-revolution",
    "url": "https://atalante-cinema.org/film/viendra-la-revolution/",
    "titreFiche": "VIENDRA LA RÉVOLUTION",
@@ -1098,7 +844,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036359&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "viendra-la-revolution-2026-12-09-2030"
     },
     {
@@ -1200,6 +946,124 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
+   "slug": "un-bon-petit-soldat",
+   "url": "https://atalante-cinema.org/film/un-bon-petit-soldat/",
+   "titreFiche": "UN BON PETIT SOLDAT",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h41",
+   "realisateur": "Stéphane Brizé",
+   "acteurs": "Alba Rohrwacher, Vincent Lindon, David Talbot",
+   "distinctions": "",
+   "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite…",
+   "avis": "Le moins que l’on puisse dire est que Stéphane Brizé fait preuve de constance dans ses préoccupations. Après LA LOi DU MARCHE, EN GUERRE, UN AUTRE MONDE, voici un nouveau chapitre de l’exploration du monde du travail et de l’entreprise, aussi implacable qu’à l’habitude. Cette fois c’est une femme, Alba Rohrwacher, qui incarne le rôle principal, la présence de Vincent Lindon se faisant plus discrète (dans un rôle pourtant ô combien marquant de PDG sans scrupules). Dès la première séquence, qui frappe fort par son ironie sur la communication d’entreprise, le film nous plonge dans ce monde impitoyable qui soumet les individus en prétendant les émanciper. Dans ce quasi-huis clos où la caméra reste rivée au regard de Carla, « bon petit soldat » de plus en plus lucide et désenchanté, on ne peut qu’être saisis par le constat tranchant, rendu d’autant plus efficace par l’humour vachard, qui perce çà et là…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/tojoi999-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/un-bon-petit-soldat-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656ad0a938b9a77bb4a3f5ccb70398c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-09",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036376&ps=EMS0541",
+     "passee": true,
+     "id": "un-bon-petit-soldat-2026-12-09-1400"
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036361&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-10-1645"
+    },
+    {
+     "date": "2026-12-11",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036377&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-11-2030"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "16:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036379&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-13-1630"
+    },
+    {
+     "date": "2026-12-14",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036380&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-14-1415"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036381&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-15-1645"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036382&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-15-2030"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036422&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-20-1100"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036423&ps=EMS0541",
+     "passee": false,
+     "id": "un-bon-petit-soldat-2026-12-21-1645"
+    }
+   ],
+   "titre": "Un bon petit soldat",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
    "slug": "barca-zou",
    "url": "https://atalante-cinema.org/film/barca-zou/",
    "titreFiche": "BARÇA ZOU",
@@ -1226,7 +1090,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036582&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "barca-zou-2026-12-09-2045"
     },
     {
@@ -1308,6 +1172,74 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
+   "slug": "il-faut-bruler-maman",
+   "url": "https://atalante-cinema.org/film/il-faut-bruler-maman/",
+   "titreFiche": "IL FAUT BRÛLER MAMAN",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h21",
+   "realisateur": "Albert Dupontel",
+   "acteurs": "Louise Coldefy, Julia Piaton, Artus, Albert Dupontel...",
+   "distinctions": "",
+   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
+   "avis": "Comme le soulignent nos amis d’Utopia, Albert Dupontel et le cinéma, c’est une longue histoire d’amour vache de trente ans, et née avec BERNiE, manifeste-punk en 1996. Depuis, il prend soin de peaufiner ses films, en auteur inclassable et artisan consciencieux, dont l’humour noir grinçant se teinte d’une irrépressible tendresse pour les marginaux. Il s’est essayé au classicisme flamboyant avec le multi-césarisé AU REVOiR LÀ-HAUT, nous a emballé avec NEUF MOiS FERME, et moins convaincu avec SECOND TOUR, un peu trop sérieux pour convaincre. C’est dire qu’on l’attend donc au tournant avec ce nouvel opus qui revient aux sources de son cinéma, la comédie grinçante…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/10/d2z39n5c-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/10/il-faut-bruler-maman.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377650bbaa93892fd41819c96ca930b98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-09",
+     "heure": "14:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036357&ps=EMS0541",
+     "passee": true,
+     "id": "il-faut-bruler-maman-2026-12-09-1430"
+    },
+    {
+     "date": "2026-12-10",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036395&ps=EMS0541",
+     "passee": false,
+     "id": "il-faut-bruler-maman-2026-12-10-1700"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "14:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036320&ps=EMS0541",
+     "passee": false,
+     "id": "il-faut-bruler-maman-2026-12-12-1430"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "18:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036398&ps=EMS0541",
+     "passee": false,
+     "id": "il-faut-bruler-maman-2026-12-15-1845"
+    }
+   ],
+   "titre": "Il faut brûler Maman",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
    "slug": "lage-dor",
    "url": "https://atalante-cinema.org/film/lage-dor/",
    "titreFiche": "L'ÂGE D'OR",
@@ -1334,7 +1266,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036321&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "lage-dor-2026-12-09-1630"
     },
     {
@@ -1386,61 +1318,70 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
-   "slug": "si-tu-tends-loreille",
-   "url": "https://atalante-cinema.org/film/si-tu-tends-loreille/",
-   "titreFiche": "SI TU TENDS L'OREILLE",
-   "pays": "JAPON",
-   "annee": "1995",
-   "duree": "1h50",
-   "realisateur": "Yoshifumi Kondo",
+   "slug": "les-horizons-disparus",
+   "url": "https://atalante-cinema.org/film/les-horizons-disparus/",
+   "titreFiche": "LES HORIZONS DISPARUS",
+   "pays": "CANADA",
+   "annee": "2025",
+   "duree": "1h40",
+   "realisateur": "Julien Elie",
    "acteurs": "",
    "distinctions": "",
-   "synopsis": "Shizuku, 14 ans, est une collégienne passionnée de lecture et de musique. Un jour, elle découvre qu’un mystérieux inconnu emprunte systématiquement les mêmes livres qu’elle à la bibliothèque. Intriguée, elle se lance à sa recherche et rencontre Seiji, un jeune luthier en herbe déterminé à réaliser son rêve. Entre Tokyo et les collines verdoyantes de la campagne japonaise, leur amitié se transforme en une belle histoire d’amour et de persévérance.",
-   "avis": "Resté inédit au cinéma jusqu’à aujourd’hui, ce beau film sensible est le tout premier « Ghibli » à ne pas avoir été réalisé par l’un des fondateurs du studio, Hayao Miyazaki et Isao Takahata. Les deux hommes en ont confié la réalisation à l’un de leurs principaux animateurs, Yoshifumi Kondo. Autre particularité, la romance entre Shizuku et Seiji ne se double pas de monde parallèle ni de créatures fantastiques. C’est sans les débordements imaginaires coutumiers des productions du studio que leur idylle se noue et se déploie. De manière inattendue, c’est donc par son réalisme et sa modestie que cette histoire nous séduit et nous emporte.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/lnf05amm-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/si-tu-tends-loreille-1.jpg",
+   "synopsis": "Boca Chica, Texas. Ce hameau, enclavé entre le golfe du Mexique et le Rio Grande, vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage : les marais ont été asséchés, les plages fermées, les maisons rachetées. L’ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX, d’Elon Musk, en attente d’être lancée dans l’espace…",
+   "avis": "Le cinéaste approche son sujet d’une double manière, à la fois sensorielle et scientifique. En interrogeant des amateurs qui campent pendant de longues semaines à côté des pistes de lancement des fusées, il crée le profil d’une Amérique toujours fascinée par la grandeur. Parallèlement, il accueille la parole des universitaires et autres chercheurs qui alertent sur les dangers écologiques aux conséquences néfastes dus à la libéralisation de la science de l’espace. Au-delà de son sujet, le film nous saisit surtout par les images qui rappellent les œuvres futuristes des années 60. Le noir et blanc choisi donne une dimension intemporelle nous rappelant la cupidité de l’espèce humaine à vouloir sans cesse dominer…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/8ckwfo3y-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/les-horizons-diparus-1.jpg",
    "bandeAnnonce": {
     "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656e86a938c6d26da5c5d8dc826298c6.mp4"
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776548ada938a4d475b89ddbcca14498c6.mp4"
    },
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036336&ps=EMS0541",
-     "passee": false,
-     "id": "si-tu-tends-loreille-2026-12-09-1415"
-    },
-    {
-     "date": "2026-12-12",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036337&ps=EMS0541",
-     "passee": false,
-     "id": "si-tu-tends-loreille-2026-12-12-1415"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "14:15",
+     "date": "2026-12-10",
+     "heure": "20:45",
      "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036338&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036326&ps=EMS0541",
      "passee": false,
-     "id": "si-tu-tends-loreille-2026-12-13-1415"
+     "id": "les-horizons-disparus-2026-12-10-2045"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036327&ps=EMS0541",
+     "passee": false,
+     "id": "les-horizons-disparus-2026-12-12-1845"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "16:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036328&ps=EMS0541",
+     "passee": false,
+     "id": "les-horizons-disparus-2026-12-13-1645"
+    },
+    {
+     "date": "2026-12-15",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036329&ps=EMS0541",
+     "passee": false,
+     "id": "les-horizons-disparus-2026-12-15-2045"
     }
    ],
-   "titre": "Si tu tends l’oreille",
+   "titre": "Les Horizons disparus",
    "section": "A l'affiche en ce moment",
    "categories": [
-    "a-laffiche",
-    "jeune-public"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
@@ -1586,6 +1527,65 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
+   "slug": "si-tu-tends-loreille",
+   "url": "https://atalante-cinema.org/film/si-tu-tends-loreille/",
+   "titreFiche": "SI TU TENDS L'OREILLE",
+   "pays": "JAPON",
+   "annee": "1995",
+   "duree": "1h50",
+   "realisateur": "Yoshifumi Kondo",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Shizuku, 14 ans, est une collégienne passionnée de lecture et de musique. Un jour, elle découvre qu’un mystérieux inconnu emprunte systématiquement les mêmes livres qu’elle à la bibliothèque. Intriguée, elle se lance à sa recherche et rencontre Seiji, un jeune luthier en herbe déterminé à réaliser son rêve. Entre Tokyo et les collines verdoyantes de la campagne japonaise, leur amitié se transforme en une belle histoire d’amour et de persévérance.",
+   "avis": "Resté inédit au cinéma jusqu’à aujourd’hui, ce beau film sensible est le tout premier « Ghibli » à ne pas avoir été réalisé par l’un des fondateurs du studio, Hayao Miyazaki et Isao Takahata. Les deux hommes en ont confié la réalisation à l’un de leurs principaux animateurs, Yoshifumi Kondo. Autre particularité, la romance entre Shizuku et Seiji ne se double pas de monde parallèle ni de créatures fantastiques. C’est sans les débordements imaginaires coutumiers des productions du studio que leur idylle se noue et se déploie. De manière inattendue, c’est donc par son réalisme et sa modestie que cette histoire nous séduit et nous emporte.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/lnf05amm-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/si-tu-tends-loreille-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656e86a938c6d26da5c5d8dc826298c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-09",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036336&ps=EMS0541",
+     "passee": true,
+     "id": "si-tu-tends-loreille-2026-12-09-1415"
+    },
+    {
+     "date": "2026-12-12",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036337&ps=EMS0541",
+     "passee": false,
+     "id": "si-tu-tends-loreille-2026-12-12-1415"
+    },
+    {
+     "date": "2026-12-13",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036338&ps=EMS0541",
+     "passee": false,
+     "id": "si-tu-tends-loreille-2026-12-13-1415"
+    }
+   ],
+   "titre": "Si tu tends l’oreille",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
    "slug": "le-merveilleux-hiver-de-tom-le-chat",
    "url": "https://atalante-cinema.org/film/le-merveilleux-hiver-de-tom-le-chat/",
    "titreFiche": "LE MERVEILLEUX HIVER DE TOM LE CHAT",
@@ -1612,7 +1612,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRILX2C#showsession?id=emsx054100036358&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-merveilleux-hiver-de-tom-le-chat-2026-12-09-1630"
     },
     {
