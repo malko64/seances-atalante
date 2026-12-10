@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-09T20:47:03+00:00",
+ "misAJour": "2026-12-10T09:31:54+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,26 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036383&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-09-1615"
-    },
-    {
-     "date": "2026-12-09",
-     "heure": "20:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036384&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-09-2015"
-    },
     {
      "date": "2026-12-10",
      "heure": "14:30",
@@ -314,16 +294,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036370&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-09-1830"
-    },
-    {
      "date": "2026-12-10",
      "heure": "21:00",
      "version": "VOST",
@@ -491,16 +461,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036318&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-09-1845"
-    },
     {
      "date": "2026-12-10",
      "heure": "15:00",
@@ -670,16 +630,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036343&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-09-1800"
-    },
-    {
      "date": "2026-12-10",
      "heure": "14:15",
      "version": "VOST",
@@ -838,16 +788,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036359&ps=EMS0541",
-     "passee": true,
-     "id": "viendra-la-revolution-2026-12-09-2030"
-    },
-    {
      "date": "2026-12-10",
      "heure": "16:45",
      "version": "VOST",
@@ -966,16 +906,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036376&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-09-1400"
-    },
-    {
      "date": "2026-12-10",
      "heure": "16:45",
      "version": "",
@@ -1084,16 +1014,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036582&ps=EMS0541",
-     "passee": true,
-     "id": "barca-zou-2026-12-09-2045"
-    },
-    {
      "date": "2026-12-10",
      "heure": "19:00",
      "version": "",
@@ -1192,16 +1112,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "14:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036357&ps=EMS0541",
-     "passee": true,
-     "id": "il-faut-bruler-maman-2026-12-09-1430"
-    },
-    {
      "date": "2026-12-10",
      "heure": "17:00",
      "version": "",
@@ -1259,16 +1169,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036321&ps=EMS0541",
-     "passee": true,
-     "id": "lage-dor-2026-12-09-1630"
-    },
     {
      "date": "2026-12-11",
      "heure": "18:30",
@@ -1547,16 +1447,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-09",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036336&ps=EMS0541",
-     "passee": true,
-     "id": "si-tu-tends-loreille-2026-12-09-1415"
-    },
-    {
      "date": "2026-12-12",
      "heure": "14:15",
      "version": "",
@@ -1605,16 +1495,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-09",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRILX2C#showsession?id=emsx054100036358&ps=EMS0541",
-     "passee": true,
-     "id": "le-merveilleux-hiver-de-tom-le-chat-2026-12-09-1630"
-    },
     {
      "date": "2026-12-12",
      "heure": "16:30",
