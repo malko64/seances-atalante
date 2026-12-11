@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-10T09:31:54+00:00",
+ "misAJour": "2026-12-11T05:49:56+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,26 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-10",
-     "heure": "14:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036385&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-10-1430"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036386&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-10-1845"
-    },
     {
      "date": "2026-12-11",
      "heure": "13:45",
@@ -294,16 +274,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-10",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036371&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-10-2100"
-    },
-    {
      "date": "2026-12-11",
      "heure": "14:00",
      "version": "VOST",
@@ -462,26 +432,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-10",
-     "heure": "15:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036350&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-10-1500"
-    },
-    {
-     "date": "2026-12-10",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036351&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-10-1845"
-    },
-    {
      "date": "2026-12-11",
      "heure": "15:45",
      "version": "",
@@ -629,16 +579,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-10",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036316&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-10-1415"
-    },
     {
      "date": "2026-12-11",
      "heure": "14:00",
@@ -788,16 +728,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-10",
-     "heure": "16:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036339&ps=EMS0541",
-     "passee": false,
-     "id": "viendra-la-revolution-2026-12-10-1645"
-    },
-    {
      "date": "2026-12-11",
      "heure": "16:30",
      "version": "VOST",
@@ -906,16 +836,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-10",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036361&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-10-1645"
-    },
-    {
      "date": "2026-12-11",
      "heure": "20:30",
      "version": "",
@@ -1014,16 +934,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-10",
-     "heure": "19:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036583&ps=EMS0541",
-     "passee": false,
-     "id": "barca-zou-2026-12-10-1900"
-    },
-    {
      "date": "2026-12-12",
      "heure": "20:45",
      "version": "",
@@ -1111,16 +1021,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-10",
-     "heure": "17:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036395&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-10-1700"
-    },
     {
      "date": "2026-12-12",
      "heure": "14:30",
@@ -1238,16 +1138,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-10",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036326&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-10-2045"
-    },
-    {
      "date": "2026-12-12",
      "heure": "18:45",
      "version": "VOST",
@@ -1303,25 +1193,8 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776579a5a938acae73a398ccceb10b98c6.mp4"
    },
-   "evenements": [
-    {
-     "titre": "Rencontre",
-     "texte": "Séance suivie d'un échange avec le réalisateur",
-     "quand": "jeudi 10 décembre 20:30",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036360&ps=EMS0541"
-    }
-   ],
+   "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-10",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": "Rencontre",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036360&ps=EMS0541",
-     "passee": false,
-     "id": "route-algericaine-2026-12-10-2030"
-    },
     {
      "date": "2026-12-16",
      "heure": "20:45",
