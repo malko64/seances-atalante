@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-11T05:49:56+00:00",
+ "misAJour": "2026-12-12T14:44:10+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,26 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-11",
-     "heure": "13:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036387&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-11-1345"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "18:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036388&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-11-1800"
-    },
     {
      "date": "2026-12-12",
      "heure": "16:15",
@@ -274,26 +254,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-11",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036362&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-11-1400"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036372&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-11-1615"
-    },
-    {
      "date": "2026-12-12",
      "heure": "18:30",
      "version": "VOST",
@@ -432,26 +392,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-11",
-     "heure": "15:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036352&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-11-1545"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036319&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-11-2045"
-    },
-    {
      "date": "2026-12-12",
      "heure": "16:45",
      "version": "",
@@ -580,33 +520,13 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-11",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036317&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-11-1400"
-    },
-    {
-     "date": "2026-12-11",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036344&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-11-1730"
-    },
-    {
      "date": "2026-12-12",
      "heure": "14:00",
      "version": "VOST",
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036345&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-12-1400"
     },
     {
@@ -728,16 +648,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-11",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036340&ps=EMS0541",
-     "passee": false,
-     "id": "viendra-la-revolution-2026-12-11-1630"
-    },
-    {
      "date": "2026-12-12",
      "heure": "20:30",
      "version": "VOST",
@@ -835,16 +745,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-11",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036377&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-11-2030"
-    },
     {
      "date": "2026-12-13",
      "heure": "16:30",
@@ -1028,7 +928,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036320&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "il-faut-bruler-maman-2026-12-12-1430"
     },
     {
@@ -1069,16 +969,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-11",
-     "heure": "18:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036322&ps=EMS0541",
-     "passee": false,
-     "id": "lage-dor-2026-12-11-1830"
-    },
     {
      "date": "2026-12-13",
      "heure": "20:30",
@@ -1271,26 +1161,8 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656990a93883cd4da2c69ad3f17e98c6.mp4"
    },
-   "evenements": [
-    {
-     "titre": "Rencontre",
-     "texte": "Séance suivie d'un échange avec Pedro Usubiaga, commissaire de l'exposition Movida",
-     "quand": "vendredi 11 décembre 20:00",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR1D0OJ#showsession?id=emsx054100036363&ps=EMS0541"
-    }
-   ],
-   "seances": [
-    {
-     "date": "2026-12-11",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": "Rencontre",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR1D0OJ#showsession?id=emsx054100036363&ps=EMS0541",
-     "passee": false,
-     "id": "arrebato-2026-12-11-2000"
-    }
-   ],
+   "evenements": [],
+   "seances": [],
    "titre": "Arrebato",
    "section": "A l'affiche en ce moment",
    "categories": [
@@ -1326,7 +1198,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036337&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "si-tu-tends-loreille-2026-12-12-1415"
     },
     {
