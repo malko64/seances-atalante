@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-13T05:56:35+00:00",
+ "misAJour": "2026-12-13T21:25:42+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -62,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036330&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-13-1115"
     },
     {
@@ -72,7 +72,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036391&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-13-1830"
     },
     {
@@ -240,7 +240,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036367&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-13-1430"
     },
     {
@@ -250,7 +250,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036374&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-13-2045"
     },
     {
@@ -368,7 +368,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036353&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-13-1615"
     },
     {
@@ -486,7 +486,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036397&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-13-1400"
     },
     {
@@ -496,7 +496,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036347&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-13-2015"
     },
     {
@@ -594,7 +594,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036366&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "viendra-la-revolution-2026-12-13-1815"
     },
     {
@@ -682,7 +682,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036379&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-13-1630"
     },
     {
@@ -770,7 +770,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036585&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "barca-zou-2026-12-13-1845"
     },
     {
@@ -886,7 +886,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036323&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "lage-dor-2026-12-13-2030"
     },
     {
@@ -944,7 +944,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036328&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-horizons-disparus-2026-12-13-1645"
     },
     {
@@ -1098,7 +1098,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036338&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "si-tu-tends-loreille-2026-12-13-1415"
     }
    ],
@@ -1172,7 +1172,7 @@
      "info": "",
      "evenement": "Ciné-brioche de Noël",
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036368&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-13-1115"
     },
     {
@@ -1328,7 +1328,7 @@
      "info": "",
      "evenement": "Ciné-brioche de Noël",
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036396&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-13-1100"
     },
     {
