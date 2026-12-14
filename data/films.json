@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-13T21:25:42+00:00",
+ "misAJour": "2026-12-14T13:57:07+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,26 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "11:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036330&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-13-1115"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "18:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036391&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-13-1830"
-    },
     {
      "date": "2026-12-14",
      "heure": "16:30",
@@ -234,26 +214,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-13",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036367&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-13-1430"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036374&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-13-2045"
-    },
-    {
      "date": "2026-12-14",
      "heure": "18:45",
      "version": "VOST",
@@ -361,16 +321,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036353&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-13-1615"
-    },
     {
      "date": "2026-12-14",
      "heure": "16:15",
@@ -480,26 +430,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-13",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036397&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-13-1400"
-    },
-    {
-     "date": "2026-12-13",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036347&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-13-2015"
-    },
-    {
      "date": "2026-12-14",
      "heure": "18:15",
      "version": "VOST",
@@ -588,16 +518,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-13",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036366&ps=EMS0541",
-     "passee": true,
-     "id": "viendra-la-revolution-2026-12-13-1815"
-    },
-    {
      "date": "2026-12-14",
      "heure": "20:45",
      "version": "VOST",
@@ -676,23 +596,13 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-13",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036379&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-13-1630"
-    },
-    {
      "date": "2026-12-14",
      "heure": "14:15",
      "version": "",
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036380&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-14-1415"
     },
     {
@@ -763,16 +673,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036585&ps=EMS0541",
-     "passee": true,
-     "id": "barca-zou-2026-12-13-1845"
-    },
     {
      "date": "2026-12-14",
      "heure": "19:00",
@@ -880,16 +780,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-13",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036323&ps=EMS0541",
-     "passee": true,
-     "id": "lage-dor-2026-12-13-2030"
-    },
-    {
      "date": "2026-12-14",
      "heure": "16:45",
      "version": "",
@@ -937,16 +827,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "16:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036328&ps=EMS0541",
-     "passee": true,
-     "id": "les-horizons-disparus-2026-12-13-1645"
-    },
     {
      "date": "2026-12-15",
      "heure": "20:45",
@@ -1090,18 +970,7 @@
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656e86a938c6d26da5c5d8dc826298c6.mp4"
    },
    "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHF8D6#showsession?id=emsx054100036338&ps=EMS0541",
-     "passee": true,
-     "id": "si-tu-tends-loreille-2026-12-13-1415"
-    }
-   ],
+   "seances": [],
    "titre": "Si tu tends l’oreille",
    "section": "A l'affiche en ce moment",
    "categories": [
@@ -1156,25 +1025,8 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776563b3a93891dd42b0c2e9f0900398c6.mp4"
    },
-   "evenements": [
-    {
-     "titre": "Ciné-brioche de Noël",
-     "texte": "Jus et brioche offerts aux enfants dès 10h30",
-     "quand": "dimanche 13 décembre 11:15",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036368&ps=EMS0541"
-    }
-   ],
+   "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "11:15",
-     "version": "",
-     "info": "",
-     "evenement": "Ciné-brioche de Noël",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036368&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-13-1115"
-    },
     {
      "date": "2026-12-16",
      "heure": "14:15",
@@ -1312,25 +1164,8 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656e95a938bcd940a6c3cac19b5c98c6.mp4"
    },
-   "evenements": [
-    {
-     "titre": "Ciné-brioche de Noël",
-     "texte": "Jus et brioche offerts aux enfants dès 10h30",
-     "quand": "dimanche 13 décembre 11:00",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036396&ps=EMS0541"
-    }
-   ],
+   "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-13",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": "Ciné-brioche de Noël",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036396&ps=EMS0541",
-     "passee": true,
-     "id": "le-noel-dernest-et-celestine-2026-12-13-1100"
-    },
     {
      "date": "2026-12-16",
      "heure": "17:00",
