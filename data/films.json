@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-14T13:57:07+00:00",
+ "misAJour": "2026-12-15T11:59:43+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,26 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-14",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036392&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-14-1630"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036393&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-14-2030"
-    },
     {
      "date": "2026-12-15",
      "heure": "14:15",
@@ -214,16 +194,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-14",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036375&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-14-1845"
-    },
-    {
      "date": "2026-12-15",
      "heure": "16:15",
      "version": "VOST",
@@ -322,26 +292,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-14",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036354&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-14-1615"
-    },
-    {
-     "date": "2026-12-14",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036355&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-14-2045"
-    },
-    {
      "date": "2026-12-15",
      "heure": "18:15",
      "version": "",
@@ -430,16 +380,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-14",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036348&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-14-1815"
-    },
-    {
      "date": "2026-12-15",
      "heure": "20:15",
      "version": "VOST",
@@ -518,16 +458,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-14",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036341&ps=EMS0541",
-     "passee": false,
-     "id": "viendra-la-revolution-2026-12-14-2045"
-    },
-    {
      "date": "2026-12-15",
      "heure": "16:30",
      "version": "VOST",
@@ -596,16 +526,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-14",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036380&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-14-1415"
-    },
-    {
      "date": "2026-12-15",
      "heure": "16:45",
      "version": "",
@@ -673,16 +593,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-14",
-     "heure": "19:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036586&ps=EMS0541",
-     "passee": false,
-     "id": "barca-zou-2026-12-14-1900"
-    },
     {
      "date": "2026-12-16",
      "heure": "16:45",
@@ -779,16 +689,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-14",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036324&ps=EMS0541",
-     "passee": false,
-     "id": "lage-dor-2026-12-14-1645"
-    },
     {
      "date": "2026-12-15",
      "heure": "18:30",
