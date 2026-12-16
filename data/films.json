@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-16T05:54:21+00:00",
+ "misAJour": "2026-12-16T17:07:40+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -278,7 +278,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036591&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-16-1445"
     },
     {
@@ -537,7 +537,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036460&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-16-1400"
     },
     {
@@ -705,7 +705,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036587&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "barca-zou-2026-12-16-1645"
     },
     {
@@ -841,7 +841,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036428&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-16-1415"
     },
     {
@@ -980,7 +980,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036472&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-16-1700"
     },
     {
@@ -1177,7 +1177,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036446&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-16-1600"
     },
     {
