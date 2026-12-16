@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-15T11:59:43+00:00",
+ "misAJour": "2026-12-16T05:54:21+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,16 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-15",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036394&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-15-1415"
-    },
     {
      "date": "2026-12-16",
      "heure": "18:15",
@@ -194,16 +184,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-15",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036369&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-15-1615"
-    },
-    {
      "date": "2026-12-16",
      "heure": "18:30",
      "version": "VOST",
@@ -292,16 +272,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-15",
-     "heure": "18:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036356&ps=EMS0541",
-     "passee": false,
-     "id": "du-fioul-dans-les-arteres-2026-12-15-1815"
-    },
-    {
      "date": "2026-12-16",
      "heure": "14:45",
      "version": "",
@@ -380,16 +350,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-15",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036349&ps=EMS0541",
-     "passee": false,
-     "id": "behemoth-2026-12-15-2015"
-    },
-    {
      "date": "2026-12-18",
      "heure": "16:15",
      "version": "VOST",
@@ -458,16 +418,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-15",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036342&ps=EMS0541",
-     "passee": false,
-     "id": "viendra-la-revolution-2026-12-15-1630"
-    },
-    {
      "date": "2026-12-19",
      "heure": "19:00",
      "version": "VOST",
@@ -526,26 +476,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-15",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036381&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-15-1645"
-    },
-    {
-     "date": "2026-12-15",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036382&ps=EMS0541",
-     "passee": false,
-     "id": "un-bon-petit-soldat-2026-12-15-2030"
-    },
-    {
      "date": "2026-12-20",
      "heure": "11:00",
      "version": "",
@@ -567,6 +497,181 @@
     }
    ],
    "titre": "Un bon petit soldat",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "la-bola-negra-2",
+   "url": "https://atalante-cinema.org/film/la-bola-negra-2/",
+   "titreFiche": "LA BOLA NEGRA",
+   "pays": "ESPAGNE",
+   "annee": "2026",
+   "duree": "2h40",
+   "realisateur": "Javier Ambrossi, Javier Calvo",
+   "acteurs": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Lola Dueñas, Penelope Cruz",
+   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
+   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d’héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
+   "avis": "Quelle est cette mystérieuse “boule noire” ? Le duo des réalisateurs déjà pas mal connu par des séries notables s’est lancé dans une histoire fascinante, qui commence par quatre pages de l’œuvre éponyme et inachevée de Lorca et termine de nos jours en empruntant une narration à trois voix composant une œuvre d’une richesse démente. Car, oui, rares sont les films qui arrivent à introduire tellement d’éléments en traversant les époques et les lieux avec tant d’élégance et de finesse. Grâce au montage ingénieux nous sommes saisis par une histoire qui ne cesse de se compléter comme un puzzle aux mille morceaux éparpillés. Plutôt que d’essayer de vous résumer le film qui nous mènerait vers des raccourcis maladroits, nous préférons partager une réflexion : LA BOLA NEGRA nous parle de l’arrivée des ténèbres et des plaies ouvertes qu’elles laissent sur leur passage ; mais aussi de la lumière qui ne s’éteint pas même dans l’obscurité la plus totale.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/vh6kpnia-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/la-bola-negra-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656099a93885d56da79feaeeae0398c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Séance présentée",
+     "texte": "par Costis Filippou, de l'équipe du cinéma",
+     "quand": "mercredi 16 décembre 20:15",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036461&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2026-12-16",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036460&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-16-1400"
+    },
+    {
+     "date": "2026-12-16",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": "Séance présentée",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036461&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-16-2015"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "14:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036452&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-17-1445"
+    },
+    {
+     "date": "2026-12-17",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036462&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-17-1800"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036463&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-18-1600"
+    },
+    {
+     "date": "2026-12-18",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036464&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-18-2045"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036465&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-19-1400"
+    },
+    {
+     "date": "2026-12-19",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036466&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-19-2030"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036467&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-20-1045"
+    },
+    {
+     "date": "2026-12-20",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036468&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-20-1730"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036469&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-21-1400"
+    },
+    {
+     "date": "2026-12-21",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036470&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-21-2015"
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "13:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036471&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-22-1345"
+    },
+    {
+     "date": "2026-12-22",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036485&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-22-1815"
+    }
+   ],
+   "titre": "La Bola Negra",
    "section": "A l'affiche en ce moment",
    "categories": [
     "a-laffiche"
@@ -625,120 +730,6 @@
     }
    ],
    "titre": "Barça Zou",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "il-faut-bruler-maman",
-   "url": "https://atalante-cinema.org/film/il-faut-bruler-maman/",
-   "titreFiche": "IL FAUT BRÛLER MAMAN",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h21",
-   "realisateur": "Albert Dupontel",
-   "acteurs": "Louise Coldefy, Julia Piaton, Artus, Albert Dupontel...",
-   "distinctions": "",
-   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
-   "avis": "Comme le soulignent nos amis d’Utopia, Albert Dupontel et le cinéma, c’est une longue histoire d’amour vache de trente ans, et née avec BERNiE, manifeste-punk en 1996. Depuis, il prend soin de peaufiner ses films, en auteur inclassable et artisan consciencieux, dont l’humour noir grinçant se teinte d’une irrépressible tendresse pour les marginaux. Il s’est essayé au classicisme flamboyant avec le multi-césarisé AU REVOiR LÀ-HAUT, nous a emballé avec NEUF MOiS FERME, et moins convaincu avec SECOND TOUR, un peu trop sérieux pour convaincre. C’est dire qu’on l’attend donc au tournant avec ce nouvel opus qui revient aux sources de son cinéma, la comédie grinçante…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/10/d2z39n5c-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/10/il-faut-bruler-maman.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377650bbaa93892fd41819c96ca930b98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-15",
-     "heure": "18:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAVK3D#showsession?id=emsx054100036398&ps=EMS0541",
-     "passee": false,
-     "id": "il-faut-bruler-maman-2026-12-15-1845"
-    }
-   ],
-   "titre": "Il faut brûler Maman",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "lage-dor",
-   "url": "https://atalante-cinema.org/film/lage-dor/",
-   "titreFiche": "L'ÂGE D'OR",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h53",
-   "realisateur": "Bérenger Thouin",
-   "acteurs": "Souheila Yacoub, Vassili Schneider, Pierre-Antoine Billon",
-   "distinctions": "",
-   "synopsis": "La vie hors-norme de Jeanne Lavaur n’appartient qu’à elle-même. Elle traverse le XXème siècle et défie son destin, depuis son enfance dans la boucherie de ses parents jusqu’à son rêve de devenir comtesse. D’une guerre à l’autre, du Paris des années folles au Brésil, son chemin croise l’Histoire et embrasse le monde, aux côtés de Guillaume de Barante et de l’intrépide Céleste…",
-   "avis": "On peut être frappé aussi bien par l’ambition romanesque de ce premier film (fresque sur la destinée d’une femme qui rejoint celle des femmes du XXème siècle, à la manière des ARMOiRES ViDES de Laurent Mauvignier) que sa prouesse technologique, le film mêlant subtilement archives d’actualités de l’époque avec le récit de fiction. Qu’on soit convaincu ou pas par l’entreprise, le résultat est assez sidérant…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/qu8izg6x-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/lage-dor-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377657599a938a6d544ad98ceceab5098c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-15",
-     "heure": "18:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRCEY4K#showsession?id=emsx054100036325&ps=EMS0541",
-     "passee": false,
-     "id": "lage-dor-2026-12-15-1830"
-    }
-   ],
-   "titre": "L’Âge d’or",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "les-horizons-disparus",
-   "url": "https://atalante-cinema.org/film/les-horizons-disparus/",
-   "titreFiche": "LES HORIZONS DISPARUS",
-   "pays": "CANADA",
-   "annee": "2025",
-   "duree": "1h40",
-   "realisateur": "Julien Elie",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Boca Chica, Texas. Ce hameau, enclavé entre le golfe du Mexique et le Rio Grande, vit au rythme du bruit des vagues. Mais des changements irréversibles bouleversent cette contrée sauvage : les marais ont été asséchés, les plages fermées, les maisons rachetées. L’ombre qui se profile au-dessus de la plage est celle de la fusée de 50 étages de SpaceX, d’Elon Musk, en attente d’être lancée dans l’espace…",
-   "avis": "Le cinéaste approche son sujet d’une double manière, à la fois sensorielle et scientifique. En interrogeant des amateurs qui campent pendant de longues semaines à côté des pistes de lancement des fusées, il crée le profil d’une Amérique toujours fascinée par la grandeur. Parallèlement, il accueille la parole des universitaires et autres chercheurs qui alertent sur les dangers écologiques aux conséquences néfastes dus à la libéralisation de la science de l’espace. Au-delà de son sujet, le film nous saisit surtout par les images qui rappellent les œuvres futuristes des années 60. Le noir et blanc choisi donne une dimension intemporelle nous rappelant la cupidité de l’espèce humaine à vouloir sans cesse dominer…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/8ckwfo3y-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/les-horizons-diparus-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776548ada938a4d475b89ddbcca14498c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-15",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQLMD#showsession?id=emsx054100036329&ps=EMS0541",
-     "passee": false,
-     "id": "les-horizons-disparus-2026-12-15-2045"
-    }
-   ],
-   "titre": "Les Horizons disparus",
    "section": "A l'affiche en ce moment",
    "categories": [
     "a-laffiche"
@@ -820,90 +811,6 @@
    "section": "A l'affiche en ce moment",
    "categories": [
     "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "arrebato",
-   "url": "https://atalante-cinema.org/film/arrebato/",
-   "titreFiche": "ARREBATO",
-   "pays": "ESPAGNE",
-   "annee": "1979",
-   "duree": "1h55",
-   "realisateur": "Iván Zulueta",
-   "acteurs": "Eusebio Poncela, Cecilia Roth, Will More",
-   "distinctions": "",
-   "synopsis": "Un réalisateur de film d’horreur de troisième zone en panne de créativité, une actrice héroïnomane qui a joué dans ses derniers nanars et un mec vaguement autiste qui capte sa vie quotidienne en Super-8 dans le but de réaliser un chef d’œuvre ultime… Une réflexion sur le rapport morbide à la cinéphilie et plus généralement à l’image.\n\nInterdit aux moins de 12 ans",
-   "avis": "« Expérimental et visionnaire, le deuxième long métrage de l’Espagnol sur un réalisateur de film d’horreur vampirisé ressort plus de quarante ans après ». Libération",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/0172qag6-439x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/arrebato-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656990a93883cd4da2c69ad3f17e98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [],
-   "titre": "Arrebato",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "leffet-retro"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "si-tu-tends-loreille",
-   "url": "https://atalante-cinema.org/film/si-tu-tends-loreille/",
-   "titreFiche": "SI TU TENDS L'OREILLE",
-   "pays": "JAPON",
-   "annee": "1995",
-   "duree": "1h50",
-   "realisateur": "Yoshifumi Kondo",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Shizuku, 14 ans, est une collégienne passionnée de lecture et de musique. Un jour, elle découvre qu’un mystérieux inconnu emprunte systématiquement les mêmes livres qu’elle à la bibliothèque. Intriguée, elle se lance à sa recherche et rencontre Seiji, un jeune luthier en herbe déterminé à réaliser son rêve. Entre Tokyo et les collines verdoyantes de la campagne japonaise, leur amitié se transforme en une belle histoire d’amour et de persévérance.",
-   "avis": "Resté inédit au cinéma jusqu’à aujourd’hui, ce beau film sensible est le tout premier « Ghibli » à ne pas avoir été réalisé par l’un des fondateurs du studio, Hayao Miyazaki et Isao Takahata. Les deux hommes en ont confié la réalisation à l’un de leurs principaux animateurs, Yoshifumi Kondo. Autre particularité, la romance entre Shizuku et Seiji ne se double pas de monde parallèle ni de créatures fantastiques. C’est sans les débordements imaginaires coutumiers des productions du studio que leur idylle se noue et se déploie. De manière inattendue, c’est donc par son réalisme et sa modestie que cette histoire nous séduit et nous emporte.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/lnf05amm-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/si-tu-tends-loreille-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656e86a938c6d26da5c5d8dc826298c6.mp4"
-   },
-   "evenements": [],
-   "seances": [],
-   "titre": "Si tu tends l’oreille",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "jeune-public"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "le-merveilleux-hiver-de-tom-le-chat",
-   "url": "https://atalante-cinema.org/film/le-merveilleux-hiver-de-tom-le-chat/",
-   "titreFiche": "LE MERVEILLEUX HIVER DE TOM LE CHAT",
-   "pays": "PAYS-BAS",
-   "annee": "2026",
-   "duree": "1h02",
-   "realisateur": "Joost Van den Bosch, Erik Verkerk",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Les enfants, vous vous souvenez de Tom, le petit chat roux, toujours accompagné de son amie Chat-Souris ? Imaginez un peu : cet hiver, ils vont découvrir la neige pour la première fois ! Mais les deux compères vont aussi faire la connaissance de leur nouveau voisin : un énorme chien tout poilu, qui se lance très vite à leur poursuite… Que la course en luge commence !",
-   "avis": "Espièglerie et malice sont toujours au programme de ces nouvelles aventures domestiques de Tom le chat et de ses complices. On retrouve également les savoureux clins d’œil aux personnages en voix-off qui sont la singularité de ces productions bataves. Une histoire parfaite à partager en famille pour ce mois de décembre – pas forcément très enneigé – mais qui nous conduit tout de même doucement vers l’hiver…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/7y0wytko-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/le-merveilleux-hiver-de-tom-le-chat-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655c8ca938a2db4a87ca96b1fc0798c6.mp4"
-   },
-   "evenements": [],
-   "seances": [],
-   "titre": "Le Merveilleux hiver de Tom le chat",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "jeune-public"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
@@ -1136,181 +1043,6 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
-   "slug": "la-bola-negra-2",
-   "url": "https://atalante-cinema.org/film/la-bola-negra-2/",
-   "titreFiche": "LA BOLA NEGRA",
-   "pays": "ESPAGNE",
-   "annee": "2026",
-   "duree": "2h40",
-   "realisateur": "Javier Ambrossi, Javier Calvo",
-   "acteurs": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Lola Dueñas, Penelope Cruz",
-   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
-   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d’héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
-   "avis": "Quelle est cette mystérieuse “boule noire” ? Le duo des réalisateurs déjà pas mal connu par des séries notables s’est lancé dans une histoire fascinante, qui commence par quatre pages de l’œuvre éponyme et inachevée de Lorca et termine de nos jours en empruntant une narration à trois voix composant une œuvre d’une richesse démente. Car, oui, rares sont les films qui arrivent à introduire tellement d’éléments en traversant les époques et les lieux avec tant d’élégance et de finesse. Grâce au montage ingénieux nous sommes saisis par une histoire qui ne cesse de se compléter comme un puzzle aux mille morceaux éparpillés. Plutôt que d’essayer de vous résumer le film qui nous mènerait vers des raccourcis maladroits, nous préférons partager une réflexion : LA BOLA NEGRA nous parle de l’arrivée des ténèbres et des plaies ouvertes qu’elles laissent sur leur passage ; mais aussi de la lumière qui ne s’éteint pas même dans l’obscurité la plus totale.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/vh6kpnia-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/la-bola-negra-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656099a93885d56da79feaeeae0398c6.mp4"
-   },
-   "evenements": [
-    {
-     "titre": "Séance présentée",
-     "texte": "par Costis Filippou, de l'équipe du cinéma",
-     "quand": "mercredi 16 décembre 20:15",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036461&ps=EMS0541"
-    }
-   ],
-   "seances": [
-    {
-     "date": "2026-12-16",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036460&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-16-1400"
-    },
-    {
-     "date": "2026-12-16",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": "Séance présentée",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036461&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-16-2015"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "14:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036452&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-17-1445"
-    },
-    {
-     "date": "2026-12-17",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036462&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-17-1800"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036463&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-18-1600"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036464&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-18-2045"
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036465&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-19-1400"
-    },
-    {
-     "date": "2026-12-19",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036466&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-19-2030"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036467&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-20-1045"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036468&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-20-1730"
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036469&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-21-1400"
-    },
-    {
-     "date": "2026-12-21",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036470&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-21-2015"
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "13:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036471&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-22-1345"
-    },
-    {
-     "date": "2026-12-22",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036485&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-22-1815"
-    }
-   ],
-   "titre": "La Bola Negra",
-   "section": "Prochainement à l'Atalante",
-   "categories": [
-    "prochainement"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
    "slug": "je-vois-des-immeubles-tomber-comme-la-foudre",
    "url": "https://atalante-cinema.org/film/je-vois-des-immeubles-tomber-comme-la-foudre/",
    "titreFiche": "JE VOIS DES IMMEUBLES TOMBER COMME LA FOUDRE",
@@ -1412,9 +1144,9 @@
     }
    ],
    "titre": "Je vois des immeubles tomber comme la foudre",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
@@ -1510,9 +1242,9 @@
     }
    ],
    "titre": "Paper Tiger",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
   }
