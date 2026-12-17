@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:le-faux-soir-2027-01-17-1800@seances-atalante
+DTSTAMP:20270117T170000Z
+DTSTART:20270117T170000Z
+DTEND:20270117T191500Z
+SUMMARY:🎬 Le Faux Soir
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Le Faux Soir\nde Michaël R. Roskam\nBilletterie : https://www
+ .ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036847&ps=EMS
+ 0541\nhttps://atalante-cinema.org/film/le-faux-soir/
+URL:https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx05410
+ 0036847&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Le Faux Soir à 18:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Le Faux Soir
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

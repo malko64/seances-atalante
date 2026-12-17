@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:le-temps-des-animaux-2027-01-03-1700@seances-atalante
+DTSTAMP:20270103T160000Z
+DTSTART:20270103T160000Z
+DTEND:20270103T172400Z
+SUMMARY:🎬 Le temps des animaux
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Le temps des animaux\nde Vincent Chabloz\nAvant-première !\nB
+ illetterie : https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id
+ =emsx054100036722&ps=EMS0541\nhttps://atalante-cinema.org/film/le-temps-d
+ es-animaux/
+URL:https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx05410
+ 0036722&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Le temps des animaux à 17:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Le temps des animaux
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

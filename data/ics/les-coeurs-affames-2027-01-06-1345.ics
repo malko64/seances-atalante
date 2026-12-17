@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:les-coeurs-affames-2027-01-06-1345@seances-atalante
+DTSTAMP:20270106T124500Z
+DTSTART:20270106T124500Z
+DTEND:20270106T142800Z
+SUMMARY:🎬 Les Cœurs affamés (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Les Cœurs affamés\nde Nanni Moretti\nBilletterie : https://w
+ ww.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036769&ps=E
+ MS0541\nhttps://atalante-cinema.org/film/les-coeurs-affames/
+URL:https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx05410
+ 0036769&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Les Cœurs affamés (VOST) à 13:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Les Cœurs affamés (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

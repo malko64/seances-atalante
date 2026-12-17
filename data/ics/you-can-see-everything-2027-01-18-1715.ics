@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:you-can-see-everything-2027-01-18-1715@seances-atalante
+DTSTAMP:20270118T161500Z
+DTSTART:20270118T161500Z
+DTEND:20270118T190900Z
+SUMMARY:🎬 You Can See Everything (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:You Can See Everything\nde Nathan Fielder\, Lance Oppenheim\nB
+ illetterie : https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id
+ =emsx054100036908&ps=EMS0541\nhttps://atalante-cinema.org/film/you-can-se
+ e-everything/
+URL:https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx05410
+ 0036908&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : You Can See Everything (VOST) à 17:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : You Can See Everything (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

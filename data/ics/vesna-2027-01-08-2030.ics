@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vesna-2027-01-08-2030@seances-atalante
+DTSTAMP:20270108T193000Z
+DTSTART:20270108T193000Z
+DTEND:20270108T211100Z
+SUMMARY:🎬 Vesna (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Vesna\nde Rostislav Kirpičenko\nRencontre\nBilletterie : http
+ s://www.ticketingcine.com/EMS0541/FR4KK55#showsession?id=emsx054100036793
+ &ps=EMS0541\nhttps://atalante-cinema.org/film/vesna/
+URL:https://www.ticketingcine.com/EMS0541/FR4KK55#showsession?id=emsx05410
+ 0036793&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Vesna (VOST) à 20:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Vesna (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

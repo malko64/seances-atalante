@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:un-monde-entre-nous-2027-01-12-1400@seances-atalante
+DTSTAMP:20270112T130000Z
+DTSTART:20270112T130000Z
+DTEND:20270112T145700Z
+SUMMARY:🎬 Un Monde entre nous (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Un Monde entre nous\nde Kohei Kadowaki\nBilletterie : https://
+ www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036801&ps=
+ EMS0541\nhttps://atalante-cinema.org/film/un-monde-entre-nous/
+URL:https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx05410
+ 0036801&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Un Monde entre nous (VOST) à 14:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Un Monde entre nous (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

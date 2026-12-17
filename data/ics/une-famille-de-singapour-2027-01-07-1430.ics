@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:une-famille-de-singapour-2027-01-07-1430@seances-atalante
+DTSTAMP:20270107T133000Z
+DTSTART:20270107T133000Z
+DTEND:20270107T160700Z
+SUMMARY:🎬 Une famille de Singapour (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Une famille de Singapour\nde Anthony Chen\nBilletterie : https
+ ://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036792&
+ ps=EMS0541\nhttps://atalante-cinema.org/film/une-famille-de-singapour/
+URL:https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx05410
+ 0036792&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Une famille de Singapour (VOST) à 14:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Une famille de Singapour (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

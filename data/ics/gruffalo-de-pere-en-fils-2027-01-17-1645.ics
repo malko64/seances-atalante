@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gruffalo-de-pere-en-fils-2027-01-17-1645@seances-atalante
+DTSTAMP:20270117T154500Z
+DTSTART:20270117T154500Z
+DTEND:20270117T174500Z
+SUMMARY:🎬 Gruffalo\, de père en fils
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Gruffalo\, de père en fils\nde Max Lang\, Jakob Schuh\, Johan
+ nes Weiland\, Uwe Heidschötter\nBilletterie : https://www.ticketingcine.
+ com/EMS0541/FRYS0P2#showsession?id=emsx054100036857&ps=EMS0541\nhttps://a
+ talante-cinema.org/film/gruffalo-de-pere-en-fils/
+URL:https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx05410
+ 0036857&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Gruffalo\, de père en fils à 16:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Gruffalo\, de père en fils
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:le-journal-dune-femme-de-chambre-2027-01-19-2030@seances-atalante
+DTSTAMP:20270119T193000Z
+DTSTART:20270119T193000Z
+DTEND:20270119T210400Z
+SUMMARY:🎬 Le Journal d’une femme de chambre
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Le Journal d’une femme de chambre\nde Radu Jude\nRencontre\n
+ Billetterie : https://www.ticketingcine.com/EMS0541/FRK1YLF#showsession?i
+ d=emsx054100036882&ps=EMS0541\nhttps://atalante-cinema.org/film/le-journa
+ l-dune-femme-de-chambre/
+URL:https://www.ticketingcine.com/EMS0541/FRK1YLF#showsession?id=emsx05410
+ 0036882&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Le Journal d’une femme de chambre à 20:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Le Journal d’une femme de chambre
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

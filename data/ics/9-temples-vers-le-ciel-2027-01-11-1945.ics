@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9-temples-vers-le-ciel-2027-01-11-1945@seances-atalante
+DTSTAMP:20270111T184500Z
+DTSTART:20270111T184500Z
+DTEND:20270111T210500Z
+SUMMARY:🎬 9 Temples vers le ciel (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:9 Temples vers le ciel\nde Sompot Chidgasornpongse\nBilletteri
+ e : https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx0541
+ 00036783&ps=EMS0541\nhttps://atalante-cinema.org/film/9-temples-vers-le-c
+ iel/
+URL:https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx05410
+ 0036783&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : 9 Temples vers le ciel (VOST) à 19:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : 9 Temples vers le ciel (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

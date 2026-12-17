@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chercheurs-2027-01-17-1115@seances-atalante
+DTSTAMP:20270117T101500Z
+DTSTART:20270117T101500Z
+DTEND:20270117T120400Z
+SUMMARY:🎬 Chercheurs
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Chercheurs\nde Aurélien Peilloux\nBilletterie : https://www.t
+ icketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036888&ps=EMS05
+ 41\nhttps://atalante-cinema.org/film/chercheurs/
+URL:https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx05410
+ 0036888&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Chercheurs à 11:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Chercheurs
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

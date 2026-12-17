@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wildwood-la-prophetie-de-la-foret-2027-01-10-1345@seances-atalante
+DTSTAMP:20270110T124500Z
+DTSTART:20270110T124500Z
+DTEND:20270110T145600Z
+SUMMARY:🎬 Wildwood la prophétie de la forêt
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Wildwood la prophétie de la forêt\nde Travis Knight\nBillett
+ erie : https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx0
+ 54100036824&ps=EMS0541\nhttps://atalante-cinema.org/film/wildwood-la-prop
+ hetie-de-la-foret/
+URL:https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx05410
+ 0036824&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Wildwood la prophétie de la forêt à 13:45
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Wildwood la prophétie de la forêt
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

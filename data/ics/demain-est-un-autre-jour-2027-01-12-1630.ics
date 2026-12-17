@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:demain-est-un-autre-jour-2027-01-12-1630@seances-atalante
+DTSTAMP:20270112T153000Z
+DTSTART:20270112T153000Z
+DTEND:20270112T165400Z
+SUMMARY:🎬 Demain est un autre jour (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Demain est un autre jour\nde Douglas Sirk\nBilletterie : https
+ ://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036804&
+ ps=EMS0541\nhttps://atalante-cinema.org/film/demain-est-un-autre-jour/
+URL:https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx05410
+ 0036804&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Demain est un autre jour (VOST) à 16:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Demain est un autre jour (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

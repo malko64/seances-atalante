@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-17T12:58:13+00:00",
+ "misAJour": "2026-12-17T19:42:49+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -62,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036476&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-17-1545"
     },
     {
@@ -328,7 +328,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036400&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-17-1615"
     },
     {
@@ -570,7 +570,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036452&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-17-1445"
     },
     {
@@ -580,7 +580,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036462&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-17-1800"
     },
     {
@@ -842,6 +842,206 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
      "passee": false,
      "id": "la-bola-negra-2-2026-12-31-1415"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036676&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-01-2015"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036677&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-02-1745"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036678&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-03-1430"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "19:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036679&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-03-1945"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036680&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-04-1415"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036681&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-04-1715"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036682&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-05-1430"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036683&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-05-2000"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036790&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-06-1745"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036754&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-07-1715"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036755&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-08-2000"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036756&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-09-1745"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036757&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-10-1045"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036758&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-11-1430"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036834&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-13-1715"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036835&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-14-2000"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036836&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-15-1430"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "13:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036837&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-17-1345"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036838&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-18-1430"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036839&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-19-1430"
     }
    ],
    "titre": "La Bola Negra",
@@ -926,7 +1126,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036405&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "route-algericaine-2026-12-17-1830"
     },
     {
@@ -998,6 +1198,36 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036657&ps=EMS0541",
      "passee": false,
      "id": "route-algericaine-2026-12-28-2045"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036742&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2027-01-01-1845"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036751&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2027-01-04-2030"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "19:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036752&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2027-01-05-1900"
     }
    ],
    "titre": "Route Algéricaine",
@@ -1216,6 +1446,36 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
      "passee": false,
      "id": "carmen-loiseau-rebelle-2026-12-31-1100"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "15:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036743&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-01-1500"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036813&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-06-1400"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036822&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-09-1415"
     }
    ],
    "titre": "Carmen, l’oiseau rebelle",
@@ -1392,7 +1652,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036437&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-17-1815"
     },
     {
@@ -1514,6 +1774,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036640&ps=EMS0541",
      "passee": false,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-29-2045"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036720&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2027-01-03-2030"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036725&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2027-01-05-1615"
     }
    ],
    "titre": "Je vois des immeubles tomber comme la foudre",
@@ -1550,7 +1830,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036447&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-17-2030"
     },
     {
@@ -1790,6 +2070,96 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
      "passee": false,
      "id": "une-famille-de-singapour-2026-12-31-1715"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "15:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036695&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-01-1515"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036706&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-02-1800"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036707&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-03-1400"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036708&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-04-1745"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036709&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-05-2015"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036792&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-07-1430"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036777&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-08-1700"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "16:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036800&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-11-1645"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-12-1415"
     }
    ],
    "titre": "Une famille de Singapour",
@@ -1888,6 +2258,76 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
      "passee": false,
      "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036728&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-01-2100"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036729&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-02-1615"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036730&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-03-1415"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "21:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036731&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-05-2115"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036820&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-08-1630"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036827&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-10-2045"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036828&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-11-1600"
     }
    ],
    "titre": "The Baltimorons – Noël à Baltimore",
@@ -1956,6 +2396,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036738&ps=EMS0541",
      "passee": false,
      "id": "everybody-digs-bill-evans-2026-12-30-1800"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036746&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2027-01-02-1415"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036753&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2027-01-05-1700"
     }
    ],
    "titre": "Everybody Digs Bill Evans",
@@ -1983,7 +2443,14 @@
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776562a5a938d9d316abc0e7c6bd5898c6.mp4"
    },
-   "evenements": [],
+   "evenements": [
+    {
+     "titre": "Ciné-bébé",
+     "texte": "Séance ouverte à tous, conçue pour les parents et leurs nouveau-nés",
+     "quand": "vendredi 8 janvier 14:15",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036821&ps=EMS0541"
+    }
+   ],
    "seances": [
     {
      "date": "2026-12-30",
@@ -2024,6 +2491,246 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
      "passee": false,
      "id": "les-coeurs-affames-2026-12-31-1630"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036686&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-01-1815"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "15:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036687&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-02-1545"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036688&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-02-2045"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036689&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-03-1100"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036690&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-03-1745"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036723&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-04-1400"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036691&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-04-2015"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036724&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-05-1400"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036692&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-05-1745"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "13:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036769&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-06-1345"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036770&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-06-1830"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036771&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-07-2030"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": "Ciné-bébé",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036821&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-08-1415"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036772&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-10-1400"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036773&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-10-2030"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036774&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-11-1745"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036775&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-12-1615"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036776&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-12-2045"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036868&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-13-1415"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036872&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-15-2100"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036876&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-16-1630"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036877&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-17-2045"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "15:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036909&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-18-1500"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036884&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-19-1615"
     }
    ],
    "titre": "Les Cœurs affamés",
@@ -2082,6 +2789,176 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
      "passee": false,
      "id": "the-last-pickpocket-in-new-york-2026-12-31-1830"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "15:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036699&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-01-1515"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036696&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-02-1400"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036700&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-02-2100"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036701&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-03-1845"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036702&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-04-1600"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036703&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-04-2045"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036704&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-05-1830"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "15:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036816&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-07-1500"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036794&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-08-1615"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036795&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-09-1630"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036825&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-10-1100"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036830&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-11-2015"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036802&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-12-1815"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036867&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-13-1845"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036902&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-15-1630"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036878&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-17-1400"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036911&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-19-2045"
     }
    ],
    "titre": "The last pickpocket in New York",
@@ -2140,6 +3017,106 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
      "passee": false,
      "id": "9-temples-vers-le-ciel-2026-12-31-1730"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036716&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-01-2030"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036721&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-03-1045"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036750&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-04-1430"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036780&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-07-2000"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036781&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-09-2030"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036782&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-10-1400"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "19:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036783&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-11-1945"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036870&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-14-2015"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036904&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-16-1415"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036881&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-18-1800"
     }
    ],
    "titre": "9 Temples vers le ciel",
@@ -2155,14 +3132,14 @@
    "titreFiche": "YOU CAN SEE EVERYTHING",
    "pays": "ÉTATS-UNIS",
    "annee": "2026",
-   "duree": "2h55",
+   "duree": "2h54",
    "realisateur": "Nathan Fielder, Lance Oppenheim",
-   "acteurs": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried, Christopher Abbott",
+   "acteurs": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried",
    "distinctions": "",
-   "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement. Avec YOU CAN SEE EVERYTHING, Nathan Fielder et Lance Oppenheim repoussent les frontières du cinéma et nous entraînent dans une expérience aussi troublante qu’imprévisible",
-   "avis": "",
+   "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien. Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement.",
+   "avis": "Déjà considéré comme un phénomène aux Etats-Unis (où ce documentaire de trois heures a rencontré un succès équivalent au FAHRENHEiT 9/11 de Michael Moore), YOU CAN SEE EVERYTHiNG est l’un des films les plus attendus de cette fin d’année. Lance Oppenheim et son interviewer Nathan Fielder – connu pour ses séries comiques parodiant les émissions de télé-réalité – proposent un dispositif filmique aux accents hitchcockiens, où la transparence affichée (la promesse de tout dire) côtoie l’opacité la plus totale, et qui brouille constamment les frontières entre fiction et réalité. Une expérience aussi troublante qu’imprévisible.",
    "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/nsqew2w0-488x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/lietx.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/you-can-see-everything-1.jpg",
    "bandeAnnonce": {
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656fa8a938b6a91696b5fad28c5c98c6.mp4"
@@ -2178,6 +3155,126 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036732&ps=EMS0541",
      "passee": false,
      "id": "you-can-see-everything-2026-12-30-2000"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036717&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-01-1715"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036733&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-02-2000"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036734&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-03-1730"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036735&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-04-1715"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "13:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036736&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-05-1345"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "15:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036812&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-06-1545"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036823&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-09-2015"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036798&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-10-1730"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036832&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-12-1715"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036869&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-14-1430"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036901&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-15-2015"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036908&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2027-01-18-1715"
     }
    ],
    "titre": "You Can See Everything",
@@ -2188,19 +3285,144 @@
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
   {
+   "slug": "demain-est-un-autre-jour",
+   "url": "https://atalante-cinema.org/film/demain-est-un-autre-jour/",
+   "titreFiche": "DEMAIN EST UN AUTRE JOUR",
+   "pays": "ÉTATS-UNIS",
+   "annee": "1956",
+   "duree": "1h24",
+   "realisateur": "Douglas Sirk",
+   "acteurs": "Barbara Stanwyck, Fred MacMurray, Joan Bennett",
+   "distinctions": "",
+   "synopsis": "Le riche propriétaire d’une fabrique de jouets retrouve son amour de jeunesse et cette rencontre remet en question son mariage, sa vie familiale et toute son existence bourgeoise…",
+   "avis": "Le mélodrame hollywoodien est pour toujours lié à Douglas Sirk. Entre ses deux chefs-d’œuvre en Technicolor, TOUT CE QUE LE CiEL PERMET (1955) et ÉCRiT SUR DU VENT (1956), s’était glissée une perle en noir et blanc, DEMAiN EST UN AUTRE JOUR, invisible depuis trente ans. Ancré dans la banalité d’intérieurs domestiques, le film s’écarte de la flamboyance habituelle pour livrer un de ces récits cruels dont le cinéaste des bonheurs impossibles a le secret…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/59552t99-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/demain-est-un-autre-jour-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-01",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036744&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-01-1700"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036745&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-02-1815"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036747&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-03-2045"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "16:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036826&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-10-1645"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036804&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-12-1630"
+    }
+   ],
+   "titre": "Demain est un autre jour",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement",
+    "leffet-retro"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "le-temps-des-animaux",
+   "url": "https://atalante-cinema.org/film/le-temps-des-animaux/",
+   "titreFiche": "LE TEMPS DES ANIMAUX",
+   "pays": "FRANCE",
+   "annee": "2027",
+   "duree": "1h24",
+   "realisateur": "Vincent Chabloz",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Depuis l’enfance, Vincent Chabloz nourrit une passion profonde pour Derborence, une vallée des Alpes, majestueuse et marquée par son histoire. Le cinéaste animalier nous invite à découvrir ce territoire exceptionnel à travers ceux qui l’habitent toute l’année : renards, chamois, chouettes, hermines, hirondelles de rochers, et toute la faune sauvage. Un voyage tendre et émerveillé qui célèbre la beauté du vivant et rappelle la nécessité de protéger le monde fragile auquel nous appartenons.",
+   "avis": "",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/8nwcjrsl-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/visuel-le-temps-des-animaux-3.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776575a7a93890d64eabc0d7eaaf7298c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Avant-première !",
+     "texte": "",
+     "quand": "dimanche 3 janvier 17:00",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx054100036722&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-03",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": "Avant-première !",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx054100036722&ps=EMS0541",
+     "passee": false,
+     "id": "le-temps-des-animaux-2027-01-03-1700"
+    }
+   ],
+   "titre": "Le temps des animaux",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
    "slug": "gruffalo-de-pere-en-fils",
    "url": "https://atalante-cinema.org/film/gruffalo-de-pere-en-fils/",
    "titreFiche": "GRUFFALO, DE PÈRE EN FILS",
-   "pays": "",
+   "pays": "ROYAUME-UNI",
    "annee": "2026",
    "duree": "53 min",
-   "realisateur": "Max Lang, Jakob Schuh, Johannes Weiland",
+   "realisateur": "Max Lang, Jakob Schuh, Johannes Weiland, Uwe Heidschötter",
    "acteurs": "",
    "distinctions": "",
-   "synopsis": "Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran.\n\nD’après les albums illustrés de Julia Donaldson et Axel Scheffler.\nAvec la voix de Zabou Breitman.\n\nIl n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?",
-   "avis": "",
+   "synopsis": "Une petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?\n\nSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !",
+   "avis": "Réunis opportunément au sein d’un seul et même programme, les Gruffalo, père et fils, vous enchanteront pour ce début d’année !",
    "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/fy3dqzh2-433x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/ys0p2.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/gruffalo-de-pere-en-fils-1.jpg",
    "bandeAnnonce": {
     "type": "mp4",
     "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654192a938a7d35bb9c7e3eb9b7e98c6.mp4"
@@ -2226,12 +3448,93 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
      "passee": false,
      "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036719&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-02-1645"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036748&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-03-1615"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "16:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036791&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-06-1630"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "16:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036778&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-09-1630"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036935&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-10-1615"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036898&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-13-1700"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036856&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-16-1645"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036857&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-17-1645"
     }
    ],
    "titre": "Gruffalo, de père en fils",
    "section": "Prochainement à l'Atalante",
    "categories": [
-    "prochainement"
+    "prochainement",
+    "jeune-public"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
@@ -2241,17 +3544,17 @@
    "titreFiche": "WILDWOOD LA PROPHÉTIE DE LA FORÊT",
    "pays": "ÉTATS-UNIS",
    "annee": "2026",
-   "duree": "2h12",
+   "duree": "2h11",
    "realisateur": "Travis Knight",
-   "acteurs": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
+   "acteurs": "",
    "distinctions": "",
-   "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
-   "avis": "",
+   "synopsis": "Portland, nord-est des États-Unis. Prue est une jeune adolescente rebelle : malgré l’interdiction de ses parents de sortir son petit frère surprotégé, elle part en balade avec lui ! Cette joyeuse sortie vire malheureusement au drame, et entraîne l’intrépide Prue, accompagnée de Curtis, son camarade plus timoré, dans une forêt mystérieuse, aux confins du monde réel, où bien des aventures les attendent…",
+   "avis": "Les studios d’animation Laika se sont établi une solide réputation en quelques titres dont CORALiNE ou KUBO. Avec ce dernier opus, on embarque pour une épopée ébouriffante, à la fois intime et pleine de fougue. Ce conte initiatique est peuplé de personnages étonnants, parfois drôles, parfois terrifiants, toujours inattendus. En suivant Prue et Curtis, nous découvrons un monde fascinant où se jouent et se déjouent tragédies, sortilèges et secrets. Le film frappe par sa beauté visuelle : ses décors somptueux, ses lumières magnifiant le clair-obscur, ses personnages expressifs et sa mise en scène virevoltante. Difficile parfois de croire qu’il s’agit bien d’une animation en stop motion, avec des marionnettes animées image par image, tant la fluidité et la densité des séquences repoussent les limites de cette technique.",
    "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/7ndbmm2w-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/2oc88.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/wildwood-3-e1797513487511.jpeg",
    "bandeAnnonce": {
     "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b37765708da938c5c879b9a5fcf5977698c6.mp4"
+    "url": "${url}"
    },
    "evenements": [],
    "seances": [
@@ -2274,14 +3577,1250 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
      "passee": false,
      "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036718&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-02-1415"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "10:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036749&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-03-1045"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036788&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-06-1400"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036797&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-09-1400"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "13:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036824&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-10-1345"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036896&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-13-1415"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036907&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-17-1400"
     }
    ],
    "titre": "Wildwood la prophétie de la forêt",
    "section": "Prochainement à l'Atalante",
    "categories": [
-    "prochainement"
+    "prochainement",
+    "jeune-public"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "le-fils-ideal",
+   "url": "https://atalante-cinema.org/film/le-fils-ideal/",
+   "titreFiche": "LE FILS IDÉAL",
+   "pays": "JAPON",
+   "annee": "2027",
+   "duree": "2h06",
+   "realisateur": "Hirokazu Kore-eda",
+   "acteurs": "Haruka Ayase, Daigo Yamamoto, Rimu Kuwaki",
+   "distinctions": "Festival de Cannes 2026 - En Compétition",
+   "synopsis": "Dans un futur proche, Otone et son mari Kensuke, qui ont perdu leur enfant, se voient proposer un robot humanoïde totalement identique à leur fils…",
+   "avis": "Nul autre que Hirokazu Kore-eda ne parvient à raconter avec autant de délicatesse des histoires où se mêlent, sans jamais s’opposer, douceur et douleurs. Une alchimie dont il possède le secret, un secret se trouvant sans doute dans la maitrise totale de son art : de l’écriture à la mise en scène en passant par le montage, étape trop souvent sous-estimée qui donne pourtant à l’ensemble sa structure émotionnelle. Il nous embarque ici une fois encore dans ce qui est à la fois la matrice et la source d’inspiration de tout son cinéma : la famille. […] Explorant une fois encore ces liens invisibles, ceux qui pourtant nous maintiennent accrochés à la vie, le grand réalisateur japonais aborde aussi, au-delà du deuil, la question complexe et presque philosophique de la conscience des machines créées par l’homme. (Merci aux cinémas Utopia)",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/chfp21qf-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/le-fils-ideal-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776555aca938b3db519bc4e4f2a84498c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-06",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036759&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-06-1600"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036760&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-06-2030"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "14:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036761&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-07-1445"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036784&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-07-1730"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036762&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-08-1430"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036785&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-08-1800"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036763&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-09-1400"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036764&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-09-2045"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036786&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-10-1100"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036765&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-10-1800"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036787&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-11-1415"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036766&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-11-2000"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "13:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036767&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-12-1345"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036768&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-12-1815"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036897&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-13-1815"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "14:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036850&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-14-1445"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036871&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-15-1615"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036851&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-15-2045"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036852&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-16-1800"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036879&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-17-1600"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036853&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-17-2030"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036854&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-18-1745"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR0X03L#showsession?id=emsx054100036855&ps=EMS0541",
+     "passee": false,
+     "id": "le-fils-ideal-2027-01-19-2015"
+    }
+   ],
+   "titre": "Le Fils idéal",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "un-monde-entre-nous",
+   "url": "https://atalante-cinema.org/film/un-monde-entre-nous/",
+   "titreFiche": "UN MONDE ENTRE NOUS",
+   "pays": "JAPON",
+   "annee": "2026",
+   "duree": "1h57",
+   "realisateur": "Kohei Kadowaki",
+   "acteurs": "",
+   "distinctions": "Festival du film d’animation d’Annecy - En compétition",
+   "synopsis": "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années.",
+   "avis": "Les préoccupations propres à l’enfance sont merveilleusement retranscrites dans cette narration qui s’efforce d’épouser le point de vue des deux protagonistes. Leur imagination prend vie, mais aussi leurs peurs, lorsque les perspectives se déforment dans des séquences proches de l’horreur. Le scénario se déploie librement, et l’animation nous transporte d’un registre à l’autre, des traits bruts à l’aquarelle. Tous les détails ont leur place, « les petits instants du quotidien », tout comme les gestes les plus imprévisibles des enfants, captés grâce à la rotoscopie. Et plus les années passent, plus le film s’assombrit, avec une impression mélancolique qui s’installe, celle d’être étranger à soi-même (le sentiment d’être un alien, comme le suggère le titre original). C’est avec une vraie puissance formelle que Kadowaki raconte comment un évènement apparemment insignifiant peut avoir un impact sur toute une vie (par Luzio, animateur du ciné-club Les Passagers).",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/tmfm7sbn-433x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/un-monde-entre-nous-1.png",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654fd1a93880dc5184b7eed7a70798c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Ciné-club Passagers",
+     "texte": "Séance présentée par les étudiants du ciné-club les Passagers",
+     "quand": "mercredi 6 janvier 20:45",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036789&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-06",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": "Ciné-club Passagers",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036789&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-06-2045"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036817&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-07-1830"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036818&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-08-2030"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036819&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-09-1615"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036799&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-10-2015"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036801&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-12-1400"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036899&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-14-2030"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036875&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-16-1830"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRHM9RA#showsession?id=emsx054100036906&ps=EMS0541",
+     "passee": false,
+     "id": "un-monde-entre-nous-2027-01-17-1630"
+    }
+   ],
+   "titre": "Un Monde entre nous",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "roma-elastica",
+   "url": "https://atalante-cinema.org/film/roma-elastica/",
+   "titreFiche": "ROMA ELASTICA",
+   "pays": "ITALIE",
+   "annee": "2026",
+   "duree": "1h47",
+   "realisateur": "Bertrand Mandico",
+   "acteurs": "Marion Cotillard, Noémie Merlant, Martina Scrinzi, Isabella Ferrari",
+   "distinctions": "",
+   "synopsis": "1982. Eddie est une actrice qui a eu son heure de gloire américaine. Accompagnée de Valentina, sa fidèle maquilleuse, elle accepte le rôle principal d’un film de science-fiction tourné à Rome, qui pourrait bien être son ultime film…",
+   "avis": "Hommage délirant aux derniers feux de l’âge d’or du cinéma italien et de ses grandes stars, ROMA ELASTiCA se pose comme un pastiche monstrueux et grotesque du 8 ½ de Fellini, interrogeant le processus de fabrication du glamour jusque dans ses mécanismes les plus vampiriques, de la marchandisation des corps à l’hypersexualisation des actrices. En star surexposée, incandescente et paumée, Marion Cotillard se jette dans l’arène « méta » et compose avec Noémie Merlant un duo professionnel et amoureux inclassable : deux louves lâchées dans un jeu obsessionnel et féroce contre les tentacules de l’industrie du spectacle. (Merci à l’American Cosmograph).",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/wvwf92w0-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/roma-elastica-1-scaled.jpeg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776576a4a938c0e810a1b0f5e6976298c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-06",
+     "heure": "19:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036814&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-06-1900"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036815&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-07-2045"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036796&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-09-1815"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036829&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-11-1800"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036900&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-14-1815"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036905&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-16-1845"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "16:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR8114F#showsession?id=emsx054100036912&ps=EMS0541",
+     "passee": false,
+     "id": "roma-elastica-2027-01-19-1645"
+    }
+   ],
+   "titre": "Roma Elastica",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "vesna",
+   "url": "https://atalante-cinema.org/film/vesna/",
+   "titreFiche": "VESNA",
+   "pays": "LITUANIE",
+   "annee": "2027",
+   "duree": "1h41",
+   "realisateur": "Rostislav Kirpičenko",
+   "acteurs": "Kęstutis Cicėnas, Bartas Ždanovičius, Anastasiia Pustovit",
+   "distinctions": "Festival de Cannes 2026 - Séance spéciale",
+   "synopsis": "En Ukraine occupée, les Russes interdisent d’enterrer les civils ukrainiens exécutés. Andryï, prêtre de 35 ans, voit son église transformée en morgue. Contraint d’y stocker les corps avant leur disparition en fosses communes, il résiste en secret : il identifie les morts et les rend à leurs familles pour leur offrir une sépulture digne. Mais l’hiver gèle la terre et la menace grandit. Comment continuer à résister ?\n\nTous publics, avec avertissement",
+   "avis": "",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/00sdbpia-440x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/vesna-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [
+    {
+     "titre": "Rencontre",
+     "texte": "Avec le réalisateur Rostislav Kirpicenko",
+     "quand": "vendredi 8 janvier 20:30",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR4KK55#showsession?id=emsx054100036793&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-08",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": "Rencontre",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR4KK55#showsession?id=emsx054100036793&ps=EMS0541",
+     "passee": false,
+     "id": "vesna-2027-01-08-2030"
+    }
+   ],
+   "titre": "Vesna",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "meli-melo",
+   "url": "https://atalante-cinema.org/film/meli-melo/",
+   "titreFiche": "MÉLI-MÉLO",
+   "pays": "CANADA",
+   "annee": "2027",
+   "duree": "1h42",
+   "realisateur": "Leah Nelson",
+   "acteurs": "",
+   "distinctions": "Festival de Cannes 2026 - Séance spéciale\n\nFestival du cinéma américain de Deauville - Prix du Jury et Prix de la critique 2026",
+   "synopsis": "San Francisco, fin des années 90. Sarah, jeune illustratrice, voit enfin ses premiers dessins publiés. Elle tombe amoureuse de Donimo et goûte à la liberté que sa petite ville natale ne lui a jamais offerte. Elle n’oublie pas ses parents, sa sœur et ses tantes, restés à l’autre bout du pays : une famille aimante qui rit de tout. Mais un jour quelque chose change chez sa mère, d’ordinaire si lumineuse…",
+   "avis": "MÉLi-MÉLO de Leah Nelson est l’adaptation sensible du roman graphique autobiographique de Sarah Leavitt. À travers une superbe animation en noir et blanc, la cinéaste aborde avec sensibilité la maladie d’Alzheimer, et fait du dessin une manière de préserver les instants partagés et les liens familiaux. Entre émotion et fantaisie, le film se révèle également un récit lumineux sur l’émancipation et l’héritage d’une femme qui a permis à sa fille de vivre librement son identité queer…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/0drqk999-479x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/meli-melo-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654c81a938bcf253bb84e5c2864098c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Ciné-club Passagers",
+     "texte": "Séance présentée par les étudiants du ciné-club les Passagers",
+     "quand": "mardi 12 janvier 20:15",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR9N01C#showsession?id=emsx054100036803&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-12",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": "Ciné-club Passagers",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR9N01C#showsession?id=emsx054100036803&ps=EMS0541",
+     "passee": false,
+     "id": "meli-melo-2027-01-12-2015"
+    }
+   ],
+   "titre": "Méli-Mélo",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "le-faux-soir",
+   "url": "https://atalante-cinema.org/film/le-faux-soir/",
+   "titreFiche": "LE FAUX SOIR",
+   "pays": "BELGIQUE",
+   "annee": "2027",
+   "duree": "2h15",
+   "realisateur": "Michaël R. Roskam",
+   "acteurs": "Arieh Worthalter, Mélanie Thierry, Karim Leklou, Mara Taquin",
+   "distinctions": "",
+   "synopsis": "La Belgique est occupée. À Bruxelles, Marc Aubrion désobéit à sa manière en imprimant lui-même des textes qu’il glisse dans les livres de la bibliothèque municipale. Il se fait ainsi remarquer et intègre un réseau de résistance qui se réunit dans un atelier de peinture. Alors que les commémorations du 11 novembre, interdites par le régime nazi, approchent, ce groupe de résistant·es a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du célèbre quotidien national Le Soir ? Le même papier, le même titre, le même format mais truffé d’articles ridiculisant l’occupant…",
+   "avis": "Le film de Michaël R. Roskam (auteur de l’efficace BULLHEAD en 2011) retrace avec enthousiasme cette aventure rocambolesque et pourtant bien réelle. À partir de ce matériau documentaire, enrichi de témoignages de résistants, il a ensuite romancé certains éléments et construit son récit comme une course contre la montre. […] Porté par un casting de luxe, LE FAUX SOiR nous fait découvrir la résistance à la mode belge, drôle, surréaliste et insolente. Il nous rappelle surtout que les mots, l’humour et la satire sont des armes puissantes pour lutter contre toutes les formes d’oppression. Aujourd’hui encore, il est important de ne pas l’oublier… (Merci à l’American Cosmograph)",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/b5rxv05c-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/le-faux-soir-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377657081a93886a90e88dfebdb895098c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-13",
+     "heure": "14:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036840&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-13-1430"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "20:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036841&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-13-2015"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "17:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036842&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-14-1715"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036903&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-15-1400"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "18:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036843&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-15-1800"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036844&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-16-1400"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036845&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-16-2030"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036846&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-17-1100"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "18:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036847&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-17-1800"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "15:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036880&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-18-1515"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "20:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036848&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-18-2015"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036910&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-19-1415"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "17:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRUK32S#showsession?id=emsx054100036849&ps=EMS0541",
+     "passee": false,
+     "id": "le-faux-soir-2027-01-19-1730"
+    }
+   ],
+   "titre": "Le Faux Soir",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "gentle-monster",
+   "url": "https://atalante-cinema.org/film/gentle-monster/",
+   "titreFiche": "GENTLE MONSTER",
+   "pays": "AUTRICHE",
+   "annee": "2027",
+   "duree": "1h55",
+   "realisateur": "Marie Kreutzer",
+   "acteurs": "Léa Seydoux, Laurence Rupp, Malo Blanchet, Catherine Deneuve",
+   "distinctions": "Festival de Cannes 2026 - En Compétition",
+   "synopsis": "Lucy et Philip sont heureux, ils viennent d’emménager avec leur fils dans une maison de campagne près de Munich. Un matin, leur vie bascule lorsque la police se présente à leur domicile pour arrêter Philip et saisir ses ordinateurs. Bouleversée, Lucy cherche la vérité sur son mari. Qui est-il réellement ? Doit-elle l’éloigner de son fils ?",
+   "avis": "Après le remarqué CORSAGE, qui revisitait la figure de Sissi (l’impératrice), c’est à nouveau une figure féminine que Marie Kreutzer choisit de mettre au centre de ce film subtil et dérangeant. GENTLE MONSTER est la plongée dans l’effroi qui saisit une femme quand elle découvre que son mari, l’homme qu’elle aime, n’est pas celui qu’elle croyait être et doit tout revoir à l’aune de cette révélation. Léa Seydoux démontre encore une fois sa capacité à tout interpréter, incarnant dans un lâcher–prise bouleversant le cheminement émotionnel de cette femme confrontée au pire. Tout le reste de la distribution trouve sa place dans cette histoire souvent oppressante mais heureusement portée par une bande son qui ouvre comme une brèche permettant, sinon l’espoir, du moins une bouffée d’oxygène pour faire face.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/3j1y6o48-479x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/gentle-monster-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654cb4a938b5a945b682ddfe8c5498c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-13",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036858&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-13-1630"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036859&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-13-2030"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036860&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-14-1800"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036861&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-15-1845"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036862&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-16-2045"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "11:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036863&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-17-1115"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036864&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-17-1830"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036865&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-18-2045"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036866&ps=EMS0541",
+     "passee": false,
+     "id": "gentle-monster-2027-01-19-1815"
+    }
+   ],
+   "titre": "Gentle Monster",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "chercheurs",
+   "url": "https://atalante-cinema.org/film/chercheurs/",
+   "titreFiche": "CHERCHEURS",
+   "pays": "FRANCE",
+   "annee": "2027",
+   "duree": "1h49",
+   "realisateur": "Aurélien Peilloux",
+   "acteurs": "Galatea Bellugi, Stefan Crepon, Emmanuelle Devos, Johan Heldenbergh",
+   "distinctions": "",
+   "synopsis": "Agathe, 23 ans, chimiste brillante et passionnée, rejoint un prestigieux laboratoire parisien pour sa thèse. Son rêve de devenir une grande chercheuse est en passe de devenir réalité mais elle va devoir composer avec une directrice de thèse autoritaire et des collègues hostiles. Dont le flamboyant Charles qui ne compte pas lui rendre la vie facile…",
+   "avis": "Faire du milieu universitaire le cadre d’un thriller scientifique, ce n’était a priori pas gagné sur le papier. Mais Aurélien Peilloux, a su puiser dans son vécu d’ancien chimiste et laborantin pour donner de la densité au propos, et dresser une description savoureuse des luttes de pouvoirs et coups fourrés à l’œuvre dans cet univers ultra-concurrentiel, enjeux financiers obligent. La talentueuse Galatéa Bellugi prête ses traits ingénus à la jeune Agathe, tandis que Stefan Crepon, découvert en informaticien de génie dans la série LE BUREAU DES LÉGENDES, compose un ambigu rival/ami chercheur dans ce film qui livre une vision assez amère et désillusionné d’un secteur qui devrait pourtant œuvrer pour le bien commun.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/yflfw3yj-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/chercheurs-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654d82a938c4c612c69ff6f2935098c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Ciné-bébé",
+     "texte": "Séance ouverte à tous, conçue pour les parents et leurs nouveau-nés",
+     "quand": "mardi 19 janvier 14:00",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036883&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-13",
+     "heure": "20:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036885&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-13-2045"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "16:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036886&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-14-1600"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036873&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-15-1400"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036874&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-16-1415"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "21:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036887&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-16-2100"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "11:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036888&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-17-1115"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "18:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036889&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-17-1845"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036890&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-18-2030"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": "Ciné-bébé",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR7ZVP0#showsession?id=emsx054100036883&ps=EMS0541",
+     "passee": false,
+     "id": "chercheurs-2027-01-19-1400"
+    }
+   ],
+   "titre": "Chercheurs",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "le-journal-dune-femme-de-chambre",
+   "url": "https://atalante-cinema.org/film/le-journal-dune-femme-de-chambre/",
+   "titreFiche": "LE JOURNAL D'UNE FEMME DE CHAMBRE",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h34",
+   "realisateur": "Radu Jude",
+   "acteurs": "Ana Dumitraşcu, Mélanie Thierry, Vincent Macaigne, Marie Rivière",
+   "distinctions": "Quinzaine des cinéastes 2026",
+   "synopsis": "Gianina, jeune roumaine, travaille comme employée de maison dans une famille bourgeoise bordelaise. Elle répète le soir avec une troupe de théâtre amateur le rôle d’une soubrette dans une adaptation du Journal d’une femme de chambre d’Octave Mirbeau. Au quotidien, elle s’occupe de Louen, le fils de ses employeurs, tandis que sa propre fille grandit loin d’elle, en Roumanie. L’absence maternelle se creuse en blessure mais à l’approche de Noël, une promesse de retrouvailles émerge.",
+   "avis": "Le corrosif Radu Jude (KONTiNENTAL 25, N’ATTENDEZ PAS LA FiN DU MONDE) pose ses valises en France pour cette nouvelle fable satirique, qui se marie à merveille avec la plume trempée au vitriol du libertaire Octave Mirbeau. Il livre une charge acide contre la bourgeoisie bien-pensante, portée par la magnifique Ana Dumitraşcu.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/7d02aw0d-506x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/journal-dune-femme-de-chambre-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656cd2a938a6c8479cc2ccf1946698c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Rencontre",
+     "texte": "Séance suivie d'un échange avec le critique de cinéma Nathan Reneaud",
+     "quand": "mardi 19 janvier 20:30",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRK1YLF#showsession?id=emsx054100036882&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-19",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": "Rencontre",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRK1YLF#showsession?id=emsx054100036882&ps=EMS0541",
+     "passee": false,
+     "id": "le-journal-dune-femme-de-chambre-2027-01-19-2030"
+    }
+   ],
+   "titre": "Le Journal d’une femme de chambre",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "coeur-secret",
+   "url": "https://atalante-cinema.org/film/coeur-secret/",
+   "titreFiche": "COEUR SECRET",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h28",
+   "realisateur": "Tom Fontenille",
+   "acteurs": "",
+   "distinctions": "Sélection Acid – Festival de Cannes 2026",
+   "synopsis": "En l’espace de 4 ans, Lilou est sortie du secret. Elle est devenue une femme de 64 ans qui aime bricoler, jardiner, faire du vélo et s’occuper de ses petits-enfants. En accompagnant sa transition, j’ai filmé une famille qui panse ses plaies et réinvente une place pour chacun·e. Cette famille est la mienne, Lilou est mon père.",
+   "avis": "Nous nous remémorons avec beaucoup de nostalgie l’avant-première de cet été pendant notre Mois des Fiertés, suivie d’un débat avec Tom Fontenille riche et émouvant. Ce qui nous avait frappé dans ce film c’est la place juste que le réalisateur a su trouver pour filmer son propre père et sa volonté d’embrasser davantage sa féminité à un moment fort : à la suite du décès de son épouse. Le film avance en même temps que le père suit son cheminement avec tout ce qu’il vient chambouler autour. Dans un torrent de confidences et de découvertes, les non-dits viennent bousculer un équilibre déjà fragile et la mise en lumière des émotions est à la fois douloureuse et réparatrice. C’est à la fois un portrait de famille, un hommage à son père, un film politique sur la question du genre et sans doute pas mal de choses encore qui restent à découvrir, tellement le film est riche et beau.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/06/coeur_secret-480x650.webp",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/coeur-secret-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-06",
+     "heure": "21:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036805&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-06-2115"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036806&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-07-1645"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "18:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036807&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-08-1830"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "18:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036808&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-09-1830"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "18:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036809&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-10-1830"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036810&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-11-1415"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036831&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-12-2030"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036891&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-14-1415"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "18:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036892&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-15-1830"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036893&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-16-1700"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "21:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036894&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-17-2100"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "19:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRJ4DBY#showsession?id=emsx054100036895&ps=EMS0541",
+     "passee": false,
+     "id": "coeur-secret-2027-01-19-1900"
+    }
+   ],
+   "titre": "Coeur secret",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
   }
  ]
 }

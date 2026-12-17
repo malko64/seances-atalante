@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gentle-monster-2027-01-17-1830@seances-atalante
+DTSTAMP:20270117T173000Z
+DTSTART:20270117T173000Z
+DTEND:20270117T192500Z
+SUMMARY:🎬 Gentle Monster (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Gentle Monster\nde Marie Kreutzer\nBilletterie : https://www.t
+ icketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx054100036864&ps=EMS05
+ 41\nhttps://atalante-cinema.org/film/gentle-monster/
+URL:https://www.ticketingcine.com/EMS0541/FRLOHL6#showsession?id=emsx05410
+ 0036864&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Gentle Monster (VOST) à 18:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Gentle Monster (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
