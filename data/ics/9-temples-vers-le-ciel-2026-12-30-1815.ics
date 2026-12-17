@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9-temples-vers-le-ciel-2026-12-30-1815@seances-atalante
+DTSTAMP:20261230T171500Z
+DTSTART:20261230T171500Z
+DTEND:20261230T193500Z
+SUMMARY:🎬 9 Temples vers le ciel (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:9 Temples vers le ciel\nde Sompot Chidgasornpongse\nBilletteri
+ e : https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx0541
+ 00036713&ps=EMS0541\nhttps://atalante-cinema.org/film/9-temples-vers-le-c
+ iel/
+URL:https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx05410
+ 0036713&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : 9 Temples vers le ciel (VOST) à 18:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : 9 Temples vers le ciel (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

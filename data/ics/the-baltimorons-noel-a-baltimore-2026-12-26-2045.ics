@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-baltimorons-noel-a-baltimore-2026-12-26-2045@seances-atalante
+DTSTAMP:20261226T194500Z
+DTSTART:20261226T194500Z
+DTEND:20261226T212500Z
+SUMMARY:🎬 The Baltimorons – Noël à Baltimore (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:The Baltimorons – Noël à Baltimore\nde Jay Duplass\nBillet
+ terie : https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx
+ 054100036651&ps=EMS0541\nhttps://atalante-cinema.org/film/the-baltimorons
+ -noel-a-baltimore/
+URL:https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx05410
+ 0036651&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : The Baltimorons – Noël à Baltimore (VOST) à 20:4
+ 5
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : The Baltimorons – Noël à Baltimore (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-17T05:45:33+00:00",
+ "misAJour": "2026-12-17T12:58:13+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -144,6 +144,56 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036481&ps=EMS0541",
      "passee": false,
      "id": "mariage-au-gout-dorange-2026-12-22-2045"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036661&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-23-1615"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036665&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-26-1615"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "14:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036666&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-27-1430"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036929&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-28-2030"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "10:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036931&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-29-1045"
     }
    ],
    "titre": "Mariage au goût d’orange",
@@ -222,6 +272,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036459&ps=EMS0541",
      "passee": false,
      "id": "fatherland-2026-12-21-1830"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036645&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-27-1600"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036647&ps=EMS0541",
+     "passee": false,
+     "id": "fatherland-2026-12-29-1615"
     }
    ],
    "titre": "Fatherland",
@@ -612,6 +682,166 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036485&ps=EMS0541",
      "passee": false,
      "id": "la-bola-negra-2-2026-12-22-1815"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036609&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-23-1715"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036610&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-23-2015"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036611&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-24-1430"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036612&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-24-1730"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036613&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-26-1730"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036614&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-26-2030"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036615&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-27-1415"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036616&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-27-1715"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036617&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-28-1415"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036618&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-28-2015"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036619&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-29-1400"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036620&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-29-2000"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036673&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-30-1045"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036674&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-30-1745"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-31-1045"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-31-1415"
     }
    ],
    "titre": "La Bola Negra",
@@ -728,6 +958,46 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036408&ps=EMS0541",
      "passee": false,
      "id": "route-algericaine-2026-12-22-1815"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036654&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2026-12-23-1830"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036655&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2026-12-26-1830"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036656&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2026-12-27-1815"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036657&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2026-12-28-2045"
     }
    ],
    "titre": "Route Algéricaine",
@@ -846,6 +1116,106 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036427&ps=EMS0541",
      "passee": false,
      "id": "carmen-loiseau-rebelle-2026-12-22-1400"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036626&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-23-1415"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036627&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-24-1400"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "14:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036628&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-26-1430"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036629&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-27-1400"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036918&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-28-1100"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "14:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036630&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-28-1445"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036631&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-29-1415"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "18:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036672&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-29-1830"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036693&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-30-1400"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-31-1100"
     }
    ],
    "titre": "Carmen, l’oiseau rebelle",
@@ -925,6 +1295,66 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036484&ps=EMS0541",
      "passee": false,
      "id": "le-noel-dernest-et-celestine-2026-12-22-1645"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036641&ps=EMS0541",
+     "passee": false,
+     "id": "le-noel-dernest-et-celestine-2026-12-23-1615"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "15:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036642&ps=EMS0541",
+     "passee": false,
+     "id": "le-noel-dernest-et-celestine-2026-12-24-1545"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "16:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036643&ps=EMS0541",
+     "passee": false,
+     "id": "le-noel-dernest-et-celestine-2026-12-26-1630"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036668&ps=EMS0541",
+     "passee": false,
+     "id": "le-noel-dernest-et-celestine-2026-12-27-1645"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036669&ps=EMS0541",
+     "passee": false,
+     "id": "le-noel-dernest-et-celestine-2026-12-28-1645"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036919&ps=EMS0541",
+     "passee": false,
+     "id": "le-noel-dernest-et-celestine-2026-12-29-1100"
     }
    ],
    "titre": "Le Noël d’Ernest et Célestine",
@@ -1024,6 +1454,66 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036441&ps=EMS0541",
      "passee": false,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-22-1830"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036637&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-23-1745"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036662&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-24-1400"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036664&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-26-1400"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036638&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-27-2045"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036639&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-28-1815"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036640&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-29-2045"
     }
    ],
    "titre": "Je vois des immeubles tomber comme la foudre",
@@ -1112,6 +1602,56 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036451&ps=EMS0541",
      "passee": false,
      "id": "paper-tiger-2026-12-22-2115"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036660&ps=EMS0541",
+     "passee": false,
+     "id": "paper-tiger-2026-12-23-1400"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036644&ps=EMS0541",
+     "passee": false,
+     "id": "paper-tiger-2026-12-26-1800"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036623&ps=EMS0541",
+     "passee": false,
+     "id": "paper-tiger-2026-12-27-2015"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036670&ps=EMS0541",
+     "passee": false,
+     "id": "paper-tiger-2026-12-28-1430"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036917&ps=EMS0541",
+     "passee": false,
+     "id": "paper-tiger-2026-12-29-1045"
     }
    ],
    "titre": "Paper Tiger",
@@ -1120,6 +1660,628 @@
     "a-laffiche"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "une-famille-de-singapour",
+   "url": "https://atalante-cinema.org/film/une-famille-de-singapour/",
+   "titreFiche": "UNE FAMILLE DE SINGAPOUR",
+   "pays": "SINGAPOUR",
+   "annee": "2026",
+   "duree": "2h37",
+   "realisateur": "Anthony Chen",
+   "acteurs": "Yeo Yann Yann, Koh Jia Ler, Regene Lim, Andi Lim",
+   "distinctions": "",
+   "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille…\n\nTous publics, avec avertissement",
+   "avis": "On avait déjà beaucoup aimé iLO iLO et WET SEASON, les précédents films d’Anthony Chen qui exploraient avec finesse les liens familiaux. Avec ce nouveau film choral d’une ampleur inédite, il propose une foisonnante et attachante chronique familiale, mais aussi un portrait plus vaste de cette cité-Etat qu’est Singapour. Tout en se déployant dans le temps et nous laissant apprécier l’évolution de ses personnages, le récit ne manque pas de péripéties et de bifurcations, et Anthony Chen observe avec autant de lucidité que d’empathie une société où l’ascension sociale tient davantage du mirage que de la promesse. Mention spéciale au personnage de Bee Hwa, « Tiger Beer », interprétée par Yann Yann Yeo et visage familier du cinéma d’Anthony Chen, formidable de gouaille et de générosité…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/lj9jgw6x-434x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/une-famille-de-singapour-2.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655f98a938b2ad5acbc0eabda80b98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-23",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036621&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-23-1400"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036632&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-23-2000"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036633&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-24-1715"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036622&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-26-1415"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036634&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-26-2015"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036635&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-27-1745"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036930&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-28-1045"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036636&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-28-1715"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036625&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-29-1700"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036705&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-30-1400"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-31-1715"
+    }
+   ],
+   "titre": "Une famille de Singapour",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "the-baltimorons-noel-a-baltimore",
+   "url": "https://atalante-cinema.org/film/the-baltimorons-noel-a-baltimore/",
+   "titreFiche": "THE BALTIMORONS – NOËL À BALTIMORE",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "1h40",
+   "realisateur": "Jay Duplass",
+   "acteurs": "Michael Strassner, Liz Larsen, Olivia Luccardi, Chris Strassner",
+   "distinctions": "",
+   "synopsis": "La veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.",
+   "avis": "C’est un film chaleureux et réconfortant comme un bon grog au coin du feu, et qui tombe à point nommé pour les fêtes. Jay Duplass et son acolyte Michael Strassner (également interprète principal aux côtés de la géniale Liz Larsen) nous ont concocté une comédie romantique pleine de charme, qui parlera aussi bien à ceux qui fuient « l’esprit de Noël », aux âmes esseulées et aux cœurs tendres. Avec une simplicité confondante qui laisse une belle place à l’improvisation, ils nous emmènent sillonner les rues de Baltimore aux côtés de ce duo formidablement attachant : Cliff, le « nounours » amateur de stand-up et Didi, la dentiste aux yeux pétillants. Un régal de drôlerie et de tendresse.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/553sxiag-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/the-baltimorons-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655193a938c7e44ca0dff9cbf55c98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-23",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036649&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-23-2045"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036650&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-24-1615"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036651&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-26-2045"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036652&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-28-1845"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036653&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-29-1630"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036726&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-30-1600"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
+    }
+   ],
+   "titre": "The Baltimorons – Noël à Baltimore",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "everybody-digs-bill-evans",
+   "url": "https://atalante-cinema.org/film/everybody-digs-bill-evans/",
+   "titreFiche": "EVERYBODY DIGS BILL EVANS",
+   "pays": "ROYAUME-UNI",
+   "annee": "2026",
+   "duree": "1h42",
+   "realisateur": "Grant Gee",
+   "acteurs": "Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+   "distinctions": "Festival International du film de Berlin - Ours d'Argent",
+   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l’enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer…\n\nTous publics, avec avertissement",
+   "avis": "Ce qui frappe de prime abord, c’est le noir et blanc profond, classieux, qui évoque le très beau LET’S GET LOST de Bruce Weber, sur un autre musicien de génie, le trompettiste Chet Baker. Mais la démarche de Grant Gee, bien que largement inspirée de la vie de Bill Evans, est bel et bien une fiction, qui nous plonge dans les méandres de la psyché du pianiste, avec élégance et mélancolie. L’un des beaux partis pris du film est d’avoir confié le rôle-titre à l’acteur norvégien Anders Danielsen Lie, apte à saisir la fragilité et la fébrilité du pianiste. A ses côtés, l’acteur Bill Pullman brille aussi dans le rôle du protecteur et musicien contrarié, dans l’ombre de son frère virtuose…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/0tyfs4dv-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/everybody-digs-bill-evans-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-24",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036663&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-24-1815"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036667&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-27-2030"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036671&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-29-2030"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036738&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-30-1800"
+    }
+   ],
+   "titre": "Everybody Digs Bill Evans",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "les-coeurs-affames",
+   "url": "https://atalante-cinema.org/film/les-coeurs-affames/",
+   "titreFiche": "LES CŒURS AFFAMÉS",
+   "pays": "ITALIE",
+   "annee": "2026",
+   "duree": "1h43",
+   "realisateur": "Nanni Moretti",
+   "acteurs": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro",
+   "distinctions": "",
+   "synopsis": "En plein match de tennis, Matteo voit surgir une inconnue en robe de mariée. Elle échange quelques balles avec lui, puis disparait aussi soudainement qu’elle est apparue. Matteo n’arrive pas à oublier cette brève et improbable rencontre. Pendant sept ans, leurs vies suivent des trajectoires parallèles. Ils se frôlent, se croisent mais leurs cœurs affamés ne sont pas apaisés.",
+   "avis": "Notre très cher enfant terrible du cinéma politique ne s’est-il pas adouci avec l’âge en nous livrant une comédie romantique loin de ses films punk et engagés ? Pas tout à fait. Il déplace son regard et nous invite à suivre une autre bataille, celle de deux personnes qui avancent dans la vie sans grande conviction et qui agissent parfois contre leurs propres envies. Comme dans tous les films de Moretti, les personnages sont constitués, avant tout, par leurs propres incohérences, faiblesses et failles. Comment ne pas être conquis par une condition humaine si brute ? Les moments de grâce et de maladresse se suivent tout au long et le film nous fait passer par un grand panel d’émotions. Nous sommes sortis de la salle avec un grand sourire et un fort sentiment de plénitude.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/5hjx3hfh-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/les-coeurs-affames-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776562a5a938d9d316abc0e7c6bd5898c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "15:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036684&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2026-12-30-1545"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036685&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2026-12-30-2045"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036921&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2026-12-31-1100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2026-12-31-1630"
+    }
+   ],
+   "titre": "Les Cœurs affamés",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "the-last-pickpocket-in-new-york",
+   "url": "https://atalante-cinema.org/film/the-last-pickpocket-in-new-york/",
+   "titreFiche": "THE LAST PICKPOCKET IN NEW YORK",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "1h28",
+   "realisateur": "Noah Segan",
+   "acteurs": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito, Jamie Lee Curtis",
+   "distinctions": "",
+   "synopsis": "Harry est le dernier pickpocket de New York. Alors que l’argent liquide se fait rare, il continue d’exercer son art en toute discrétion. Un jour, Harry dérobe une mystérieuse clef USB à un jeune mafieux et se retrouve pris en chasse par une dangereuse organisation criminelle…",
+   "avis": "Parmi les nombreuses qualités de ce film à l’élégance « vintage », qui jette un regard mélancolique sur un monde en voie de disparition, ressort d’abord ceci : la présence magnétique d’un acteur, John Turturro, dont la moindre des choses est de constater qu’il vieillit bien. Fines boucles argentées, regard immense et inquiet, il est le doux héros de ce faux film de mafia, et sa simple présence, avec celle de son acolyte Steve Buscemi, renvoie à toute une mémoire du cinéma, rattachée en particulier à celle des frères Coen (dont il fut, entre autres, l’inoubliable « Jesus » du BiG LEBOWSKi). En même temps qu’il rend hommage à un métier en voie de disparition, remplacé par le banditisme 2.0, THE LAST PiCKPOCKET iN NEW YORK est aussi une déclaration d’amour à la cinégénie d’une ville, dont la photographie proche de l’argentique restitue les contrastes et la lumière changeante. Un film d’une belle humanité.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/aol8pug6-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/the-last-pickpocket-in-ny-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655eb5a938d9f552989be3d1945898c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036737&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2026-12-30-1415"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036697&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2026-12-30-2100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2026-12-31-1830"
+    }
+   ],
+   "titre": "The last pickpocket in New York",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "9-temples-vers-le-ciel",
+   "url": "https://atalante-cinema.org/film/9-temples-vers-le-ciel/",
+   "titreFiche": "9 TEMPLES VERS LE CIEL",
+   "pays": "THAÏLANDE",
+   "annee": "2026",
+   "duree": "2h20",
+   "realisateur": "Sompot Chidgasornpongse",
+   "acteurs": "Amara Ramnarong, Surachai Ningsanond, Jirawut Chiwaruck, Yaneenan Jiraphatjittrin",
+   "distinctions": "Festival de Cannes 2026 - Quinzaine des Cinéastes",
+   "synopsis": "Un fils, une mère, leur famille et 9 temples. Le temps d’une journée, un pèlerinage qui raconte le cycle des saisons de la vie…",
+   "avis": "Imaginez-vous un LiTTLE MiSS SUNSHiNE à un rythme très zen, avec une famille embarquée à bord d’un van, et vous aurez une – petite – idée de ce à quoi peut ressembler cet objet insolite, premier film d’un réalisateur thaïlandais (qui fut au passage l’assistant d’Apichatpong Weerasethakul). Si 9 TEMPLES VERS LE CiEL emprunte la forme du road-movie, chaque temple étant une étape pour recueillir des « faveurs », c’est par la lenteur que la magie opère, les petites variations du récit étant un prétexte à explorer les relations familiales avec humour et douceur. Entre le père inquiet, la matriarche silencieuse, le fils aîné rétif à la religion, l’énergie et les émotions circulent discrètement, dans un mélange étonnant de trivialité et de spiritualité. Très attentif au son et à la nature environnante, le film nous plonge dans une réalité de plus en plus parallèle, et pour peu qu’on se laisse glisser dans cette douce invitation au voyage, on sera heureux d’avoir partagé les premiers pas de ce cinéaste très prometteur…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/yksnmzh2-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/9-temples-vers-le-ciel-2.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036739&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2026-12-30-1100"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036713&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2026-12-30-1815"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2026-12-31-1730"
+    }
+   ],
+   "titre": "9 Temples vers le ciel",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "you-can-see-everything",
+   "url": "https://atalante-cinema.org/film/you-can-see-everything/",
+   "titreFiche": "YOU CAN SEE EVERYTHING",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "2h55",
+   "realisateur": "Nathan Fielder, Lance Oppenheim",
+   "acteurs": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried, Christopher Abbott",
+   "distinctions": "",
+   "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement. Avec YOU CAN SEE EVERYTHING, Nathan Fielder et Lance Oppenheim repoussent les frontières du cinéma et nous entraînent dans une expérience aussi troublante qu’imprévisible",
+   "avis": "",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/nsqew2w0-488x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/lietx.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656fa8a938b6a91696b5fad28c5c98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036732&ps=EMS0541",
+     "passee": false,
+     "id": "you-can-see-everything-2026-12-30-2000"
+    }
+   ],
+   "titre": "You Can See Everything",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "gruffalo-de-pere-en-fils",
+   "url": "https://atalante-cinema.org/film/gruffalo-de-pere-en-fils/",
+   "titreFiche": "GRUFFALO, DE PÈRE EN FILS",
+   "pays": "",
+   "annee": "2026",
+   "duree": "53 min",
+   "realisateur": "Max Lang, Jakob Schuh, Johannes Weiland",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran.\n\nD’après les albums illustrés de Julia Donaldson et Axel Scheffler.\nAvec la voix de Zabou Breitman.\n\nIl n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?",
+   "avis": "",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/fy3dqzh2-433x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/ys0p2.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654192a938a7d35bb9c7e3eb9b7e98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036712&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2026-12-30-1700"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
+    }
+   ],
+   "titre": "Gruffalo, de père en fils",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "wildwood-la-prophetie-de-la-foret",
+   "url": "https://atalante-cinema.org/film/wildwood-la-prophetie-de-la-foret/",
+   "titreFiche": "WILDWOOD LA PROPHÉTIE DE LA FORÊT",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "2h12",
+   "realisateur": "Travis Knight",
+   "acteurs": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
+   "distinctions": "",
+   "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
+   "avis": "",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/7ndbmm2w-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/2oc88.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b37765708da938c5c879b9a5fcf5977698c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036711&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2026-12-30-1100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
+    }
+   ],
+   "titre": "Wildwood la prophétie de la forêt",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
   }
  ]
 }

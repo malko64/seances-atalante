@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:the-last-pickpocket-in-new-york-2026-12-30-1415@seances-atalante
+DTSTAMP:20261230T131500Z
+DTSTART:20261230T131500Z
+DTEND:20261230T144300Z
+SUMMARY:🎬 The last pickpocket in New York (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:The last pickpocket in New York\nde Noah Segan\nBilletterie : 
+ https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx05410003
+ 6737&ps=EMS0541\nhttps://atalante-cinema.org/film/the-last-pickpocket-in-
+ new-york/
+URL:https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx05410
+ 0036737&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : The last pickpocket in New York (VOST) à 14:15
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : The last pickpocket in New York (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

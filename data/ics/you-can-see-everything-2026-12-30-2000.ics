@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:you-can-see-everything-2026-12-30-2000@seances-atalante
+DTSTAMP:20261230T190000Z
+DTSTART:20261230T190000Z
+DTEND:20261230T215500Z
+SUMMARY:🎬 You Can See Everything (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:You Can See Everything\nde Nathan Fielder\, Lance Oppenheim\nB
+ illetterie : https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id
+ =emsx054100036732&ps=EMS0541\nhttps://atalante-cinema.org/film/you-can-se
+ e-everything/
+URL:https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx05410
+ 0036732&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : You Can See Everything (VOST) à 20:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : You Can See Everything (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
