@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-19T16:58:26+00:00",
+ "misAJour": "2026-12-19T21:12:54+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -210,7 +210,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036458&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-19-1830"
     },
     {
@@ -404,7 +404,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036409&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "viendra-la-revolution-2026-12-19-1900"
     },
     {
@@ -520,7 +520,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036466&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-19-2030"
     },
     {
@@ -1154,7 +1154,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036431&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-19-1845"
     },
     {
@@ -1512,7 +1512,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036419&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-19-2100"
     },
     {
@@ -1670,7 +1670,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036448&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-19-2045"
     },
     {
