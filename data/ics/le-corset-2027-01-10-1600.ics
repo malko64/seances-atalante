@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:le-corset-2027-01-10-1600@seances-atalante
+DTSTAMP:20270110T150000Z
+DTSTART:20270110T150000Z
+DTEND:20270110T163100Z
+SUMMARY:🎬 Le Corset
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Le Corset\nde Louis Clichy\nTous ensemble au ciné\nBilletteri
+ e : https://www.ticketingcine.com/EMS0541/FRQ0FYB#showsession?id=emsx0541
+ 00036779&ps=EMS0541\nhttps://atalante-cinema.org/film/le-corset/
+URL:https://www.ticketingcine.com/EMS0541/FRQ0FYB#showsession?id=emsx05410
+ 0036779&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Le Corset à 16:00
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Le Corset
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

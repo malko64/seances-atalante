@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-18T21:55:02+00:00",
+ "misAJour": "2026-12-19T05:02:27+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,16 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-18",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036443&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-18-2030"
-    },
     {
      "date": "2026-12-19",
      "heure": "16:15",
@@ -214,16 +204,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-18",
-     "heure": "19:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036457&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-18-1900"
-    },
-    {
      "date": "2026-12-19",
      "heure": "18:30",
      "version": "VOST",
@@ -359,16 +339,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-18",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036417&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-18-1615"
-    },
     {
      "date": "2026-12-19",
      "heure": "14:30",
@@ -533,26 +503,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-18",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036463&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-18-1600"
-    },
-    {
-     "date": "2026-12-18",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036464&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-18-2045"
-    },
     {
      "date": "2026-12-19",
      "heure": "14:00",
@@ -1022,16 +972,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-18",
-     "heure": "21:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036588&ps=EMS0541",
-     "passee": true,
-     "id": "barca-zou-2026-12-18-2100"
-    },
-    {
      "date": "2026-12-22",
      "heure": "16:30",
      "version": "",
@@ -1197,16 +1137,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-18",
-     "heure": "18:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036429&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-18-1830"
-    },
     {
      "date": "2026-12-19",
      "heure": "14:15",
@@ -1576,16 +1506,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-18",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036438&ps=EMS0541",
-     "passee": true,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-18-1615"
-    },
-    {
      "date": "2026-12-19",
      "heure": "21:00",
      "version": "VOST",
@@ -1743,16 +1663,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-18",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036416&ps=EMS0541",
-     "passee": true,
-     "id": "paper-tiger-2026-12-18-1845"
-    },
     {
      "date": "2026-12-19",
      "heure": "20:45",
@@ -4583,6 +4493,52 @@
     "prochainement"
    ],
    "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "le-corset",
+   "url": "https://atalante-cinema.org/film/le-corset/",
+   "titreFiche": "LE CORSET",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h31",
+   "realisateur": "Louis Clichy",
+   "acteurs": "",
+   "distinctions": "Prix Spécial du Jury Un certain regard – Festival de Cannes 2026\n\nPrix du Public – Festival international du film d’animation d’Annecy 2026\n\nPrix du Jury – Festival international du film d’animation d’Annecy 2026",
+   "synopsis": "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche… et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara. D’un coup, tout semble devenir possible.",
+   "avis": "À la fois autobiographique et universel, réaliste et inventif, drôle et tragique, LE CORSET est un coup de maître et une œuvre magistrale. Un film qui réussit absolument tout ce qu’il tente, qui sonne juste et qui touche fort. Les (mornes) plaines céréalières de la Beauce sont le décor de cette histoire. Elles resteraient placides et silencieuses face au drame de l’asservissement de l’agriculture à la mécanisation, aux rendements et aux crédits… si ce n’est le tourbillon que fait souffler l’histoire du film. Stéphanie de Monaco chante « Comme un ouragan », Christophe accède à la grâce en s’initiant à l’orgue auprès de Michel, en y jouant le requiem de Fauré et en embrassant Clara. De ce corset imposé comme un châtiment, il se libèrera dans la joie. Et si à la ferme tout n’est pas rose, la vie continue…\n\nUn gros coup de cœur à découvrir toutes générations confondues dès 7 ans !",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/09/oeppy7u1-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/09/le-corset-02.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654ea2a938b3ac628b90f9d69c5498c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Tous ensemble au ciné",
+     "texte": "Séance inclusive, en version sous-titrée sourds et malentendants",
+     "quand": "dimanche 10 janvier 16:00",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ0FYB#showsession?id=emsx054100036779&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-10",
+     "heure": "16:00",
+     "version": "",
+     "info": "",
+     "evenement": "Tous ensemble au ciné",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ0FYB#showsession?id=emsx054100036779&ps=EMS0541",
+     "passee": false,
+     "id": "le-corset-2027-01-10-1600"
+    }
+   ],
+   "titre": "Le Corset",
+   "section": "Prochainement à l'Atalante",
+   "categories": [
+    "prochainement",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-19T05:02:27+00:00"
   },
   {
    "slug": "coeur-secret",
