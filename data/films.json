@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-19T21:12:54+00:00",
+ "misAJour": "2026-12-19T23:51:52+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -62,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036444&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "mariage-au-gout-dorange-2026-12-19-1615"
     },
     {
@@ -210,7 +210,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036458&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "fatherland-2026-12-19-1830"
     },
     {
@@ -288,7 +288,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036402&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "du-fioul-dans-les-arteres-2026-12-19-1700"
     },
     {
@@ -346,7 +346,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036418&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "behemoth-2026-12-19-1430"
     },
     {
@@ -404,7 +404,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036409&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "viendra-la-revolution-2026-12-19-1900"
     },
     {
@@ -510,7 +510,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036465&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "la-bola-negra-2-2026-12-19-1400"
     },
     {
@@ -520,7 +520,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036466&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "la-bola-negra-2-2026-12-19-2030"
     },
     {
@@ -724,26 +724,6 @@
      "id": "la-bola-negra-2-2026-12-30-1745"
     },
     {
-     "date": "2026-12-31",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-31-1045"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-31-1415"
-    },
-    {
      "date": "2027-01-01",
      "heure": "20:15",
      "version": "VOST",
@@ -942,6 +922,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036839&ps=EMS0541",
      "passee": false,
      "id": "la-bola-negra-2-2027-01-19-1430"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-31-1045"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-31-1415"
     }
    ],
    "titre": "La Bola Negra",
@@ -1144,7 +1144,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036430&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "carmen-loiseau-rebelle-2026-12-19-1415"
     },
     {
@@ -1154,7 +1154,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036431&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "carmen-loiseau-rebelle-2026-12-19-1845"
     },
     {
@@ -1298,16 +1298,6 @@
      "id": "carmen-loiseau-rebelle-2026-12-30-1400"
     },
     {
-     "date": "2026-12-31",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2026-12-31-1100"
-    },
-    {
      "date": "2027-01-01",
      "heure": "15:00",
      "version": "",
@@ -1336,6 +1326,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036822&ps=EMS0541",
      "passee": false,
      "id": "carmen-loiseau-rebelle-2027-01-09-1415"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-31-1100"
     }
    ],
    "titre": "Carmen, l’oiseau rebelle",
@@ -1373,7 +1373,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036473&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "le-noel-dernest-et-celestine-2026-12-19-1700"
     },
     {
@@ -1512,7 +1512,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036419&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-19-2100"
     },
     {
@@ -1670,7 +1670,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036448&ps=EMS0541",
-     "passee": true,
+     "passee": false,
      "id": "paper-tiger-2026-12-19-2045"
     },
     {
@@ -1882,16 +1882,6 @@
      "id": "une-famille-de-singapour-2026-12-30-1400"
     },
     {
-     "date": "2026-12-31",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-31-1715"
-    },
-    {
      "date": "2027-01-01",
      "heure": "15:15",
      "version": "VOST",
@@ -1980,6 +1970,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
      "passee": false,
      "id": "une-famille-de-singapour-2027-01-12-1415"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-31-1715"
     }
    ],
    "titre": "Une famille de Singapour",
@@ -2070,16 +2070,6 @@
      "id": "the-baltimorons-noel-a-baltimore-2026-12-30-1600"
     },
     {
-     "date": "2026-12-31",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
-    },
-    {
      "date": "2027-01-01",
      "heure": "21:00",
      "version": "VOST",
@@ -2148,6 +2138,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036828&ps=EMS0541",
      "passee": false,
      "id": "the-baltimorons-noel-a-baltimore-2027-01-11-1600"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-31-1400"
     }
    ],
    "titre": "The Baltimorons – Noël à Baltimore",
@@ -2291,26 +2291,6 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036685&ps=EMS0541",
      "passee": false,
      "id": "les-coeurs-affames-2026-12-30-2045"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "11:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036921&ps=EMS0541",
-     "passee": false,
-     "id": "les-coeurs-affames-2026-12-31-1100"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
-     "passee": false,
-     "id": "les-coeurs-affames-2026-12-31-1630"
     },
     {
      "date": "2027-01-01",
@@ -2551,6 +2531,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036884&ps=EMS0541",
      "passee": false,
      "id": "les-coeurs-affames-2027-01-19-1615"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036921&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-31-1100"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2027-01-31-1630"
     }
    ],
    "titre": "Les Cœurs affamés",
@@ -2599,16 +2599,6 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036697&ps=EMS0541",
      "passee": false,
      "id": "the-last-pickpocket-in-new-york-2026-12-30-2100"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
-     "passee": false,
-     "id": "the-last-pickpocket-in-new-york-2026-12-31-1830"
     },
     {
      "date": "2027-01-01",
@@ -2779,6 +2769,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036911&ps=EMS0541",
      "passee": false,
      "id": "the-last-pickpocket-in-new-york-2027-01-19-2045"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2027-01-31-1830"
     }
    ],
    "titre": "The last pickpocket in New York",
@@ -2827,16 +2827,6 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036713&ps=EMS0541",
      "passee": false,
      "id": "9-temples-vers-le-ciel-2026-12-30-1815"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
-     "passee": false,
-     "id": "9-temples-vers-le-ciel-2026-12-31-1730"
     },
     {
      "date": "2027-01-01",
@@ -2937,6 +2927,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036881&ps=EMS0541",
      "passee": false,
      "id": "9-temples-vers-le-ciel-2027-01-18-1800"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2027-01-31-1730"
     }
    ],
    "titre": "9 Temples vers le ciel",
@@ -3260,16 +3260,6 @@
      "id": "gruffalo-de-pere-en-fils-2026-12-30-1700"
     },
     {
-     "date": "2026-12-31",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
-    },
-    {
      "date": "2027-01-02",
      "heure": "16:45",
      "version": "",
@@ -3348,6 +3338,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036857&ps=EMS0541",
      "passee": false,
      "id": "gruffalo-de-pere-en-fils-2027-01-17-1645"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-31-1615"
     }
    ],
    "titre": "Gruffalo, de père en fils",
@@ -3387,16 +3387,6 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036711&ps=EMS0541",
      "passee": false,
      "id": "wildwood-la-prophetie-de-la-foret-2026-12-30-1100"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
     },
     {
      "date": "2027-01-02",
@@ -3467,6 +3457,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036907&ps=EMS0541",
      "passee": false,
      "id": "wildwood-la-prophetie-de-la-foret-2027-01-17-1400"
+    },
+    {
+     "date": "2027-01-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-31-1400"
     }
    ],
    "titre": "Wildwood la prophétie de la forêt",

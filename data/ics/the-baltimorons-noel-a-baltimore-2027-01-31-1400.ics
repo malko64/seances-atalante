@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:the-baltimorons-noel-a-baltimore-2026-12-31-1400@seances-atalante
-DTSTAMP:20261231T130000Z
-DTSTART:20261231T130000Z
-DTEND:20261231T144000Z
+UID:the-baltimorons-noel-a-baltimore-2027-01-31-1400@seances-atalante
+DTSTAMP:20270131T130000Z
+DTSTART:20270131T130000Z
+DTEND:20270131T144000Z
 SUMMARY:🎬 The Baltimorons – Noël à Baltimore (VOST)
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:The Baltimorons – Noël à Baltimore\nde Jay Duplass\nBillet

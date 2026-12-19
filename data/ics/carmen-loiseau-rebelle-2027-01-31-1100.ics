@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:carmen-loiseau-rebelle-2026-12-31-1100@seances-atalante
-DTSTAMP:20261231T100000Z
-DTSTART:20261231T100000Z
-DTEND:20261231T113000Z
+UID:carmen-loiseau-rebelle-2027-01-31-1100@seances-atalante
+DTSTAMP:20270131T100000Z
+DTSTART:20270131T100000Z
+DTEND:20270131T113000Z
 SUMMARY:🎬 Carmen\, l’oiseau rebelle
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:Carmen\, l’oiseau rebelle\nde Sébastien Laudenbach\nBillett
