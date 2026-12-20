@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-20T12:04:04+00:00",
+ "misAJour": "2026-12-20T17:16:42+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -62,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036477&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-20-1345"
     },
     {
@@ -200,7 +200,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036421&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-20-1615"
     },
     {
@@ -316,7 +316,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036453&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "behemoth-2026-12-20-1400"
     },
     {
@@ -364,7 +364,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036410&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "viendra-la-revolution-2026-12-20-1415"
     },
     {
@@ -470,7 +470,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036468&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-20-1730"
     },
     {
@@ -1084,7 +1084,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036433&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-20-1630"
     },
     {
@@ -1283,7 +1283,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036474&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-20-1600"
     },
     {
@@ -1412,7 +1412,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036420&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-20-1800"
     },
     {
