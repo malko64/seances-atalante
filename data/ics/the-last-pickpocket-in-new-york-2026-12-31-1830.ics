@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:the-last-pickpocket-in-new-york-2027-01-31-1830@seances-atalante
-DTSTAMP:20270131T173000Z
-DTSTART:20270131T173000Z
-DTEND:20270131T185800Z
+UID:the-last-pickpocket-in-new-york-2026-12-31-1830@seances-atalante
+DTSTAMP:20261231T173000Z
+DTSTART:20261231T173000Z
+DTEND:20261231T185800Z
 SUMMARY:🎬 The last pickpocket in New York (VOST)
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:The last pickpocket in New York\nde Noah Segan\nBilletterie : 

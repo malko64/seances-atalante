@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:wildwood-la-prophetie-de-la-foret-2027-01-31-1400@seances-atalante
-DTSTAMP:20270131T130000Z
-DTSTART:20270131T130000Z
-DTEND:20270131T151100Z
+UID:wildwood-la-prophetie-de-la-foret-2026-12-31-1400@seances-atalante
+DTSTAMP:20261231T130000Z
+DTSTART:20261231T130000Z
+DTEND:20261231T151100Z
 SUMMARY:🎬 Wildwood la prophétie de la forêt (VOST)
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:Wildwood la prophétie de la forêt\nde Travis Knight\nBillett
