@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-21T15:02:16+00:00",
+ "misAJour": "2026-12-21T22:35:39+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -65,7 +65,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036470&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-21-2015"
     },
     {
@@ -608,7 +608,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036439&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-21-2030"
     },
     {
@@ -746,7 +746,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036450&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-21-1815"
     },
     {
@@ -962,7 +962,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036459&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-21-1830"
     },
     {
@@ -1020,7 +1020,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036403&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "du-fioul-dans-les-arteres-2026-12-21-1845"
     }
    ],
@@ -1134,7 +1134,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036411&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "viendra-la-revolution-2026-12-21-2045"
     }
    ],
@@ -1172,7 +1172,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036423&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "un-bon-petit-soldat-2026-12-21-1645"
     }
    ],
@@ -1220,7 +1220,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036435&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-21-1630"
     },
     {
@@ -1409,7 +1409,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036475&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-21-1700"
     },
     {
