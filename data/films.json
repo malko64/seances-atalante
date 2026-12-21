@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-20T21:30:44+00:00",
+ "misAJour": "2026-12-21T05:28:53+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,26 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2026-12-20",
-     "heure": "13:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036477&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-20-1345"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036478&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-20-2030"
-    },
     {
      "date": "2026-12-21",
      "heure": "10:45",
@@ -194,16 +174,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-20",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036421&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-20-1615"
-    },
-    {
      "date": "2026-12-21",
      "heure": "18:30",
      "version": "VOST",
@@ -262,16 +232,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-20",
-     "heure": "20:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5SE5O#showsession?id=emsx054100036454&ps=EMS0541",
-     "passee": true,
-     "id": "du-fioul-dans-les-arteres-2026-12-20-2045"
-    },
-    {
      "date": "2026-12-21",
      "heure": "18:45",
      "version": "",
@@ -309,16 +269,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-20",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKPUTE#showsession?id=emsx054100036453&ps=EMS0541",
-     "passee": true,
-     "id": "behemoth-2026-12-20-1400"
-    },
     {
      "date": "2026-12-22",
      "heure": "20:30",
@@ -358,16 +308,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-20",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRKDW6T#showsession?id=emsx054100036410&ps=EMS0541",
-     "passee": true,
-     "id": "viendra-la-revolution-2026-12-20-1415"
-    },
-    {
      "date": "2026-12-21",
      "heure": "20:45",
      "version": "VOST",
@@ -406,16 +346,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-20",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMLE0L#showsession?id=emsx054100036422&ps=EMS0541",
-     "passee": true,
-     "id": "un-bon-petit-soldat-2026-12-20-1100"
-    },
-    {
      "date": "2026-12-21",
      "heure": "16:45",
      "version": "",
@@ -453,26 +383,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-20",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036467&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-20-1045"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036468&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-20-1730"
-    },
     {
      "date": "2026-12-21",
      "heure": "14:00",
@@ -940,16 +850,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-20",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036406&ps=EMS0541",
-     "passee": true,
-     "id": "route-algericaine-2026-12-20-2015"
-    },
-    {
      "date": "2026-12-21",
      "heure": "14:30",
      "version": "VOST",
@@ -1067,26 +967,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-20",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036432&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-20-1100"
-    },
-    {
-     "date": "2026-12-20",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036433&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-20-1630"
-    },
     {
      "date": "2026-12-21",
      "heure": "11:00",
@@ -1277,16 +1157,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-20",
-     "heure": "16:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036474&ps=EMS0541",
-     "passee": true,
-     "id": "le-noel-dernest-et-celestine-2026-12-20-1600"
-    },
-    {
      "date": "2026-12-21",
      "heure": "11:00",
      "version": "",
@@ -1405,16 +1275,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-20",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036420&ps=EMS0541",
-     "passee": true,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-20-1800"
-    },
     {
      "date": "2026-12-21",
      "heure": "20:30",
@@ -1553,16 +1413,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-20",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036449&ps=EMS0541",
-     "passee": true,
-     "id": "paper-tiger-2026-12-20-1830"
-    },
     {
      "date": "2026-12-21",
      "heure": "18:15",
