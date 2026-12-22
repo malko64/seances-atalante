@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-22T06:39:04+00:00",
+ "misAJour": "2026-12-22T16:42:10+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036471&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-22-1345"
     },
     {
@@ -463,7 +463,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036483&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-22-1600"
     },
     {
@@ -561,7 +561,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036440&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-22-1415"
     },
     {
@@ -998,7 +998,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRAAAFR#showsession?id=emsx054100036589&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "barca-zou-2026-12-22-1630"
     }
    ],
@@ -1090,7 +1090,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036427&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-22-1400"
     },
     {
@@ -1259,7 +1259,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036484&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-22-1645"
     },
     {
