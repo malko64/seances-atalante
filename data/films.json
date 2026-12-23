@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-23T05:54:04+00:00",
+ "misAJour": "2026-12-23T13:39:25+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -28,490 +28,6 @@
   }
  ],
  "films": [
-  {
-   "slug": "une-famille-de-singapour",
-   "url": "https://atalante-cinema.org/film/une-famille-de-singapour/",
-   "titreFiche": "UNE FAMILLE DE SINGAPOUR",
-   "pays": "SINGAPOUR",
-   "annee": "2026",
-   "duree": "2h37",
-   "realisateur": "Anthony Chen",
-   "acteurs": "Yeo Yann Yann, Koh Jia Ler, Regene Lim, Andi Lim",
-   "distinctions": "",
-   "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille…\n\nTous publics, avec avertissement",
-   "avis": "On avait déjà beaucoup aimé iLO iLO et WET SEASON, les précédents films d’Anthony Chen qui exploraient avec finesse les liens familiaux. Avec ce nouveau film choral d’une ampleur inédite, il propose une foisonnante et attachante chronique familiale, mais aussi un portrait plus vaste de cette cité-Etat qu’est Singapour. Tout en se déployant dans le temps et nous laissant apprécier l’évolution de ses personnages, le récit ne manque pas de péripéties et de bifurcations, et Anthony Chen observe avec autant de lucidité que d’empathie une société où l’ascension sociale tient davantage du mirage que de la promesse. Mention spéciale au personnage de Bee Hwa, « Tiger Beer », interprétée par Yann Yann Yeo et visage familier du cinéma d’Anthony Chen, formidable de gouaille et de générosité…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/lj9jgw6x-434x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/une-famille-de-singapour-2.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655f98a938b2ad5acbc0eabda80b98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-23",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036621&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-23-1400"
-    },
-    {
-     "date": "2026-12-23",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036632&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-23-2000"
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036633&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-24-1715"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036622&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-26-1415"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036634&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-26-2015"
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036635&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-27-1745"
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036930&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-28-1045"
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036636&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-28-1715"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036625&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-29-1700"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036705&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-30-1400"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-31-1715"
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "15:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036695&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-01-1515"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036706&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-02-1800"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036707&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-03-1400"
-    },
-    {
-     "date": "2027-01-04",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036708&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-04-1745"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036709&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-05-2015"
-    },
-    {
-     "date": "2027-01-07",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036792&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-07-1430"
-    },
-    {
-     "date": "2027-01-08",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036777&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-08-1700"
-    },
-    {
-     "date": "2027-01-11",
-     "heure": "16:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036800&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-11-1645"
-    },
-    {
-     "date": "2027-01-12",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-12-1415"
-    }
-   ],
-   "titre": "Une famille de Singapour",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
-  {
-   "slug": "the-baltimorons-noel-a-baltimore",
-   "url": "https://atalante-cinema.org/film/the-baltimorons-noel-a-baltimore/",
-   "titreFiche": "THE BALTIMORONS – NOËL À BALTIMORE",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "1h40",
-   "realisateur": "Jay Duplass",
-   "acteurs": "Michael Strassner, Liz Larsen, Olivia Luccardi, Chris Strassner",
-   "distinctions": "",
-   "synopsis": "La veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.",
-   "avis": "C’est un film chaleureux et réconfortant comme un bon grog au coin du feu, et qui tombe à point nommé pour les fêtes. Jay Duplass et son acolyte Michael Strassner (également interprète principal aux côtés de la géniale Liz Larsen) nous ont concocté une comédie romantique pleine de charme, qui parlera aussi bien à ceux qui fuient « l’esprit de Noël », aux âmes esseulées et aux cœurs tendres. Avec une simplicité confondante qui laisse une belle place à l’improvisation, ils nous emmènent sillonner les rues de Baltimore aux côtés de ce duo formidablement attachant : Cliff, le « nounours » amateur de stand-up et Didi, la dentiste aux yeux pétillants. Un régal de drôlerie et de tendresse.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/553sxiag-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/the-baltimorons-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655193a938c7e44ca0dff9cbf55c98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-23",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036649&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-23-2045"
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036650&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-24-1615"
-    },
-    {
-     "date": "2026-12-26",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036651&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-26-2045"
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036652&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-28-1845"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036653&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-29-1630"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036726&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-30-1600"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036728&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-01-2100"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036729&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-02-1615"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036730&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-03-1415"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "21:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036731&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-05-2115"
-    },
-    {
-     "date": "2027-01-08",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036820&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-08-1630"
-    },
-    {
-     "date": "2027-01-10",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036827&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-10-2045"
-    },
-    {
-     "date": "2027-01-11",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036828&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-11-1600"
-    }
-   ],
-   "titre": "The Baltimorons – Noël à Baltimore",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
-  {
-   "slug": "everybody-digs-bill-evans",
-   "url": "https://atalante-cinema.org/film/everybody-digs-bill-evans/",
-   "titreFiche": "EVERYBODY DIGS BILL EVANS",
-   "pays": "ROYAUME-UNI",
-   "annee": "2026",
-   "duree": "1h42",
-   "realisateur": "Grant Gee",
-   "acteurs": "Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
-   "distinctions": "Festival International du film de Berlin - Ours d'Argent",
-   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l’enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer…\n\nTous publics, avec avertissement",
-   "avis": "Ce qui frappe de prime abord, c’est le noir et blanc profond, classieux, qui évoque le très beau LET’S GET LOST de Bruce Weber, sur un autre musicien de génie, le trompettiste Chet Baker. Mais la démarche de Grant Gee, bien que largement inspirée de la vie de Bill Evans, est bel et bien une fiction, qui nous plonge dans les méandres de la psyché du pianiste, avec élégance et mélancolie. L’un des beaux partis pris du film est d’avoir confié le rôle-titre à l’acteur norvégien Anders Danielsen Lie, apte à saisir la fragilité et la fébrilité du pianiste. A ses côtés, l’acteur Bill Pullman brille aussi dans le rôle du protecteur et musicien contrarié, dans l’ombre de son frère virtuose…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/0tyfs4dv-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/everybody-digs-bill-evans-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-24",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036663&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2026-12-24-1815"
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036667&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2026-12-27-2030"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036671&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2026-12-29-2030"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036738&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2026-12-30-1800"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036746&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2027-01-02-1415"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036753&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2027-01-05-1700"
-    }
-   ],
-   "titre": "Everybody Digs Bill Evans",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
   {
    "slug": "la-bola-negra-2",
    "url": "https://atalante-cinema.org/film/la-bola-negra-2/",
@@ -901,82 +417,232 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
-   "slug": "mariage-au-gout-dorange",
-   "url": "https://atalante-cinema.org/film/mariage-au-gout-dorange/",
-   "titreFiche": "MARIAGE AU GOÛT D'ORANGE",
-   "pays": "FRANCE",
+   "slug": "une-famille-de-singapour",
+   "url": "https://atalante-cinema.org/film/une-famille-de-singapour/",
+   "titreFiche": "UNE FAMILLE DE SINGAPOUR",
+   "pays": "SINGAPOUR",
    "annee": "2026",
-   "duree": "1h55",
-   "realisateur": "Christophe Honoré",
-   "acteurs": "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher, Nadia Tereszkiewicz",
-   "distinctions": "Festival de Cannes 2026 - Sélection Officielle",
-   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
-   "avis": "Le film commence par une séquence effrénée dans une voiture, on doit aller vite, se suivre et arriver à temps à l’église. Les émotions diverses s’entrechoquent selon les caractères, la caméra ne cesse de bouger et de nous introduire des nouveaux personnages. Au début, nous avons du mal à tourner la tête vers chaque nouvel élément narratif qui surgit à l’écran. C’est ainsi que Christophe Honoré veut nous présenter cette famille : un chaos qui prendra forme au fur et à mesure que le récit avance. Dans ce film choral, chaque personnage a son importance et tous ensemble cherchent l’équilibre, sans cesse remis à l’épreuve. A travers cette nuit de fête, le film nous fait voyager dans des époques différentes et nous montre le chagrin et l’amour à l’état brut.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/6xn8nlsl-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/mariage-au-gout-dorange-1.jpg",
+   "duree": "2h37",
+   "realisateur": "Anthony Chen",
+   "acteurs": "Yeo Yann Yann, Koh Jia Ler, Regene Lim, Andi Lim",
+   "distinctions": "",
+   "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille…\n\nTous publics, avec avertissement",
+   "avis": "On avait déjà beaucoup aimé iLO iLO et WET SEASON, les précédents films d’Anthony Chen qui exploraient avec finesse les liens familiaux. Avec ce nouveau film choral d’une ampleur inédite, il propose une foisonnante et attachante chronique familiale, mais aussi un portrait plus vaste de cette cité-Etat qu’est Singapour. Tout en se déployant dans le temps et nous laissant apprécier l’évolution de ses personnages, le récit ne manque pas de péripéties et de bifurcations, et Anthony Chen observe avec autant de lucidité que d’empathie une société où l’ascension sociale tient davantage du mirage que de la promesse. Mention spéciale au personnage de Bee Hwa, « Tiger Beer », interprétée par Yann Yann Yeo et visage familier du cinéma d’Anthony Chen, formidable de gouaille et de générosité…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/lj9jgw6x-434x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/une-famille-de-singapour-2.jpg",
    "bandeAnnonce": {
     "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654f8ca938bbaf5780dfd6f18f7e98c6.mp4"
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655f98a938b2ad5acbc0eabda80b98c6.mp4"
    },
    "evenements": [],
    "seances": [
     {
      "date": "2026-12-23",
-     "heure": "16:15",
-     "version": "",
+     "heure": "14:00",
+     "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036661&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036621&ps=EMS0541",
+     "passee": true,
+     "id": "une-famille-de-singapour-2026-12-23-1400"
+    },
+    {
+     "date": "2026-12-23",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036632&ps=EMS0541",
      "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-23-1615"
+     "id": "une-famille-de-singapour-2026-12-23-2000"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036633&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-24-1715"
     },
     {
      "date": "2026-12-26",
-     "heure": "16:15",
-     "version": "",
+     "heure": "14:15",
+     "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036665&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036622&ps=EMS0541",
      "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-26-1615"
+     "id": "une-famille-de-singapour-2026-12-26-1415"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036634&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-26-2015"
     },
     {
      "date": "2026-12-27",
-     "heure": "14:30",
-     "version": "",
+     "heure": "17:45",
+     "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036666&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036635&ps=EMS0541",
      "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-27-1430"
+     "id": "une-famille-de-singapour-2026-12-27-1745"
     },
     {
      "date": "2026-12-28",
-     "heure": "20:30",
-     "version": "",
+     "heure": "10:45",
+     "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036929&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036930&ps=EMS0541",
      "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-28-2030"
+     "id": "une-famille-de-singapour-2026-12-28-1045"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036636&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-28-1715"
     },
     {
      "date": "2026-12-29",
-     "heure": "10:45",
-     "version": "",
+     "heure": "17:00",
+     "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036931&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036625&ps=EMS0541",
      "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-29-1045"
+     "id": "une-famille-de-singapour-2026-12-29-1700"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036705&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-30-1400"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-31-1715"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "15:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036695&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-01-1515"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036706&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-02-1800"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036707&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-03-1400"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036708&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-04-1745"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036709&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-05-2015"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036792&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-07-1430"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036777&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-08-1700"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "16:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036800&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-11-1645"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-12-1415"
     }
    ],
-   "titre": "Mariage au goût d’orange",
+   "titre": "Une famille de Singapour",
    "section": "A l'affiche en ce moment",
    "categories": [
     "a-laffiche"
    ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
+   "ajoute": "2026-12-17T12:58:13+00:00"
   },
   {
    "slug": "je-vois-des-immeubles-tomber-comme-la-foudre",
@@ -1087,6 +753,174 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
+   "slug": "the-baltimorons-noel-a-baltimore",
+   "url": "https://atalante-cinema.org/film/the-baltimorons-noel-a-baltimore/",
+   "titreFiche": "THE BALTIMORONS – NOËL À BALTIMORE",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "1h40",
+   "realisateur": "Jay Duplass",
+   "acteurs": "Michael Strassner, Liz Larsen, Olivia Luccardi, Chris Strassner",
+   "distinctions": "",
+   "synopsis": "La veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.",
+   "avis": "C’est un film chaleureux et réconfortant comme un bon grog au coin du feu, et qui tombe à point nommé pour les fêtes. Jay Duplass et son acolyte Michael Strassner (également interprète principal aux côtés de la géniale Liz Larsen) nous ont concocté une comédie romantique pleine de charme, qui parlera aussi bien à ceux qui fuient « l’esprit de Noël », aux âmes esseulées et aux cœurs tendres. Avec une simplicité confondante qui laisse une belle place à l’improvisation, ils nous emmènent sillonner les rues de Baltimore aux côtés de ce duo formidablement attachant : Cliff, le « nounours » amateur de stand-up et Didi, la dentiste aux yeux pétillants. Un régal de drôlerie et de tendresse.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/553sxiag-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/the-baltimorons-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655193a938c7e44ca0dff9cbf55c98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-23",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036649&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-23-2045"
+    },
+    {
+     "date": "2026-12-24",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036650&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-24-1615"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036651&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-26-2045"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036652&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-28-1845"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036653&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-29-1630"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036726&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-30-1600"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036728&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-01-2100"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036729&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-02-1615"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036730&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-03-1415"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "21:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036731&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-05-2115"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036820&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-08-1630"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036827&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-10-2045"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036828&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-11-1600"
+    }
+   ],
+   "titre": "The Baltimorons – Noël à Baltimore",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
    "slug": "paper-tiger",
    "url": "https://atalante-cinema.org/film/paper-tiger/",
    "titreFiche": "PAPER TIGER",
@@ -1113,7 +947,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036660&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-23-1400"
     },
     {
@@ -1158,6 +992,172 @@
     }
    ],
    "titre": "Paper Tiger",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "everybody-digs-bill-evans",
+   "url": "https://atalante-cinema.org/film/everybody-digs-bill-evans/",
+   "titreFiche": "EVERYBODY DIGS BILL EVANS",
+   "pays": "ROYAUME-UNI",
+   "annee": "2026",
+   "duree": "1h42",
+   "realisateur": "Grant Gee",
+   "acteurs": "Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+   "distinctions": "Festival International du film de Berlin - Ours d'Argent",
+   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l’enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer…\n\nTous publics, avec avertissement",
+   "avis": "Ce qui frappe de prime abord, c’est le noir et blanc profond, classieux, qui évoque le très beau LET’S GET LOST de Bruce Weber, sur un autre musicien de génie, le trompettiste Chet Baker. Mais la démarche de Grant Gee, bien que largement inspirée de la vie de Bill Evans, est bel et bien une fiction, qui nous plonge dans les méandres de la psyché du pianiste, avec élégance et mélancolie. L’un des beaux partis pris du film est d’avoir confié le rôle-titre à l’acteur norvégien Anders Danielsen Lie, apte à saisir la fragilité et la fébrilité du pianiste. A ses côtés, l’acteur Bill Pullman brille aussi dans le rôle du protecteur et musicien contrarié, dans l’ombre de son frère virtuose…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/0tyfs4dv-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/everybody-digs-bill-evans-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-24",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036663&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-24-1815"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036667&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-27-2030"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036671&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-29-2030"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036738&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-30-1800"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036746&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2027-01-02-1415"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036753&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2027-01-05-1700"
+    }
+   ],
+   "titre": "Everybody Digs Bill Evans",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "mariage-au-gout-dorange",
+   "url": "https://atalante-cinema.org/film/mariage-au-gout-dorange/",
+   "titreFiche": "MARIAGE AU GOÛT D'ORANGE",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h55",
+   "realisateur": "Christophe Honoré",
+   "acteurs": "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher, Nadia Tereszkiewicz",
+   "distinctions": "Festival de Cannes 2026 - Sélection Officielle",
+   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
+   "avis": "Le film commence par une séquence effrénée dans une voiture, on doit aller vite, se suivre et arriver à temps à l’église. Les émotions diverses s’entrechoquent selon les caractères, la caméra ne cesse de bouger et de nous introduire des nouveaux personnages. Au début, nous avons du mal à tourner la tête vers chaque nouvel élément narratif qui surgit à l’écran. C’est ainsi que Christophe Honoré veut nous présenter cette famille : un chaos qui prendra forme au fur et à mesure que le récit avance. Dans ce film choral, chaque personnage a son importance et tous ensemble cherchent l’équilibre, sans cesse remis à l’épreuve. A travers cette nuit de fête, le film nous fait voyager dans des époques différentes et nous montre le chagrin et l’amour à l’état brut.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/6xn8nlsl-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/mariage-au-gout-dorange-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654f8ca938bbaf5780dfd6f18f7e98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-23",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036661&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-23-1615"
+    },
+    {
+     "date": "2026-12-26",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036665&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-26-1615"
+    },
+    {
+     "date": "2026-12-27",
+     "heure": "14:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036666&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-27-1430"
+    },
+    {
+     "date": "2026-12-28",
+     "heure": "20:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036929&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-28-2030"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "10:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036931&ps=EMS0541",
+     "passee": false,
+     "id": "mariage-au-gout-dorange-2026-12-29-1045"
+    }
+   ],
+   "titre": "Mariage au goût d’orange",
    "section": "A l'affiche en ce moment",
    "categories": [
     "a-laffiche"
@@ -1311,54 +1311,6 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
-   "slug": "wild-horse-nine",
-   "url": "https://atalante-cinema.org/film/wild-horse-nine/",
-   "titreFiche": "WILD HORSE NINE",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "1h58",
-   "realisateur": "Martin McDonagh",
-   "acteurs": "Sam Rockwell, John Malkovich, Steve Buscemi...",
-   "distinctions": "",
-   "synopsis": "Peu avant le coup d’État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l’île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l’île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…\n\nTous publics, avec avertissement",
-   "avis": "Après les belles mais désespérées BANSHEES D’iNiSHERiN, on se réjouit de retrouver la verve et le style du cinéaste britannique Martin McDonagh dans le registre de la satire à suspense. Le film se révèle être davantage dans le ton du BONS BAiSERS DE BRUGES qui avait lancé sa carrière internationale. S’en dégage un vrai plaisir du dialogue débridé, comme si on avait passé Audiard et les Frères Coen au mixeur irlandais. La partition est interprétée avec délice par les acteurs de pedigree qui composent ce contingent de Pieds nickelés à la gâchette facile. Virtuoses dans tous les registres, ils se régalent (et nous régalent) à jouer les barbouzes. Sont-ils idiots incultes ou génies du coup fourré ? L’intrigue oscille avec eux sur cette ligne incertaine, le film ne choisissant jamais une identité propre entre thriller d’espionnage et farce noire.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/10/fwdy5zh2-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/10/wild-horse-nine-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-28",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036932&ps=EMS0541",
-     "passee": false,
-     "id": "wild-horse-nine-2026-12-28-1630"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036933&ps=EMS0541",
-     "passee": false,
-     "id": "wild-horse-nine-2026-12-29-1415"
-    }
-   ],
-   "titre": "Wild Horse Nine",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-23T05:54:04+00:00"
-  },
-  {
    "slug": "la-gradiva",
    "url": "https://atalante-cinema.org/film/la-gradiva/",
    "titreFiche": "LA GRADIVA",
@@ -1407,6 +1359,54 @@
    "ajoute": "2026-12-23T05:54:04+00:00"
   },
   {
+   "slug": "wild-horse-nine",
+   "url": "https://atalante-cinema.org/film/wild-horse-nine/",
+   "titreFiche": "WILD HORSE NINE",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "1h58",
+   "realisateur": "Martin McDonagh",
+   "acteurs": "Sam Rockwell, John Malkovich, Steve Buscemi...",
+   "distinctions": "",
+   "synopsis": "Peu avant le coup d’État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l’île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l’île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…\n\nTous publics, avec avertissement",
+   "avis": "Après les belles mais désespérées BANSHEES D’iNiSHERiN, on se réjouit de retrouver la verve et le style du cinéaste britannique Martin McDonagh dans le registre de la satire à suspense. Le film se révèle être davantage dans le ton du BONS BAiSERS DE BRUGES qui avait lancé sa carrière internationale. S’en dégage un vrai plaisir du dialogue débridé, comme si on avait passé Audiard et les Frères Coen au mixeur irlandais. La partition est interprétée avec délice par les acteurs de pedigree qui composent ce contingent de Pieds nickelés à la gâchette facile. Virtuoses dans tous les registres, ils se régalent (et nous régalent) à jouer les barbouzes. Sont-ils idiots incultes ou génies du coup fourré ? L’intrigue oscille avec eux sur cette ligne incertaine, le film ne choisissant jamais une identité propre entre thriller d’espionnage et farce noire.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/10/fwdy5zh2-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/10/wild-horse-nine-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-28",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036932&ps=EMS0541",
+     "passee": false,
+     "id": "wild-horse-nine-2026-12-28-1630"
+    },
+    {
+     "date": "2026-12-29",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036933&ps=EMS0541",
+     "passee": false,
+     "id": "wild-horse-nine-2026-12-29-1415"
+    }
+   ],
+   "titre": "Wild Horse Nine",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-23T05:54:04+00:00"
+  },
+  {
    "slug": "carmen-loiseau-rebelle",
    "url": "https://atalante-cinema.org/film/carmen-loiseau-rebelle/",
    "titreFiche": "CARMEN, L'OISEAU REBELLE",
@@ -1433,7 +1433,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036626&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-23-1415"
     },
     {
