@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:une-famille-de-singapour-2027-01-31-1715@seances-atalante
-DTSTAMP:20270131T161500Z
-DTSTART:20270131T161500Z
-DTEND:20270131T185200Z
+UID:une-famille-de-singapour-2026-12-31-1715@seances-atalante
+DTSTAMP:20261231T161500Z
+DTSTART:20261231T161500Z
+DTEND:20261231T185200Z
 SUMMARY:🎬 Une famille de Singapour (VOST)
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:Une famille de Singapour\nde Anthony Chen\nBilletterie : https

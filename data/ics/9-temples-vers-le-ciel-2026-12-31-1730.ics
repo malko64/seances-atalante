@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:9-temples-vers-le-ciel-2027-01-31-1730@seances-atalante
-DTSTAMP:20270131T163000Z
-DTSTART:20270131T163000Z
-DTEND:20270131T185000Z
+UID:9-temples-vers-le-ciel-2026-12-31-1730@seances-atalante
+DTSTAMP:20261231T163000Z
+DTSTART:20261231T163000Z
+DTEND:20261231T185000Z
 SUMMARY:🎬 9 Temples vers le ciel (VOST)
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:9 Temples vers le ciel\nde Sompot Chidgasornpongse\nBilletteri

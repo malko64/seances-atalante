@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seances-perso//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wild-horse-nine-2026-12-28-1630@seances-atalante
+DTSTAMP:20261228T153000Z
+DTSTART:20261228T153000Z
+DTEND:20261228T172800Z
+SUMMARY:🎬 Wild Horse Nine (VOST)
+LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
+DESCRIPTION:Wild Horse Nine\nde Martin McDonagh\nBilletterie : https://www
+ .ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036932&ps=EMS
+ 0541\nhttps://atalante-cinema.org/film/wild-horse-nine/
+URL:https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx05410
+ 0036932&ps=EMS0541
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Demain : Wild Horse Nine (VOST) à 16:30
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dans 1 h : Wild Horse Nine (VOST)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
