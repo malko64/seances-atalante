@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-24T01:24:51+00:00",
+ "misAJour": "2026-12-24T18:41:45+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036611&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-24-1430"
     },
     {
@@ -65,7 +65,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036612&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-24-1730"
     },
     {
@@ -423,7 +423,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036633&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "une-famille-de-singapour-2026-12-24-1715"
     },
     {
@@ -631,7 +631,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036662&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-24-1400"
     },
     {
@@ -729,7 +729,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036650&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-baltimorons-noel-a-baltimore-2026-12-24-1615"
     },
     {
@@ -955,7 +955,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036663&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "everybody-digs-bill-evans-2026-12-24-1815"
     },
     {
@@ -1343,7 +1343,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036627&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-24-1400"
     },
     {
@@ -1492,7 +1492,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036642&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-24-1545"
     },
     {
