@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-24T18:41:45+00:00",
+ "misAJour": "2026-12-25T01:17:22+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -48,26 +48,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-24",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036611&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-24-1430"
-    },
-    {
-     "date": "2026-12-24",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036612&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-24-1730"
-    },
     {
      "date": "2026-12-26",
      "heure": "17:30",
@@ -417,16 +397,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-24",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036633&ps=EMS0541",
-     "passee": true,
-     "id": "une-famille-de-singapour-2026-12-24-1715"
-    },
-    {
      "date": "2026-12-26",
      "heure": "14:15",
      "version": "VOST",
@@ -625,16 +595,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-24",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036662&ps=EMS0541",
-     "passee": true,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-24-1400"
-    },
-    {
      "date": "2026-12-26",
      "heure": "14:00",
      "version": "VOST",
@@ -722,16 +682,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-24",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036650&ps=EMS0541",
-     "passee": true,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-24-1615"
-    },
     {
      "date": "2026-12-26",
      "heure": "20:45",
@@ -948,16 +898,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-24",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036663&ps=EMS0541",
-     "passee": true,
-     "id": "everybody-digs-bill-evans-2026-12-24-1815"
-    },
     {
      "date": "2026-12-27",
      "heure": "20:30",
@@ -1337,16 +1277,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-24",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036627&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-24-1400"
-    },
-    {
      "date": "2026-12-26",
      "heure": "14:30",
      "version": "",
@@ -1485,16 +1415,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-24",
-     "heure": "15:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036642&ps=EMS0541",
-     "passee": true,
-     "id": "le-noel-dernest-et-celestine-2026-12-24-1545"
-    },
     {
      "date": "2026-12-26",
      "heure": "16:30",
