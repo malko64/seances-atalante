@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-27T13:06:15+00:00",
+ "misAJour": "2026-12-27T19:42:07+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036615&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-27-1415"
     },
     {
@@ -65,7 +65,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036616&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-27-1715"
     },
     {
@@ -383,7 +383,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036635&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "une-famille-de-singapour-2026-12-27-1745"
     },
     {
@@ -777,7 +777,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036623&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-27-2015"
     },
     {
@@ -835,7 +835,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036667&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "everybody-digs-bill-evans-2026-12-27-2030"
     },
     {
@@ -913,7 +913,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036666&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-27-1430"
     },
     {
@@ -971,7 +971,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036656&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "route-algericaine-2026-12-27-1815"
     },
     {
@@ -1049,7 +1049,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036645&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-27-1600"
     },
     {
@@ -1322,7 +1322,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036668&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-27-1645"
     },
     {
