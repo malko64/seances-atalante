@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-28T11:17:40+00:00",
+ "misAJour": "2026-12-28T22:22:23+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036617&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-28-1415"
     },
     {
@@ -65,7 +65,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036618&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-28-2015"
     },
     {
@@ -373,7 +373,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036636&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "une-famille-de-singapour-2026-12-28-1715"
     },
     {
@@ -531,7 +531,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036639&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-28-1815"
     },
     {
@@ -599,7 +599,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036652&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-baltimorons-noel-a-baltimore-2026-12-28-1845"
     },
     {
@@ -737,7 +737,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036670&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-28-1430"
     },
     {
@@ -853,7 +853,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036929&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-28-2030"
     },
     {
@@ -901,7 +901,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036657&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "route-algericaine-2026-12-28-2045"
     },
     {
@@ -1055,7 +1055,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036932&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "wild-horse-nine-2026-12-28-1630"
     },
     {
@@ -1113,7 +1113,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036630&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-28-1445"
     },
     {
@@ -1222,7 +1222,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036669&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-28-1645"
     },
     {
