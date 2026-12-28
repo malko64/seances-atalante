@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-27T19:42:07+00:00",
+ "misAJour": "2026-12-28T01:00:15+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -48,26 +48,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-27",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036615&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-27-1415"
-    },
-    {
-     "date": "2026-12-27",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036616&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-27-1715"
-    },
     {
      "date": "2026-12-28",
      "heure": "14:15",
@@ -377,16 +357,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-27",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036635&ps=EMS0541",
-     "passee": true,
-     "id": "une-famille-de-singapour-2026-12-27-1745"
-    },
-    {
      "date": "2026-12-28",
      "heure": "10:45",
      "version": "VOST",
@@ -554,16 +524,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-27",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036638&ps=EMS0541",
-     "passee": false,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-27-2045"
-    },
     {
      "date": "2026-12-28",
      "heure": "18:15",
@@ -771,16 +731,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-27",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036623&ps=EMS0541",
-     "passee": true,
-     "id": "paper-tiger-2026-12-27-2015"
-    },
-    {
      "date": "2026-12-28",
      "heure": "14:30",
      "version": "VOST",
@@ -828,16 +778,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-27",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036667&ps=EMS0541",
-     "passee": true,
-     "id": "everybody-digs-bill-evans-2026-12-27-2030"
-    },
     {
      "date": "2026-12-29",
      "heure": "20:30",
@@ -907,16 +847,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-27",
-     "heure": "14:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036666&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-27-1430"
-    },
-    {
      "date": "2026-12-28",
      "heure": "20:30",
      "version": "",
@@ -964,16 +894,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-27",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036656&ps=EMS0541",
-     "passee": true,
-     "id": "route-algericaine-2026-12-27-1815"
-    },
     {
      "date": "2026-12-28",
      "heure": "20:45",
@@ -1042,16 +962,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-27",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036645&ps=EMS0541",
-     "passee": true,
-     "id": "fatherland-2026-12-27-1600"
-    },
     {
      "date": "2026-12-29",
      "heure": "16:15",
@@ -1187,16 +1097,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-27",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036629&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-27-1400"
-    },
-    {
      "date": "2026-12-28",
      "heure": "11:00",
      "version": "",
@@ -1315,16 +1215,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-27",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036668&ps=EMS0541",
-     "passee": true,
-     "id": "le-noel-dernest-et-celestine-2026-12-27-1645"
-    },
     {
      "date": "2026-12-28",
      "heure": "16:45",
