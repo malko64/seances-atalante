@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-28T22:22:23+00:00",
+ "misAJour": "2026-12-29T06:59:09+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -48,26 +48,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-28",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036617&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-28-1415"
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036618&ps=EMS0541",
-     "passee": true,
-     "id": "la-bola-negra-2-2026-12-28-2015"
-    },
     {
      "date": "2026-12-29",
      "heure": "14:00",
@@ -357,26 +337,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-28",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036930&ps=EMS0541",
-     "passee": true,
-     "id": "une-famille-de-singapour-2026-12-28-1045"
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036636&ps=EMS0541",
-     "passee": true,
-     "id": "une-famille-de-singapour-2026-12-28-1715"
-    },
-    {
      "date": "2026-12-29",
      "heure": "17:00",
      "version": "VOST",
@@ -525,16 +485,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-28",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036639&ps=EMS0541",
-     "passee": true,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-28-1815"
-    },
-    {
      "date": "2026-12-29",
      "heure": "20:45",
      "version": "VOST",
@@ -592,16 +542,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-28",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036652&ps=EMS0541",
-     "passee": true,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-28-1845"
-    },
     {
      "date": "2026-12-29",
      "heure": "16:30",
@@ -731,16 +671,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-28",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036670&ps=EMS0541",
-     "passee": true,
-     "id": "paper-tiger-2026-12-28-1430"
-    },
-    {
      "date": "2026-12-29",
      "heure": "10:45",
      "version": "VOST",
@@ -847,16 +777,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-28",
-     "heure": "20:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036929&ps=EMS0541",
-     "passee": true,
-     "id": "mariage-au-gout-dorange-2026-12-28-2030"
-    },
-    {
      "date": "2026-12-29",
      "heure": "10:45",
      "version": "",
@@ -894,16 +814,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-28",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036657&ps=EMS0541",
-     "passee": true,
-     "id": "route-algericaine-2026-12-28-2045"
-    },
     {
      "date": "2027-01-01",
      "heure": "18:45",
@@ -1001,16 +911,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-28",
-     "heure": "10:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR324CZ#showsession?id=emsx054100036916&ps=EMS0541",
-     "passee": true,
-     "id": "la-gradiva-2026-12-28-1045"
-    },
-    {
      "date": "2026-12-29",
      "heure": "18:00",
      "version": "",
@@ -1049,16 +949,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-28",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036932&ps=EMS0541",
-     "passee": true,
-     "id": "wild-horse-nine-2026-12-28-1630"
-    },
-    {
      "date": "2026-12-29",
      "heure": "14:15",
      "version": "VOST",
@@ -1096,26 +986,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-28",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036918&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-28-1100"
-    },
-    {
-     "date": "2026-12-28",
-     "heure": "14:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036630&ps=EMS0541",
-     "passee": true,
-     "id": "carmen-loiseau-rebelle-2026-12-28-1445"
-    },
     {
      "date": "2026-12-29",
      "heure": "14:15",
@@ -1215,16 +1085,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2026-12-28",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036669&ps=EMS0541",
-     "passee": true,
-     "id": "le-noel-dernest-et-celestine-2026-12-28-1645"
-    },
     {
      "date": "2026-12-29",
      "heure": "11:00",
