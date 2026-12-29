@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-29T06:59:09+00:00",
+ "misAJour": "2026-12-29T17:12:31+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,7 +55,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036619&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-29-1400"
     },
     {
@@ -343,7 +343,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036625&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "une-famille-de-singapour-2026-12-29-1700"
     },
     {
@@ -549,7 +549,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036653&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-baltimorons-noel-a-baltimore-2026-12-29-1630"
     },
     {
@@ -677,7 +677,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036917&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "paper-tiger-2026-12-29-1045"
     }
    ],
@@ -783,7 +783,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036931&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "mariage-au-gout-dorange-2026-12-29-1045"
     }
    ],
@@ -879,7 +879,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036647&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "fatherland-2026-12-29-1615"
     }
    ],
@@ -917,7 +917,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR324CZ#showsession?id=emsx054100036648&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-gradiva-2026-12-29-1800"
     }
    ],
@@ -955,7 +955,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036933&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "wild-horse-nine-2026-12-29-1415"
     }
    ],
@@ -993,7 +993,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036631&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-29-1415"
     },
     {
@@ -1092,7 +1092,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036919&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "le-noel-dernest-et-celestine-2026-12-29-1100"
     }
    ],
