@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-29T23:30:34+00:00",
+ "misAJour": "2026-12-30T06:11:38+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -49,26 +49,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-29",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036619&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-29-1400"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036620&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-29-2000"
-    },
-    {
      "date": "2026-12-30",
      "heure": "10:45",
      "version": "VOST",
@@ -87,6 +67,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036674&ps=EMS0541",
      "passee": false,
      "id": "la-bola-negra-2-2026-12-30-1745"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-31-1045"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-31-1415"
     },
     {
      "date": "2027-01-01",
@@ -287,26 +287,6 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036839&ps=EMS0541",
      "passee": false,
      "id": "la-bola-negra-2-2027-01-19-1430"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-31-1045"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-31-1415"
     }
    ],
    "titre": "La Bola Negra",
@@ -337,16 +317,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-29",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036625&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-29-1700"
-    },
-    {
      "date": "2026-12-30",
      "heure": "14:00",
      "version": "VOST",
@@ -355,6 +325,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036705&ps=EMS0541",
      "passee": false,
      "id": "une-famille-de-singapour-2026-12-30-1400"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-31-1715"
     },
     {
      "date": "2027-01-01",
@@ -445,16 +425,6 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
      "passee": false,
      "id": "une-famille-de-singapour-2027-01-12-1415"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-31-1715"
     }
    ],
    "titre": "Une famille de Singapour",
@@ -485,16 +455,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2026-12-29",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036640&ps=EMS0541",
-     "passee": false,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2026-12-29-2045"
-    },
-    {
      "date": "2027-01-03",
      "heure": "20:30",
      "version": "VOST",
@@ -519,588 +479,6 @@
    "section": "A l'affiche en ce moment",
    "categories": [
     "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "the-baltimorons-noel-a-baltimore",
-   "url": "https://atalante-cinema.org/film/the-baltimorons-noel-a-baltimore/",
-   "titreFiche": "THE BALTIMORONS – NOËL À BALTIMORE",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "1h40",
-   "realisateur": "Jay Duplass",
-   "acteurs": "Michael Strassner, Liz Larsen, Olivia Luccardi, Chris Strassner",
-   "distinctions": "",
-   "synopsis": "La veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.",
-   "avis": "C’est un film chaleureux et réconfortant comme un bon grog au coin du feu, et qui tombe à point nommé pour les fêtes. Jay Duplass et son acolyte Michael Strassner (également interprète principal aux côtés de la géniale Liz Larsen) nous ont concocté une comédie romantique pleine de charme, qui parlera aussi bien à ceux qui fuient « l’esprit de Noël », aux âmes esseulées et aux cœurs tendres. Avec une simplicité confondante qui laisse une belle place à l’improvisation, ils nous emmènent sillonner les rues de Baltimore aux côtés de ce duo formidablement attachant : Cliff, le « nounours » amateur de stand-up et Didi, la dentiste aux yeux pétillants. Un régal de drôlerie et de tendresse.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/553sxiag-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/the-baltimorons-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655193a938c7e44ca0dff9cbf55c98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036653&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-29-1630"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036726&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2026-12-30-1600"
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036728&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-01-2100"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036729&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-02-1615"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036730&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-03-1415"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "21:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036731&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-05-2115"
-    },
-    {
-     "date": "2027-01-08",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036820&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-08-1630"
-    },
-    {
-     "date": "2027-01-10",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036827&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-10-2045"
-    },
-    {
-     "date": "2027-01-11",
-     "heure": "16:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036828&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-11-1600"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-31-1400"
-    }
-   ],
-   "titre": "The Baltimorons – Noël à Baltimore",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
-  {
-   "slug": "paper-tiger",
-   "url": "https://atalante-cinema.org/film/paper-tiger/",
-   "titreFiche": "PAPER TIGER",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "1h55",
-   "realisateur": "James Gray",
-   "acteurs": "Miles Teller, Adam Driver, Scarlett Johansson, Yavor Vesselinov",
-   "distinctions": "Festival de Cannes 2026 - En compétition",
-   "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel…",
-   "avis": "On n’avait plus de nouvelles de James Gray depuis le très autobiographique ARMAGGEDON TiME en 2022, et on le retrouve ici en terrain familier avec un polar familial dont il a le talent, plus dans la veine de THE YARDS ou de LA NUiT NOUS APPARTiENT. Sans atteindre les sommets de ces œuvres maîtresses, PAPER TiGER est un vrai régal de noirceur et de fatalité. Efficacité du scénario, casting impeccable (Adam Driver est magistral) et sens du tragique font le sel de ce dernier opus où l’on reconnaît toutes les obsessions du cinéaste : la fratrie et les liens du sang, le prix de l’ambition et la tragédie enclenchée par de mauvaises décisions. D’une fluidité et d’une élégance formelle sans failles, PAPER TiGER est un bijou de film noir.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/wuy843yj-479x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/paper-tiger-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI6YHI#showsession?id=emsx054100036917&ps=EMS0541",
-     "passee": false,
-     "id": "paper-tiger-2026-12-29-1045"
-    }
-   ],
-   "titre": "Paper Tiger",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "everybody-digs-bill-evans",
-   "url": "https://atalante-cinema.org/film/everybody-digs-bill-evans/",
-   "titreFiche": "EVERYBODY DIGS BILL EVANS",
-   "pays": "ROYAUME-UNI",
-   "annee": "2026",
-   "duree": "1h42",
-   "realisateur": "Grant Gee",
-   "acteurs": "Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
-   "distinctions": "Festival International du film de Berlin - Ours d'Argent",
-   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l’enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer…\n\nTous publics, avec avertissement",
-   "avis": "Ce qui frappe de prime abord, c’est le noir et blanc profond, classieux, qui évoque le très beau LET’S GET LOST de Bruce Weber, sur un autre musicien de génie, le trompettiste Chet Baker. Mais la démarche de Grant Gee, bien que largement inspirée de la vie de Bill Evans, est bel et bien une fiction, qui nous plonge dans les méandres de la psyché du pianiste, avec élégance et mélancolie. L’un des beaux partis pris du film est d’avoir confié le rôle-titre à l’acteur norvégien Anders Danielsen Lie, apte à saisir la fragilité et la fébrilité du pianiste. A ses côtés, l’acteur Bill Pullman brille aussi dans le rôle du protecteur et musicien contrarié, dans l’ombre de son frère virtuose…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/0tyfs4dv-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/everybody-digs-bill-evans-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036671&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2026-12-29-2030"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036738&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2026-12-30-1800"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036746&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2027-01-02-1415"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036753&ps=EMS0541",
-     "passee": false,
-     "id": "everybody-digs-bill-evans-2027-01-05-1700"
-    }
-   ],
-   "titre": "Everybody Digs Bill Evans",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
-  {
-   "slug": "mariage-au-gout-dorange",
-   "url": "https://atalante-cinema.org/film/mariage-au-gout-dorange/",
-   "titreFiche": "MARIAGE AU GOÛT D'ORANGE",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h55",
-   "realisateur": "Christophe Honoré",
-   "acteurs": "Adèle Exarchopoulos, Vincent Lacoste, Paul Kircher, Nadia Tereszkiewicz",
-   "distinctions": "Festival de Cannes 2026 - Sélection Officielle",
-   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
-   "avis": "Le film commence par une séquence effrénée dans une voiture, on doit aller vite, se suivre et arriver à temps à l’église. Les émotions diverses s’entrechoquent selon les caractères, la caméra ne cesse de bouger et de nous introduire des nouveaux personnages. Au début, nous avons du mal à tourner la tête vers chaque nouvel élément narratif qui surgit à l’écran. C’est ainsi que Christophe Honoré veut nous présenter cette famille : un chaos qui prendra forme au fur et à mesure que le récit avance. Dans ce film choral, chaque personnage a son importance et tous ensemble cherchent l’équilibre, sans cesse remis à l’épreuve. A travers cette nuit de fête, le film nous fait voyager dans des époques différentes et nous montre le chagrin et l’amour à l’état brut.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/6xn8nlsl-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/mariage-au-gout-dorange-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654f8ca938bbaf5780dfd6f18f7e98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "10:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR97CUT#showsession?id=emsx054100036931&ps=EMS0541",
-     "passee": false,
-     "id": "mariage-au-gout-dorange-2026-12-29-1045"
-    }
-   ],
-   "titre": "Mariage au goût d’orange",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "route-algericaine",
-   "url": "https://atalante-cinema.org/film/route-algericaine/",
-   "titreFiche": "ROUTE ALGÉRICAINE",
-   "pays": "ALGÉRIE",
-   "annee": "2026",
-   "duree": "1h48",
-   "realisateur": "Rabah Ameur-Zaïmeche",
-   "acteurs": "Slimane Dazi, Salim Ameur-Zaïmeche, Sofiane Saidi, Camelia Jordana",
-   "distinctions": "",
-   "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon de voyage, découvrent bientôt les deux hommes agonisants et leur portent secours…",
-   "avis": "Avec ROUTE ALGÉRiCAINE, road-movie suivant un parcours imprévisible et sinueux à travers le désert algérien, le cinéaste Rabah Ameur-Zaïmeche revient sur ses terres d’origines, déjà filmées dans BLED NUMBER ONE ou HiSTOiRE DE JUDAS. Dans ce territoire à explorer, où éclatent les couleurs comme dans une palette de peintre, deux quêtes se croisent, qui donnent l’occasion au cinéaste de relier son amour des hommes et de la solidarité à celui de la poésie, comme rarement dans son cinéma. Un film en forme de voyage initiatique, porté par une mise en scène attentive aux silences, aux mirages et à la lumière, et bercé par la musique magique de Sofiane Saidi, qui apparaît dans son propre rôle.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/phfw8o48-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/wn1ld.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776579a5a938acae73a398ccceb10b98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036742&ps=EMS0541",
-     "passee": false,
-     "id": "route-algericaine-2027-01-01-1845"
-    },
-    {
-     "date": "2027-01-04",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036751&ps=EMS0541",
-     "passee": false,
-     "id": "route-algericaine-2027-01-04-2030"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "19:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036752&ps=EMS0541",
-     "passee": false,
-     "id": "route-algericaine-2027-01-05-1900"
-    }
-   ],
-   "titre": "Route Algéricaine",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "fatherland",
-   "url": "https://atalante-cinema.org/film/fatherland/",
-   "titreFiche": "FATHERLAND",
-   "pays": "ALLEMAGNE",
-   "annee": "2026",
-   "duree": "1h22",
-   "realisateur": "Paweł Pawlikowski",
-   "acteurs": "Sandra Hüller, Hanns Zischler, August Diehl",
-   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
-   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d’une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide…",
-   "avis": "On retrouve ici toute la beauté formelle des précédents films de Pawel Pawlikowski, remarqué avec iDA (2013) et COLD WAR (2018). Dans un noir et blanc ciselé, le cinéaste polonais signe avec FATHERLAND un film à la beauté tranchante sur la reconstruction et les fantômes de l’après-guerre. Cadrages impeccables, narration épurée et jeu subtil de comédiens d’exception, tout concourt à faire de ce film d’une concision rare une échappée mélancolique et le portrait d’un monde fracturé qui reste à reconstruire. L’écrivain Thomas Mann est ici dépeint dans son aveuglement, encore persuadé, seize ans après son exil, que ce peuple complice des pires atrocités peut se guérir par la beauté de l’art. A ses côtés, sa fille Erika – interprétée par la merveilleuse Sandra Hüller – brille par sa lucidité dans cet après-guerre en pleine recomposition.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/9infxw0d-433x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/fatherland-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654d83a938bde942bcbdf9eee96a98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR6X5OY#showsession?id=emsx054100036647&ps=EMS0541",
-     "passee": false,
-     "id": "fatherland-2026-12-29-1615"
-    }
-   ],
-   "titre": "Fatherland",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "la-gradiva",
-   "url": "https://atalante-cinema.org/film/la-gradiva/",
-   "titreFiche": "LA GRADIVA",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "2h25",
-   "realisateur": "Marine Atlan",
-   "acteurs": "Antonia Buresi, Colas Quignard, Suzanne Gerin, Mitia Capellier-Audat, Hadya Fofana...",
-   "distinctions": "Festival de Cannes 2026, Semaine de la Critique – Grand Prix AMI de la Semaine de La Critique",
-   "synopsis": "Un groupe de lycéens français part en voyage scolaire à Naples pour découvrir les ruines de Pompéi et ses corps pétrifiés par le Vésuve. C’est là que le vertige les saisit brutalement. L’un après l’autre, ils se laissent submerger par le désir et la colère jusqu’à s’y abandonner complètement…",
-   "avis": "« À la Semaine de la critique, LA GRADiVA a soufflé la vie et les cendres : dans son très beau premier long métrage, Marine Atlan, que l’on connaissait comme directrice de la photo (notamment de L’ENGLOUTiE de Louise Hémon) chemine majestueusement, telle la figure latine de son titre, de la chronique au mélodrame. […] Le vocabulaire volcanique le dirait mieux : la petite troupe de LA GRADiVA, avec ses formidables acteurs débutants, est filmée comme une nuée ardente. » Charlotte Garson, Cahiers du cinéma",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/08/gradiva-477x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/08/324cz.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "18:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR324CZ#showsession?id=emsx054100036648&ps=EMS0541",
-     "passee": false,
-     "id": "la-gradiva-2026-12-29-1800"
-    }
-   ],
-   "titre": "La Gradiva",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-23T05:54:04+00:00"
-  },
-  {
-   "slug": "wild-horse-nine",
-   "url": "https://atalante-cinema.org/film/wild-horse-nine/",
-   "titreFiche": "WILD HORSE NINE",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "1h58",
-   "realisateur": "Martin McDonagh",
-   "acteurs": "Sam Rockwell, John Malkovich, Steve Buscemi...",
-   "distinctions": "",
-   "synopsis": "Peu avant le coup d’État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l’île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l’île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…\n\nTous publics, avec avertissement",
-   "avis": "Après les belles mais désespérées BANSHEES D’iNiSHERiN, on se réjouit de retrouver la verve et le style du cinéaste britannique Martin McDonagh dans le registre de la satire à suspense. Le film se révèle être davantage dans le ton du BONS BAiSERS DE BRUGES qui avait lancé sa carrière internationale. S’en dégage un vrai plaisir du dialogue débridé, comme si on avait passé Audiard et les Frères Coen au mixeur irlandais. La partition est interprétée avec délice par les acteurs de pedigree qui composent ce contingent de Pieds nickelés à la gâchette facile. Virtuoses dans tous les registres, ils se régalent (et nous régalent) à jouer les barbouzes. Sont-ils idiots incultes ou génies du coup fourré ? L’intrigue oscille avec eux sur cette ligne incertaine, le film ne choisissant jamais une identité propre entre thriller d’espionnage et farce noire.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/10/fwdy5zh2-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/10/wild-horse-nine-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRQ5S88#showsession?id=emsx054100036933&ps=EMS0541",
-     "passee": false,
-     "id": "wild-horse-nine-2026-12-29-1415"
-    }
-   ],
-   "titre": "Wild Horse Nine",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-23T05:54:04+00:00"
-  },
-  {
-   "slug": "carmen-loiseau-rebelle",
-   "url": "https://atalante-cinema.org/film/carmen-loiseau-rebelle/",
-   "titreFiche": "CARMEN, L'OISEAU REBELLE",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h30",
-   "realisateur": "Sébastien Laudenbach",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
-   "avis": "Après LiNDA VEUT DU POULET, co-réalisé avec Chiara Malta, Sébastien Laudenbach s’attaque à un monument de la culture populaire avec le personnage de Carmen. Si la plus envoûtante des gitanes de Séville est bien le centre de gravité de l’intrigue, c’est la bande d’enfants qui l’entoure, et l’admire au passage, qui en constitue le moteur. Belle manière de remettre au goût du jour cette tragédie que de la décentrer et de leur laisser la place pour en dénouer les fils. L’audace graphique et l’irrévérence qui sont la marque du cinéaste font merveille. C’est un grand film pour les enfants et c’est aussi un hommage bienvenu à la liberté incarnée dans ce personnage féminin iconique. Imaginé par Prosper Mérimée puis sublimé en musique par Georges Bizet au cours du XIXème siècle, l’oiseau rebelle se repaie une jeunesse sous les couleurs chaudes de Laudenbach.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/spvwadzp-433x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/carmen-loiseau-rebelle-1.png",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776563b3a93891dd42b0c2e9f0900398c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036631&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2026-12-29-1415"
-    },
-    {
-     "date": "2026-12-29",
-     "heure": "18:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036672&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2026-12-29-1830"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036693&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2026-12-30-1400"
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "15:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036743&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2027-01-01-1500"
-    },
-    {
-     "date": "2027-01-06",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036813&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2027-01-06-1400"
-    },
-    {
-     "date": "2027-01-09",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036822&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2027-01-09-1415"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2027-01-31-1100"
-    }
-   ],
-   "titre": "Carmen, l’oiseau rebelle",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "jeune-public"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "le-noel-dernest-et-celestine",
-   "url": "https://atalante-cinema.org/film/le-noel-dernest-et-celestine/",
-   "titreFiche": "LE NOËL D'ERNEST ET CÉLESTINE",
-   "pays": "FRANCE",
-   "annee": "2026",
-   "duree": "1h11",
-   "realisateur": "Aurélie Raphaël",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… Les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant !",
-   "avis": "C’est toujours un plaisir de retrouver sur grand écran ce duo emblématique créé par la formidable autrice Gabrielle Vincent il y a maintenant plus de 40 ans. Et on est gâté avec toutes ces nouvelles aventures aux saveurs de Noël. Avant ou après une tasse de chocolat chaud au bistro de l’Atalante, voilà la proposition parfaite pour la fin d’année !",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/27v4aw6x-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/le-noel-dernest-et-celestine-1.png",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656e95a938bcd940a6c3cac19b5c98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-29",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRTS47I#showsession?id=emsx054100036919&ps=EMS0541",
-     "passee": false,
-     "id": "le-noel-dernest-et-celestine-2026-12-29-1100"
-    }
-   ],
-   "titre": "Le Noël d’Ernest et Célestine",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "jeune-public"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
@@ -1150,6 +528,26 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036685&ps=EMS0541",
      "passee": false,
      "id": "les-coeurs-affames-2026-12-30-2045"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "11:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036921&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2026-12-31-1100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
+     "passee": false,
+     "id": "les-coeurs-affames-2026-12-31-1630"
     },
     {
      "date": "2027-01-01",
@@ -1390,32 +788,12 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036884&ps=EMS0541",
      "passee": false,
      "id": "les-coeurs-affames-2027-01-19-1615"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "11:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036921&ps=EMS0541",
-     "passee": false,
-     "id": "les-coeurs-affames-2027-01-31-1100"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
-     "passee": false,
-     "id": "les-coeurs-affames-2027-01-31-1630"
     }
    ],
    "titre": "Les Cœurs affamés",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
@@ -1458,6 +836,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036697&ps=EMS0541",
      "passee": false,
      "id": "the-last-pickpocket-in-new-york-2026-12-30-2100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "18:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
+     "passee": false,
+     "id": "the-last-pickpocket-in-new-york-2026-12-31-1830"
     },
     {
      "date": "2027-01-01",
@@ -1628,22 +1016,12 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036911&ps=EMS0541",
      "passee": false,
      "id": "the-last-pickpocket-in-new-york-2027-01-19-2045"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "18:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
-     "passee": false,
-     "id": "the-last-pickpocket-in-new-york-2027-01-31-1830"
     }
    ],
    "titre": "The last pickpocket in New York",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
@@ -1686,6 +1064,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036713&ps=EMS0541",
      "passee": false,
      "id": "9-temples-vers-le-ciel-2026-12-30-1815"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "17:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
+     "passee": false,
+     "id": "9-temples-vers-le-ciel-2026-12-31-1730"
     },
     {
      "date": "2027-01-01",
@@ -1786,22 +1174,12 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036881&ps=EMS0541",
      "passee": false,
      "id": "9-temples-vers-le-ciel-2027-01-18-1800"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "17:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
-     "passee": false,
-     "id": "9-temples-vers-le-ciel-2027-01-31-1730"
     }
    ],
    "titre": "9 Temples vers le ciel",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
@@ -1957,9 +1335,9 @@
     }
    ],
    "titre": "You Can See Everything",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
@@ -2035,9 +1413,9 @@
     }
    ],
    "titre": "Demain est un autre jour",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement",
+    "a-laffiche",
     "leffet-retro"
    ],
    "ajoute": "2026-12-17T19:42:49+00:00"
@@ -2081,9 +1459,9 @@
     }
    ],
    "titre": "Le temps des animaux",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement",
+    "a-laffiche",
     "jeune-public"
    ],
    "ajoute": "2026-12-17T19:42:49+00:00"
@@ -2117,6 +1495,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036712&ps=EMS0541",
      "passee": false,
      "id": "gruffalo-de-pere-en-fils-2026-12-30-1700"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
     },
     {
      "date": "2027-01-02",
@@ -2197,22 +1585,12 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036857&ps=EMS0541",
      "passee": false,
      "id": "gruffalo-de-pere-en-fils-2027-01-17-1645"
-    },
-    {
-     "date": "2027-01-31",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-31-1615"
     }
    ],
    "titre": "Gruffalo, de père en fils",
-   "section": "Prochainement à l'Atalante",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement",
+    "a-laffiche",
     "jeune-public"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
@@ -2246,6 +1624,16 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036711&ps=EMS0541",
      "passee": false,
      "id": "wildwood-la-prophetie-de-la-foret-2026-12-30-1100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
     },
     {
      "date": "2027-01-02",
@@ -2316,25 +1704,328 @@
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036907&ps=EMS0541",
      "passee": false,
      "id": "wildwood-la-prophetie-de-la-foret-2027-01-17-1400"
+    }
+   ],
+   "titre": "Wildwood la prophétie de la forêt",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "the-baltimorons-noel-a-baltimore",
+   "url": "https://atalante-cinema.org/film/the-baltimorons-noel-a-baltimore/",
+   "titreFiche": "THE BALTIMORONS – NOËL À BALTIMORE",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "1h40",
+   "realisateur": "Jay Duplass",
+   "acteurs": "Michael Strassner, Liz Larsen, Olivia Luccardi, Chris Strassner",
+   "distinctions": "",
+   "synopsis": "La veille de Noël, Cliff, humoriste qui se relève doucement d’une grosse dépression, se casse une dent. Il se rend chez Didi, dentiste de garde et fraîchement divorcée. Par un concours de circonstances, leur rencontre se transforme en odyssée urbaine dans les rues glacées de Baltimore. Entre rencontres improbables et aveux désarmants, Didi et Cliff font durer leur virée jusqu’au bout de la nuit.",
+   "avis": "C’est un film chaleureux et réconfortant comme un bon grog au coin du feu, et qui tombe à point nommé pour les fêtes. Jay Duplass et son acolyte Michael Strassner (également interprète principal aux côtés de la géniale Liz Larsen) nous ont concocté une comédie romantique pleine de charme, qui parlera aussi bien à ceux qui fuient « l’esprit de Noël », aux âmes esseulées et aux cœurs tendres. Avec une simplicité confondante qui laisse une belle place à l’improvisation, ils nous emmènent sillonner les rues de Baltimore aux côtés de ce duo formidablement attachant : Cliff, le « nounours » amateur de stand-up et Didi, la dentiste aux yeux pétillants. Un régal de drôlerie et de tendresse.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/553sxiag-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/the-baltimorons-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655193a938c7e44ca0dff9cbf55c98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036726&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-30-1600"
     },
     {
-     "date": "2027-01-31",
+     "date": "2026-12-31",
      "heure": "14:00",
      "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
      "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-31-1400"
+     "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "21:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036728&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-01-2100"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036729&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-02-1615"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036730&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-03-1415"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "21:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036731&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-05-2115"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036820&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-08-1630"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036827&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-10-2045"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "16:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036828&ps=EMS0541",
+     "passee": false,
+     "id": "the-baltimorons-noel-a-baltimore-2027-01-11-1600"
     }
    ],
-   "titre": "Wildwood la prophétie de la forêt",
-   "section": "Prochainement à l'Atalante",
+   "titre": "The Baltimorons – Noël à Baltimore",
+   "section": "A l'affiche en ce moment",
    "categories": [
-    "prochainement",
-    "jeune-public"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "everybody-digs-bill-evans",
+   "url": "https://atalante-cinema.org/film/everybody-digs-bill-evans/",
+   "titreFiche": "EVERYBODY DIGS BILL EVANS",
+   "pays": "ROYAUME-UNI",
+   "annee": "2026",
+   "duree": "1h42",
+   "realisateur": "Grant Gee",
+   "acteurs": "Anders Danielsen Lie, Bill Pullman, Laurie Metcalf",
+   "distinctions": "Festival International du film de Berlin - Ours d'Argent",
+   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l’enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer…\n\nTous publics, avec avertissement",
+   "avis": "Ce qui frappe de prime abord, c’est le noir et blanc profond, classieux, qui évoque le très beau LET’S GET LOST de Bruce Weber, sur un autre musicien de génie, le trompettiste Chet Baker. Mais la démarche de Grant Gee, bien que largement inspirée de la vie de Bill Evans, est bel et bien une fiction, qui nous plonge dans les méandres de la psyché du pianiste, avec élégance et mélancolie. L’un des beaux partis pris du film est d’avoir confié le rôle-titre à l’acteur norvégien Anders Danielsen Lie, apte à saisir la fragilité et la fébrilité du pianiste. A ses côtés, l’acteur Bill Pullman brille aussi dans le rôle du protecteur et musicien contrarié, dans l’ombre de son frère virtuose…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/0tyfs4dv-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/everybody-digs-bill-evans-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036738&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2026-12-30-1800"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036746&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2027-01-02-1415"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036753&ps=EMS0541",
+     "passee": false,
+     "id": "everybody-digs-bill-evans-2027-01-05-1700"
+    }
+   ],
+   "titre": "Everybody Digs Bill Evans",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "route-algericaine",
+   "url": "https://atalante-cinema.org/film/route-algericaine/",
+   "titreFiche": "ROUTE ALGÉRICAINE",
+   "pays": "ALGÉRIE",
+   "annee": "2026",
+   "duree": "1h48",
+   "realisateur": "Rabah Ameur-Zaïmeche",
+   "acteurs": "Slimane Dazi, Salim Ameur-Zaïmeche, Sofiane Saidi, Camelia Jordana",
+   "distinctions": "",
+   "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon de voyage, découvrent bientôt les deux hommes agonisants et leur portent secours…",
+   "avis": "Avec ROUTE ALGÉRiCAINE, road-movie suivant un parcours imprévisible et sinueux à travers le désert algérien, le cinéaste Rabah Ameur-Zaïmeche revient sur ses terres d’origines, déjà filmées dans BLED NUMBER ONE ou HiSTOiRE DE JUDAS. Dans ce territoire à explorer, où éclatent les couleurs comme dans une palette de peintre, deux quêtes se croisent, qui donnent l’occasion au cinéaste de relier son amour des hommes et de la solidarité à celui de la poésie, comme rarement dans son cinéma. Un film en forme de voyage initiatique, porté par une mise en scène attentive aux silences, aux mirages et à la lumière, et bercé par la musique magique de Sofiane Saidi, qui apparaît dans son propre rôle.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/phfw8o48-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/wn1ld.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776579a5a938acae73a398ccceb10b98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-01",
+     "heure": "18:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036742&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2027-01-01-1845"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036751&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2027-01-04-2030"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "19:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036752&ps=EMS0541",
+     "passee": false,
+     "id": "route-algericaine-2027-01-05-1900"
+    }
+   ],
+   "titre": "Route Algéricaine",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "carmen-loiseau-rebelle",
+   "url": "https://atalante-cinema.org/film/carmen-loiseau-rebelle/",
+   "titreFiche": "CARMEN, L'OISEAU REBELLE",
+   "pays": "FRANCE",
+   "annee": "2026",
+   "duree": "1h30",
+   "realisateur": "Sébastien Laudenbach",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
+   "avis": "Après LiNDA VEUT DU POULET, co-réalisé avec Chiara Malta, Sébastien Laudenbach s’attaque à un monument de la culture populaire avec le personnage de Carmen. Si la plus envoûtante des gitanes de Séville est bien le centre de gravité de l’intrigue, c’est la bande d’enfants qui l’entoure, et l’admire au passage, qui en constitue le moteur. Belle manière de remettre au goût du jour cette tragédie que de la décentrer et de leur laisser la place pour en dénouer les fils. L’audace graphique et l’irrévérence qui sont la marque du cinéaste font merveille. C’est un grand film pour les enfants et c’est aussi un hommage bienvenu à la liberté incarnée dans ce personnage féminin iconique. Imaginé par Prosper Mérimée puis sublimé en musique par Georges Bizet au cours du XIXème siècle, l’oiseau rebelle se repaie une jeunesse sous les couleurs chaudes de Laudenbach.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/spvwadzp-433x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/carmen-loiseau-rebelle-1.png",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776563b3a93891dd42b0c2e9f0900398c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036693&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-30-1400"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2026-12-31-1100"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "15:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036743&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-01-1500"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036813&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-06-1400"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036822&ps=EMS0541",
+     "passee": false,
+     "id": "carmen-loiseau-rebelle-2027-01-09-1415"
+    }
+   ],
+   "titre": "Carmen, l’oiseau rebelle",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
    "slug": "le-fils-ideal",

@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:gruffalo-de-pere-en-fils-2027-01-31-1615@seances-atalante
-DTSTAMP:20270131T151500Z
-DTSTART:20270131T151500Z
-DTEND:20270131T171500Z
+UID:gruffalo-de-pere-en-fils-2026-12-31-1615@seances-atalante
+DTSTAMP:20261231T151500Z
+DTSTART:20261231T151500Z
+DTEND:20261231T171500Z
 SUMMARY:🎬 Gruffalo\, de père en fils
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:Gruffalo\, de père en fils\nde Max Lang\, Jakob Schuh\, Johan

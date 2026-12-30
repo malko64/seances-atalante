@@ -4,10 +4,10 @@ PRODID:-//seances-perso//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:les-coeurs-affames-2027-01-31-1630@seances-atalante
-DTSTAMP:20270131T153000Z
-DTSTART:20270131T153000Z
-DTEND:20270131T171300Z
+UID:les-coeurs-affames-2026-12-31-1630@seances-atalante
+DTSTAMP:20261231T153000Z
+DTSTART:20261231T153000Z
+DTEND:20261231T171300Z
 SUMMARY:🎬 Les Cœurs affamés (VOST)
 LOCATION:Cinéma l'Atalante\, 3-5 quai Amiral Antoine Sala\, 64100 Bayonne
 DESCRIPTION:Les Cœurs affamés\nde Nanni Moretti\nBilletterie : https://w
