@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-30T06:11:38+00:00",
+ "misAJour": "2026-12-30T14:12:23+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -28,460 +28,6 @@
   }
  ],
  "films": [
-  {
-   "slug": "la-bola-negra-2",
-   "url": "https://atalante-cinema.org/film/la-bola-negra-2/",
-   "titreFiche": "LA BOLA NEGRA",
-   "pays": "ESPAGNE",
-   "annee": "2026",
-   "duree": "2h40",
-   "realisateur": "Javier Ambrossi, Javier Calvo",
-   "acteurs": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Lola Dueñas, Penelope Cruz",
-   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
-   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d’héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
-   "avis": "Quelle est cette mystérieuse “boule noire” ? Le duo des réalisateurs déjà pas mal connu par des séries notables s’est lancé dans une histoire fascinante, qui commence par quatre pages de l’œuvre éponyme et inachevée de Lorca et termine de nos jours en empruntant une narration à trois voix composant une œuvre d’une richesse démente. Car, oui, rares sont les films qui arrivent à introduire tellement d’éléments en traversant les époques et les lieux avec tant d’élégance et de finesse. Grâce au montage ingénieux nous sommes saisis par une histoire qui ne cesse de se compléter comme un puzzle aux mille morceaux éparpillés. Plutôt que d’essayer de vous résumer le film qui nous mènerait vers des raccourcis maladroits, nous préférons partager une réflexion : LA BOLA NEGRA nous parle de l’arrivée des ténèbres et des plaies ouvertes qu’elles laissent sur leur passage ; mais aussi de la lumière qui ne s’éteint pas même dans l’obscurité la plus totale.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/vh6kpnia-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/la-bola-negra-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656099a93885d56da79feaeeae0398c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-30",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036673&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-30-1045"
-    },
-    {
-     "date": "2026-12-30",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036674&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-30-1745"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-31-1045"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2026-12-31-1415"
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036676&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-01-2015"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036677&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-02-1745"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036678&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-03-1430"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "19:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036679&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-03-1945"
-    },
-    {
-     "date": "2027-01-04",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036680&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-04-1415"
-    },
-    {
-     "date": "2027-01-04",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036681&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-04-1715"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036682&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-05-1430"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036683&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-05-2000"
-    },
-    {
-     "date": "2027-01-06",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036790&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-06-1745"
-    },
-    {
-     "date": "2027-01-07",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036754&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-07-1715"
-    },
-    {
-     "date": "2027-01-08",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036755&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-08-2000"
-    },
-    {
-     "date": "2027-01-09",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036756&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-09-1745"
-    },
-    {
-     "date": "2027-01-10",
-     "heure": "10:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036757&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-10-1045"
-    },
-    {
-     "date": "2027-01-11",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036758&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-11-1430"
-    },
-    {
-     "date": "2027-01-13",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036834&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-13-1715"
-    },
-    {
-     "date": "2027-01-14",
-     "heure": "20:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036835&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-14-2000"
-    },
-    {
-     "date": "2027-01-15",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036836&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-15-1430"
-    },
-    {
-     "date": "2027-01-17",
-     "heure": "13:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036837&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-17-1345"
-    },
-    {
-     "date": "2027-01-18",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036838&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-18-1430"
-    },
-    {
-     "date": "2027-01-19",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036839&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-19-1430"
-    }
-   ],
-   "titre": "La Bola Negra",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
-  {
-   "slug": "une-famille-de-singapour",
-   "url": "https://atalante-cinema.org/film/une-famille-de-singapour/",
-   "titreFiche": "UNE FAMILLE DE SINGAPOUR",
-   "pays": "SINGAPOUR",
-   "annee": "2026",
-   "duree": "2h37",
-   "realisateur": "Anthony Chen",
-   "acteurs": "Yeo Yann Yann, Koh Jia Ler, Regene Lim, Andi Lim",
-   "distinctions": "",
-   "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille…\n\nTous publics, avec avertissement",
-   "avis": "On avait déjà beaucoup aimé iLO iLO et WET SEASON, les précédents films d’Anthony Chen qui exploraient avec finesse les liens familiaux. Avec ce nouveau film choral d’une ampleur inédite, il propose une foisonnante et attachante chronique familiale, mais aussi un portrait plus vaste de cette cité-Etat qu’est Singapour. Tout en se déployant dans le temps et nous laissant apprécier l’évolution de ses personnages, le récit ne manque pas de péripéties et de bifurcations, et Anthony Chen observe avec autant de lucidité que d’empathie une société où l’ascension sociale tient davantage du mirage que de la promesse. Mention spéciale au personnage de Bee Hwa, « Tiger Beer », interprétée par Yann Yann Yeo et visage familier du cinéma d’Anthony Chen, formidable de gouaille et de générosité…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/lj9jgw6x-434x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/une-famille-de-singapour-2.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655f98a938b2ad5acbc0eabda80b98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-30",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036705&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-30-1400"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2026-12-31-1715"
-    },
-    {
-     "date": "2027-01-01",
-     "heure": "15:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036695&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-01-1515"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "18:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036706&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-02-1800"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036707&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-03-1400"
-    },
-    {
-     "date": "2027-01-04",
-     "heure": "17:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036708&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-04-1745"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036709&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-05-2015"
-    },
-    {
-     "date": "2027-01-07",
-     "heure": "14:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036792&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-07-1430"
-    },
-    {
-     "date": "2027-01-08",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036777&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-08-1700"
-    },
-    {
-     "date": "2027-01-11",
-     "heure": "16:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036800&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-11-1645"
-    },
-    {
-     "date": "2027-01-12",
-     "heure": "14:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-12-1415"
-    }
-   ],
-   "titre": "Une famille de Singapour",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
-  {
-   "slug": "je-vois-des-immeubles-tomber-comme-la-foudre",
-   "url": "https://atalante-cinema.org/film/je-vois-des-immeubles-tomber-comme-la-foudre/",
-   "titreFiche": "JE VOIS DES IMMEUBLES TOMBER COMME LA FOUDRE",
-   "pays": "ROYAUME-UNI",
-   "annee": "2026",
-   "duree": "1h49",
-   "realisateur": "Clio Barnard",
-   "acteurs": "Anthony Boyle, Lola Petticrew, Joe Cole, Daryl McCormack",
-   "distinctions": "Festival de Cannes 2026 - Prix du Public à la Quinzaine des Cinéastes",
-   "synopsis": "Cinq amis. Cinq vies. D’innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd’hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface…",
-   "avis": "Il y a d’abord ce titre, magnifique, que viennent documenter les visions de bâtiments détruits, dans ce très populaire quartier de Birmingham où ont grandi les protagonistes. Cette nostalgie du passé et d’une vie collective vient irriguer tout le film de Clio Barnard, qui est pourtant aussi un film d’une grande vitalité. Vitalité de la jeunesse incarnée par une incroyable bande d’acteurs qui donne corps à cette chronique sociale à l’anglaise, dans le sillage du très beau LE GÉANT ÉGOïSTE signé par la même réalisatrice en 2013. Entre fêtes et désillusions, Clio Barnard saisit le quotidien de ces personnages avec une grande empathie, en sachant parfaitement exacerber le tourbillon d’émotions qui traverse chacun…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/vtar0zh2-1-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/je-vois-des-immeubles-tomber-comme-la-foudre-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2027-01-03",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036720&ps=EMS0541",
-     "passee": false,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2027-01-03-2030"
-    },
-    {
-     "date": "2027-01-05",
-     "heure": "16:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036725&ps=EMS0541",
-     "passee": false,
-     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2027-01-05-1615"
-    }
-   ],
-   "titre": "Je vois des immeubles tomber comme la foudre",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche"
-   ],
-   "ajoute": "2026-12-03T19:56:57+00:00"
-  },
   {
    "slug": "les-coeurs-affames",
    "url": "https://atalante-cinema.org/film/les-coeurs-affames/",
@@ -824,7 +370,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036737&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-last-pickpocket-in-new-york-2026-12-30-1415"
     },
     {
@@ -1052,7 +598,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036739&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "9-temples-vers-le-ciel-2026-12-30-1100"
     },
     {
@@ -1342,375 +888,408 @@
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
   {
-   "slug": "demain-est-un-autre-jour",
-   "url": "https://atalante-cinema.org/film/demain-est-un-autre-jour/",
-   "titreFiche": "DEMAIN EST UN AUTRE JOUR",
-   "pays": "ÉTATS-UNIS",
-   "annee": "1956",
-   "duree": "1h24",
-   "realisateur": "Douglas Sirk",
-   "acteurs": "Barbara Stanwyck, Fred MacMurray, Joan Bennett",
-   "distinctions": "",
-   "synopsis": "Le riche propriétaire d’une fabrique de jouets retrouve son amour de jeunesse et cette rencontre remet en question son mariage, sa vie familiale et toute son existence bourgeoise…",
-   "avis": "Le mélodrame hollywoodien est pour toujours lié à Douglas Sirk. Entre ses deux chefs-d’œuvre en Technicolor, TOUT CE QUE LE CiEL PERMET (1955) et ÉCRiT SUR DU VENT (1956), s’était glissée une perle en noir et blanc, DEMAiN EST UN AUTRE JOUR, invisible depuis trente ans. Ancré dans la banalité d’intérieurs domestiques, le film s’écarte de la flamboyance habituelle pour livrer un de ces récits cruels dont le cinéaste des bonheurs impossibles a le secret…",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/59552t99-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/demain-est-un-autre-jour-1.jpg",
+   "slug": "la-bola-negra-2",
+   "url": "https://atalante-cinema.org/film/la-bola-negra-2/",
+   "titreFiche": "LA BOLA NEGRA",
+   "pays": "ESPAGNE",
+   "annee": "2026",
+   "duree": "2h40",
+   "realisateur": "Javier Ambrossi, Javier Calvo",
+   "acteurs": "Guitarricadelafuente, Miguel Bernardeau, Carlos González, Lola Dueñas, Penelope Cruz",
+   "distinctions": "Festival de Cannes 2026 - Prix de la mise en scène",
+   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d’héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
+   "avis": "Quelle est cette mystérieuse “boule noire” ? Le duo des réalisateurs déjà pas mal connu par des séries notables s’est lancé dans une histoire fascinante, qui commence par quatre pages de l’œuvre éponyme et inachevée de Lorca et termine de nos jours en empruntant une narration à trois voix composant une œuvre d’une richesse démente. Car, oui, rares sont les films qui arrivent à introduire tellement d’éléments en traversant les époques et les lieux avec tant d’élégance et de finesse. Grâce au montage ingénieux nous sommes saisis par une histoire qui ne cesse de se compléter comme un puzzle aux mille morceaux éparpillés. Plutôt que d’essayer de vous résumer le film qui nous mènerait vers des raccourcis maladroits, nous préférons partager une réflexion : LA BOLA NEGRA nous parle de l’arrivée des ténèbres et des plaies ouvertes qu’elles laissent sur leur passage ; mais aussi de la lumière qui ne s’éteint pas même dans l’obscurité la plus totale.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/vh6kpnia-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/la-bola-negra-1.jpg",
    "bandeAnnonce": {
     "type": "mp4",
-    "url": "${url}"
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377656099a93885d56da79feaeeae0398c6.mp4"
    },
    "evenements": [],
    "seances": [
     {
+     "date": "2026-12-30",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036673&ps=EMS0541",
+     "passee": true,
+     "id": "la-bola-negra-2-2026-12-30-1045"
+    },
+    {
+     "date": "2026-12-30",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036674&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-30-1745"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-31-1045"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2026-12-31-1415"
+    },
+    {
      "date": "2027-01-01",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036676&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-01-2015"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036677&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-02-1745"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036678&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-03-1430"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "19:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036679&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-03-1945"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "14:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036680&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-04-1415"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036681&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-04-1715"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036682&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-05-1430"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036683&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-05-2000"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036790&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-06-1745"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036754&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-07-1715"
+    },
+    {
+     "date": "2027-01-08",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036755&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-08-2000"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036756&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-09-1745"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "10:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036757&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-10-1045"
+    },
+    {
+     "date": "2027-01-11",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036758&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-11-1430"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036834&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-13-1715"
+    },
+    {
+     "date": "2027-01-14",
+     "heure": "20:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036835&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-14-2000"
+    },
+    {
+     "date": "2027-01-15",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036836&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-15-1430"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "13:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036837&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-17-1345"
+    },
+    {
+     "date": "2027-01-18",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036838&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-18-1430"
+    },
+    {
+     "date": "2027-01-19",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036839&ps=EMS0541",
+     "passee": false,
+     "id": "la-bola-negra-2-2027-01-19-1430"
+    }
+   ],
+   "titre": "La Bola Negra",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "une-famille-de-singapour",
+   "url": "https://atalante-cinema.org/film/une-famille-de-singapour/",
+   "titreFiche": "UNE FAMILLE DE SINGAPOUR",
+   "pays": "SINGAPOUR",
+   "annee": "2026",
+   "duree": "2h37",
+   "realisateur": "Anthony Chen",
+   "acteurs": "Yeo Yann Yann, Koh Jia Ler, Regene Lim, Andi Lim",
+   "distinctions": "",
+   "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille…\n\nTous publics, avec avertissement",
+   "avis": "On avait déjà beaucoup aimé iLO iLO et WET SEASON, les précédents films d’Anthony Chen qui exploraient avec finesse les liens familiaux. Avec ce nouveau film choral d’une ampleur inédite, il propose une foisonnante et attachante chronique familiale, mais aussi un portrait plus vaste de cette cité-Etat qu’est Singapour. Tout en se déployant dans le temps et nous laissant apprécier l’évolution de ses personnages, le récit ne manque pas de péripéties et de bifurcations, et Anthony Chen observe avec autant de lucidité que d’empathie une société où l’ascension sociale tient davantage du mirage que de la promesse. Mention spéciale au personnage de Bee Hwa, « Tiger Beer », interprétée par Yann Yann Yeo et visage familier du cinéma d’Anthony Chen, formidable de gouaille et de générosité…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/lj9jgw6x-434x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/une-famille-de-singapour-2.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377655f98a938b2ad5acbc0eabda80b98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036705&ps=EMS0541",
+     "passee": true,
+     "id": "une-famille-de-singapour-2026-12-30-1400"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "17:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2026-12-31-1715"
+    },
+    {
+     "date": "2027-01-01",
+     "heure": "15:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036695&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-01-1515"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "18:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036706&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-02-1800"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036707&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-03-1400"
+    },
+    {
+     "date": "2027-01-04",
+     "heure": "17:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036708&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-04-1745"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "20:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036709&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-05-2015"
+    },
+    {
+     "date": "2027-01-07",
+     "heure": "14:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036792&ps=EMS0541",
+     "passee": false,
+     "id": "une-famille-de-singapour-2027-01-07-1430"
+    },
+    {
+     "date": "2027-01-08",
      "heure": "17:00",
      "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036744&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036777&ps=EMS0541",
      "passee": false,
-     "id": "demain-est-un-autre-jour-2027-01-01-1700"
+     "id": "une-famille-de-singapour-2027-01-08-1700"
     },
     {
-     "date": "2027-01-02",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036745&ps=EMS0541",
-     "passee": false,
-     "id": "demain-est-un-autre-jour-2027-01-02-1815"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "20:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036747&ps=EMS0541",
-     "passee": false,
-     "id": "demain-est-un-autre-jour-2027-01-03-2045"
-    },
-    {
-     "date": "2027-01-10",
+     "date": "2027-01-11",
      "heure": "16:45",
      "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036826&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036800&ps=EMS0541",
      "passee": false,
-     "id": "demain-est-un-autre-jour-2027-01-10-1645"
+     "id": "une-famille-de-singapour-2027-01-11-1645"
     },
     {
      "date": "2027-01-12",
-     "heure": "16:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036804&ps=EMS0541",
-     "passee": false,
-     "id": "demain-est-un-autre-jour-2027-01-12-1630"
-    }
-   ],
-   "titre": "Demain est un autre jour",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "leffet-retro"
-   ],
-   "ajoute": "2026-12-17T19:42:49+00:00"
-  },
-  {
-   "slug": "le-temps-des-animaux",
-   "url": "https://atalante-cinema.org/film/le-temps-des-animaux/",
-   "titreFiche": "LE TEMPS DES ANIMAUX",
-   "pays": "FRANCE",
-   "annee": "2027",
-   "duree": "1h24",
-   "realisateur": "Vincent Chabloz",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Depuis l’enfance, Vincent Chabloz nourrit une passion profonde pour Derborence, une vallée des Alpes, majestueuse et marquée par son histoire. Le cinéaste animalier nous invite à découvrir ce territoire exceptionnel à travers ceux qui l’habitent toute l’année : renards, chamois, chouettes, hermines, hirondelles de rochers, et toute la faune sauvage. Un voyage tendre et émerveillé qui célèbre la beauté du vivant et rappelle la nécessité de protéger le monde fragile auquel nous appartenons.",
-   "avis": "",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/8nwcjrsl-478x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/visuel-le-temps-des-animaux-3.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776575a7a93890d64eabc0d7eaaf7298c6.mp4"
-   },
-   "evenements": [
-    {
-     "titre": "Avant-première !",
-     "texte": "",
-     "quand": "dimanche 3 janvier 17:00",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx054100036722&ps=EMS0541"
-    }
-   ],
-   "seances": [
-    {
-     "date": "2027-01-03",
-     "heure": "17:00",
-     "version": "",
-     "info": "",
-     "evenement": "Avant-première !",
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx054100036722&ps=EMS0541",
-     "passee": false,
-     "id": "le-temps-des-animaux-2027-01-03-1700"
-    }
-   ],
-   "titre": "Le temps des animaux",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "jeune-public"
-   ],
-   "ajoute": "2026-12-17T19:42:49+00:00"
-  },
-  {
-   "slug": "gruffalo-de-pere-en-fils",
-   "url": "https://atalante-cinema.org/film/gruffalo-de-pere-en-fils/",
-   "titreFiche": "GRUFFALO, DE PÈRE EN FILS",
-   "pays": "ROYAUME-UNI",
-   "annee": "2026",
-   "duree": "53 min",
-   "realisateur": "Max Lang, Jakob Schuh, Johannes Weiland, Uwe Heidschötter",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Une petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?\n\nSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !",
-   "avis": "Réunis opportunément au sein d’un seul et même programme, les Gruffalo, père et fils, vous enchanteront pour ce début d’année !",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/fy3dqzh2-433x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/gruffalo-de-pere-en-fils-1.jpg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654192a938a7d35bb9c7e3eb9b7e98c6.mp4"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-30",
-     "heure": "17:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036712&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2026-12-30-1700"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
-    },
-    {
-     "date": "2027-01-02",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036719&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-02-1645"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036748&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-03-1615"
-    },
-    {
-     "date": "2027-01-06",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036791&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-06-1630"
-    },
-    {
-     "date": "2027-01-09",
-     "heure": "16:30",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036778&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-09-1630"
-    },
-    {
-     "date": "2027-01-10",
-     "heure": "16:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036935&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-10-1615"
-    },
-    {
-     "date": "2027-01-13",
-     "heure": "17:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036898&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-13-1700"
-    },
-    {
-     "date": "2027-01-16",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036856&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-16-1645"
-    },
-    {
-     "date": "2027-01-17",
-     "heure": "16:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036857&ps=EMS0541",
-     "passee": false,
-     "id": "gruffalo-de-pere-en-fils-2027-01-17-1645"
-    }
-   ],
-   "titre": "Gruffalo, de père en fils",
-   "section": "A l'affiche en ce moment",
-   "categories": [
-    "a-laffiche",
-    "jeune-public"
-   ],
-   "ajoute": "2026-12-17T12:58:13+00:00"
-  },
-  {
-   "slug": "wildwood-la-prophetie-de-la-foret",
-   "url": "https://atalante-cinema.org/film/wildwood-la-prophetie-de-la-foret/",
-   "titreFiche": "WILDWOOD LA PROPHÉTIE DE LA FORÊT",
-   "pays": "ÉTATS-UNIS",
-   "annee": "2026",
-   "duree": "2h11",
-   "realisateur": "Travis Knight",
-   "acteurs": "",
-   "distinctions": "",
-   "synopsis": "Portland, nord-est des États-Unis. Prue est une jeune adolescente rebelle : malgré l’interdiction de ses parents de sortir son petit frère surprotégé, elle part en balade avec lui ! Cette joyeuse sortie vire malheureusement au drame, et entraîne l’intrépide Prue, accompagnée de Curtis, son camarade plus timoré, dans une forêt mystérieuse, aux confins du monde réel, où bien des aventures les attendent…",
-   "avis": "Les studios d’animation Laika se sont établi une solide réputation en quelques titres dont CORALiNE ou KUBO. Avec ce dernier opus, on embarque pour une épopée ébouriffante, à la fois intime et pleine de fougue. Ce conte initiatique est peuplé de personnages étonnants, parfois drôles, parfois terrifiants, toujours inattendus. En suivant Prue et Curtis, nous découvrons un monde fascinant où se jouent et se déjouent tragédies, sortilèges et secrets. Le film frappe par sa beauté visuelle : ses décors somptueux, ses lumières magnifiant le clair-obscur, ses personnages expressifs et sa mise en scène virevoltante. Difficile parfois de croire qu’il s’agit bien d’une animation en stop motion, avec des marionnettes animées image par image, tant la fluidité et la densité des séquences repoussent les limites de cette technique.",
-   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/7ndbmm2w-487x650.jpg",
-   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/wildwood-3-e1797513487511.jpeg",
-   "bandeAnnonce": {
-    "type": "mp4",
-    "url": "${url}"
-   },
-   "evenements": [],
-   "seances": [
-    {
-     "date": "2026-12-30",
-     "heure": "11:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036711&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2026-12-30-1100"
-    },
-    {
-     "date": "2026-12-31",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
-    },
-    {
-     "date": "2027-01-02",
      "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036718&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-02-1415"
-    },
-    {
-     "date": "2027-01-03",
-     "heure": "10:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036749&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-03-1045"
-    },
-    {
-     "date": "2027-01-06",
-     "heure": "14:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036788&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-06-1400"
-    },
-    {
-     "date": "2027-01-09",
-     "heure": "14:00",
      "version": "VOST",
      "info": "",
      "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036797&ps=EMS0541",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036833&ps=EMS0541",
      "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-09-1400"
-    },
-    {
-     "date": "2027-01-10",
-     "heure": "13:45",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036824&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-10-1345"
-    },
-    {
-     "date": "2027-01-13",
-     "heure": "14:15",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036896&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-13-1415"
-    },
-    {
-     "date": "2027-01-17",
-     "heure": "14:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036907&ps=EMS0541",
-     "passee": false,
-     "id": "wildwood-la-prophetie-de-la-foret-2027-01-17-1400"
+     "id": "une-famille-de-singapour-2027-01-12-1415"
     }
    ],
-   "titre": "Wildwood la prophétie de la forêt",
+   "titre": "Une famille de Singapour",
    "section": "A l'affiche en ce moment",
    "categories": [
-    "a-laffiche",
-    "jeune-public"
+    "a-laffiche"
    ],
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
@@ -1891,6 +1470,54 @@
    "ajoute": "2026-12-17T12:58:13+00:00"
   },
   {
+   "slug": "je-vois-des-immeubles-tomber-comme-la-foudre",
+   "url": "https://atalante-cinema.org/film/je-vois-des-immeubles-tomber-comme-la-foudre/",
+   "titreFiche": "JE VOIS DES IMMEUBLES TOMBER COMME LA FOUDRE",
+   "pays": "ROYAUME-UNI",
+   "annee": "2026",
+   "duree": "1h49",
+   "realisateur": "Clio Barnard",
+   "acteurs": "Anthony Boyle, Lola Petticrew, Joe Cole, Daryl McCormack",
+   "distinctions": "Festival de Cannes 2026 - Prix du Public à la Quinzaine des Cinéastes",
+   "synopsis": "Cinq amis. Cinq vies. D’innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd’hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface…",
+   "avis": "Il y a d’abord ce titre, magnifique, que viennent documenter les visions de bâtiments détruits, dans ce très populaire quartier de Birmingham où ont grandi les protagonistes. Cette nostalgie du passé et d’une vie collective vient irriguer tout le film de Clio Barnard, qui est pourtant aussi un film d’une grande vitalité. Vitalité de la jeunesse incarnée par une incroyable bande d’acteurs qui donne corps à cette chronique sociale à l’anglaise, dans le sillage du très beau LE GÉANT ÉGOïSTE signé par la même réalisatrice en 2013. Entre fêtes et désillusions, Clio Barnard saisit le quotidien de ces personnages avec une grande empathie, en sachant parfaitement exacerber le tourbillon d’émotions qui traverse chacun…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/11/vtar0zh2-1-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/11/je-vois-des-immeubles-tomber-comme-la-foudre-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-03",
+     "heure": "20:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036720&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2027-01-03-2030"
+    },
+    {
+     "date": "2027-01-05",
+     "heure": "16:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRIVIW9#showsession?id=emsx054100036725&ps=EMS0541",
+     "passee": false,
+     "id": "je-vois-des-immeubles-tomber-comme-la-foudre-2027-01-05-1615"
+    }
+   ],
+   "titre": "Je vois des immeubles tomber comme la foudre",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche"
+   ],
+   "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
    "slug": "route-algericaine",
    "url": "https://atalante-cinema.org/film/route-algericaine/",
    "titreFiche": "ROUTE ALGÉRICAINE",
@@ -1949,6 +1576,131 @@
    "ajoute": "2026-12-03T19:56:57+00:00"
   },
   {
+   "slug": "demain-est-un-autre-jour",
+   "url": "https://atalante-cinema.org/film/demain-est-un-autre-jour/",
+   "titreFiche": "DEMAIN EST UN AUTRE JOUR",
+   "pays": "ÉTATS-UNIS",
+   "annee": "1956",
+   "duree": "1h24",
+   "realisateur": "Douglas Sirk",
+   "acteurs": "Barbara Stanwyck, Fred MacMurray, Joan Bennett",
+   "distinctions": "",
+   "synopsis": "Le riche propriétaire d’une fabrique de jouets retrouve son amour de jeunesse et cette rencontre remet en question son mariage, sa vie familiale et toute son existence bourgeoise…",
+   "avis": "Le mélodrame hollywoodien est pour toujours lié à Douglas Sirk. Entre ses deux chefs-d’œuvre en Technicolor, TOUT CE QUE LE CiEL PERMET (1955) et ÉCRiT SUR DU VENT (1956), s’était glissée une perle en noir et blanc, DEMAiN EST UN AUTRE JOUR, invisible depuis trente ans. Ancré dans la banalité d’intérieurs domestiques, le film s’écarte de la flamboyance habituelle pour livrer un de ces récits cruels dont le cinéaste des bonheurs impossibles a le secret…",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/59552t99-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/demain-est-un-autre-jour-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2027-01-01",
+     "heure": "17:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036744&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-01-1700"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "18:15",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036745&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-02-1815"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "20:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036747&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-03-2045"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "16:45",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036826&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-10-1645"
+    },
+    {
+     "date": "2027-01-12",
+     "heure": "16:30",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036804&ps=EMS0541",
+     "passee": false,
+     "id": "demain-est-un-autre-jour-2027-01-12-1630"
+    }
+   ],
+   "titre": "Demain est un autre jour",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "leffet-retro"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
+   "slug": "le-temps-des-animaux",
+   "url": "https://atalante-cinema.org/film/le-temps-des-animaux/",
+   "titreFiche": "LE TEMPS DES ANIMAUX",
+   "pays": "FRANCE",
+   "annee": "2027",
+   "duree": "1h24",
+   "realisateur": "Vincent Chabloz",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Depuis l’enfance, Vincent Chabloz nourrit une passion profonde pour Derborence, une vallée des Alpes, majestueuse et marquée par son histoire. Le cinéaste animalier nous invite à découvrir ce territoire exceptionnel à travers ceux qui l’habitent toute l’année : renards, chamois, chouettes, hermines, hirondelles de rochers, et toute la faune sauvage. Un voyage tendre et émerveillé qui célèbre la beauté du vivant et rappelle la nécessité de protéger le monde fragile auquel nous appartenons.",
+   "avis": "",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/8nwcjrsl-478x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/visuel-le-temps-des-animaux-3.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b3776575a7a93890d64eabc0d7eaaf7298c6.mp4"
+   },
+   "evenements": [
+    {
+     "titre": "Avant-première !",
+     "texte": "",
+     "quand": "dimanche 3 janvier 17:00",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx054100036722&ps=EMS0541"
+    }
+   ],
+   "seances": [
+    {
+     "date": "2027-01-03",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": "Avant-première !",
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRW2LHH#showsession?id=emsx054100036722&ps=EMS0541",
+     "passee": false,
+     "id": "le-temps-des-animaux-2027-01-03-1700"
+    }
+   ],
+   "titre": "Le temps des animaux",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-17T19:42:49+00:00"
+  },
+  {
    "slug": "carmen-loiseau-rebelle",
    "url": "https://atalante-cinema.org/film/carmen-loiseau-rebelle/",
    "titreFiche": "CARMEN, L'OISEAU REBELLE",
@@ -1975,7 +1727,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036693&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-30-1400"
     },
     {
@@ -2026,6 +1778,254 @@
     "jeune-public"
    ],
    "ajoute": "2026-12-03T19:56:57+00:00"
+  },
+  {
+   "slug": "gruffalo-de-pere-en-fils",
+   "url": "https://atalante-cinema.org/film/gruffalo-de-pere-en-fils/",
+   "titreFiche": "GRUFFALO, DE PÈRE EN FILS",
+   "pays": "ROYAUME-UNI",
+   "annee": "2026",
+   "duree": "53 min",
+   "realisateur": "Max Lang, Jakob Schuh, Johannes Weiland, Uwe Heidschötter",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Une petite souris se promène dans un bois très sombre. Elle rencontre un renard, un hibou et un serpent qui la trouvent bien appétissante et l’invitent chacun leur tour à déjeuner dans leur demeure. Mais la petite souris, très maligne, prétexte un rendez-vous avec… un Gruffalo ! Mais au fait, c’est quoi un Gruffalo ?\n\nSon papa l’a averti : en aucun cas, le Petit Gruffalo n’a le droit d’aller se promener seul dans les bois profonds. C’est bien trop dangereux ! Un animal rôde dans les parages… une créature terrifiante, gigantesque, aux yeux cruels et aux moustaches plus dures que l’acier. C’est la Grande Méchante Souris !",
+   "avis": "Réunis opportunément au sein d’un seul et même programme, les Gruffalo, père et fils, vous enchanteront pour ce début d’année !",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/fy3dqzh2-433x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/gruffalo-de-pere-en-fils-1.jpg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "https://trailers.imscine.com/sd/bbbc1d2ef825d671f7f9a0de1c95be15e42be2ddb740d5bf505984b377654192a938a7d35bb9c7e3eb9b7e98c6.mp4"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036712&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2026-12-30-1700"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036719&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-02-1645"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036748&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-03-1615"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "16:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036791&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-06-1630"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "16:30",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036778&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-09-1630"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "16:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036935&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-10-1615"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "17:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036898&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-13-1700"
+    },
+    {
+     "date": "2027-01-16",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036856&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-16-1645"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "16:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036857&ps=EMS0541",
+     "passee": false,
+     "id": "gruffalo-de-pere-en-fils-2027-01-17-1645"
+    }
+   ],
+   "titre": "Gruffalo, de père en fils",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
+  },
+  {
+   "slug": "wildwood-la-prophetie-de-la-foret",
+   "url": "https://atalante-cinema.org/film/wildwood-la-prophetie-de-la-foret/",
+   "titreFiche": "WILDWOOD LA PROPHÉTIE DE LA FORÊT",
+   "pays": "ÉTATS-UNIS",
+   "annee": "2026",
+   "duree": "2h11",
+   "realisateur": "Travis Knight",
+   "acteurs": "",
+   "distinctions": "",
+   "synopsis": "Portland, nord-est des États-Unis. Prue est une jeune adolescente rebelle : malgré l’interdiction de ses parents de sortir son petit frère surprotégé, elle part en balade avec lui ! Cette joyeuse sortie vire malheureusement au drame, et entraîne l’intrépide Prue, accompagnée de Curtis, son camarade plus timoré, dans une forêt mystérieuse, aux confins du monde réel, où bien des aventures les attendent…",
+   "avis": "Les studios d’animation Laika se sont établi une solide réputation en quelques titres dont CORALiNE ou KUBO. Avec ce dernier opus, on embarque pour une épopée ébouriffante, à la fois intime et pleine de fougue. Ce conte initiatique est peuplé de personnages étonnants, parfois drôles, parfois terrifiants, toujours inattendus. En suivant Prue et Curtis, nous découvrons un monde fascinant où se jouent et se déjouent tragédies, sortilèges et secrets. Le film frappe par sa beauté visuelle : ses décors somptueux, ses lumières magnifiant le clair-obscur, ses personnages expressifs et sa mise en scène virevoltante. Difficile parfois de croire qu’il s’agit bien d’une animation en stop motion, avec des marionnettes animées image par image, tant la fluidité et la densité des séquences repoussent les limites de cette technique.",
+   "affiche": "https://atalante-cinema.org/wp-content/uploads/2026/12/7ndbmm2w-487x650.jpg",
+   "image": "https://atalante-cinema.org/wp-content/uploads/2026/12/wildwood-3-e1797513487511.jpeg",
+   "bandeAnnonce": {
+    "type": "mp4",
+    "url": "${url}"
+   },
+   "evenements": [],
+   "seances": [
+    {
+     "date": "2026-12-30",
+     "heure": "11:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036711&ps=EMS0541",
+     "passee": true,
+     "id": "wildwood-la-prophetie-de-la-foret-2026-12-30-1100"
+    },
+    {
+     "date": "2026-12-31",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
+    },
+    {
+     "date": "2027-01-02",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036718&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-02-1415"
+    },
+    {
+     "date": "2027-01-03",
+     "heure": "10:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036749&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-03-1045"
+    },
+    {
+     "date": "2027-01-06",
+     "heure": "14:00",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036788&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-06-1400"
+    },
+    {
+     "date": "2027-01-09",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036797&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-09-1400"
+    },
+    {
+     "date": "2027-01-10",
+     "heure": "13:45",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036824&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-10-1345"
+    },
+    {
+     "date": "2027-01-13",
+     "heure": "14:15",
+     "version": "",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036896&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-13-1415"
+    },
+    {
+     "date": "2027-01-17",
+     "heure": "14:00",
+     "version": "VOST",
+     "info": "",
+     "evenement": null,
+     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036907&ps=EMS0541",
+     "passee": false,
+     "id": "wildwood-la-prophetie-de-la-foret-2027-01-17-1400"
+    }
+   ],
+   "titre": "Wildwood la prophétie de la forêt",
+   "section": "A l'affiche en ce moment",
+   "categories": [
+    "a-laffiche",
+    "jeune-public"
+   ],
+   "ajoute": "2026-12-17T12:58:13+00:00"
   },
   {
    "slug": "le-fils-ideal",
