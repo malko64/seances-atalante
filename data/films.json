@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-31T06:10:23+00:00",
+ "misAJour": "2026-12-31T14:25:37+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -62,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036921&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-coeurs-affames-2026-12-31-1100"
     },
     {
@@ -844,7 +844,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036923&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-31-1045"
     },
     {
@@ -854,7 +854,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036675&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2026-12-31-1415"
     },
     {
@@ -1220,7 +1220,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036727&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-baltimorons-noel-a-baltimore-2026-12-31-1400"
     },
     {
@@ -1607,7 +1607,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036920&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "carmen-loiseau-rebelle-2026-12-31-1100"
     },
     {
@@ -1795,7 +1795,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036922&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "wildwood-la-prophetie-de-la-foret-2026-12-31-1400"
     },
     {
