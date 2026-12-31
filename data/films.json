@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2026-12-31T14:25:37+00:00",
+ "misAJour": "2026-12-31T21:22:02+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -72,7 +72,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036714&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-coeurs-affames-2026-12-31-1630"
     },
     {
@@ -350,7 +350,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036698&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-last-pickpocket-in-new-york-2026-12-31-1830"
     },
     {
@@ -558,7 +558,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036740&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "9-temples-vers-le-ciel-2026-12-31-1730"
     },
     {
@@ -1092,7 +1092,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036694&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "une-famille-de-singapour-2026-12-31-1715"
     },
     {
@@ -1676,7 +1676,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036741&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "gruffalo-de-pere-en-fils-2026-12-31-1615"
     },
     {
