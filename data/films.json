@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2027-01-01T23:32:21+00:00",
+ "misAJour": "2027-01-02T05:59:41+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -55,16 +55,6 @@
     }
    ],
    "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "18:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036686&ps=EMS0541",
-     "passee": false,
-     "id": "les-coeurs-affames-2027-01-01-1815"
-    },
     {
      "date": "2027-01-02",
      "heure": "15:45",
@@ -324,16 +314,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2027-01-01",
-     "heure": "15:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036699&ps=EMS0541",
-     "passee": false,
-     "id": "the-last-pickpocket-in-new-york-2027-01-01-1515"
-    },
-    {
      "date": "2027-01-02",
      "heure": "14:00",
      "version": "VOST",
@@ -522,16 +502,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2027-01-01",
-     "heure": "20:30",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR2DFZA#showsession?id=emsx054100036716&ps=EMS0541",
-     "passee": false,
-     "id": "9-temples-vers-le-ciel-2027-01-01-2030"
-    },
-    {
      "date": "2027-01-03",
      "heure": "10:45",
      "version": "VOST",
@@ -649,16 +619,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "17:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036717&ps=EMS0541",
-     "passee": false,
-     "id": "you-can-see-everything-2027-01-01-1715"
-    },
     {
      "date": "2027-01-02",
      "heure": "20:00",
@@ -797,16 +757,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "20:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036676&ps=EMS0541",
-     "passee": false,
-     "id": "la-bola-negra-2-2027-01-01-2015"
-    },
     {
      "date": "2027-01-02",
      "heure": "17:45",
@@ -1026,16 +976,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2027-01-01",
-     "heure": "15:15",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036695&ps=EMS0541",
-     "passee": false,
-     "id": "une-famille-de-singapour-2027-01-01-1515"
-    },
-    {
      "date": "2027-01-02",
      "heure": "18:00",
      "version": "VOST",
@@ -1143,16 +1083,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "21:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036728&ps=EMS0541",
-     "passee": false,
-     "id": "the-baltimorons-noel-a-baltimore-2027-01-01-2100"
-    },
     {
      "date": "2027-01-02",
      "heure": "16:15",
@@ -1338,16 +1268,6 @@
    "evenements": [],
    "seances": [
     {
-     "date": "2027-01-01",
-     "heure": "18:45",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRWN1LD#showsession?id=emsx054100036742&ps=EMS0541",
-     "passee": false,
-     "id": "route-algericaine-2027-01-01-1845"
-    },
-    {
      "date": "2027-01-04",
      "heure": "20:30",
      "version": "VOST",
@@ -1395,16 +1315,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "17:00",
-     "version": "VOST",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036744&ps=EMS0541",
-     "passee": false,
-     "id": "demain-est-un-autre-jour-2027-01-01-1700"
-    },
     {
      "date": "2027-01-02",
      "heure": "18:15",
@@ -1520,16 +1430,6 @@
    },
    "evenements": [],
    "seances": [
-    {
-     "date": "2027-01-01",
-     "heure": "15:00",
-     "version": "",
-     "info": "",
-     "evenement": null,
-     "billetterie": "https://www.ticketingcine.com/EMS0541/FRPQB4Y#showsession?id=emsx054100036743&ps=EMS0541",
-     "passee": false,
-     "id": "carmen-loiseau-rebelle-2027-01-01-1500"
-    },
     {
      "date": "2027-01-06",
      "heure": "14:00",
