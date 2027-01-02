@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2027-01-02T05:59:41+00:00",
+ "misAJour": "2027-01-02T13:35:00+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -320,7 +320,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR5ZIQ2#showsession?id=emsx054100036696&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-last-pickpocket-in-new-york-2027-01-02-1400"
     },
     {
@@ -1178,7 +1178,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRW1OOC#showsession?id=emsx054100036746&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "everybody-digs-bill-evans-2027-01-02-1415"
     },
     {
@@ -1595,7 +1595,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR2OC88#showsession?id=emsx054100036718&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "wildwood-la-prophetie-de-la-foret-2027-01-02-1415"
     },
     {
