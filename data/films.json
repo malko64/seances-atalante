@@ -1,6 +1,6 @@
 {
  "source": "https://atalante-cinema.org/films/",
- "misAJour": "2027-01-02T13:35:00+00:00",
+ "misAJour": "2027-01-02T19:58:14+00:00",
  "categories": [
   {
    "id": "a-laffiche",
@@ -62,7 +62,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036687&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-coeurs-affames-2027-01-02-1545"
     },
     {
@@ -72,7 +72,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRMKHCA#showsession?id=emsx054100036688&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "les-coeurs-affames-2027-01-02-2045"
     },
     {
@@ -626,7 +626,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRLIETX#showsession?id=emsx054100036733&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "you-can-see-everything-2027-01-02-2000"
     },
     {
@@ -764,7 +764,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRI2R5U#showsession?id=emsx054100036677&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "la-bola-negra-2-2027-01-02-1745"
     },
     {
@@ -982,7 +982,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FR126EL#showsession?id=emsx054100036706&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "une-famille-de-singapour-2027-01-02-1800"
     },
     {
@@ -1090,7 +1090,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRNMJ5S#showsession?id=emsx054100036729&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "the-baltimorons-noel-a-baltimore-2027-01-02-1615"
     },
     {
@@ -1322,7 +1322,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRRPLPU#showsession?id=emsx054100036745&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "demain-est-un-autre-jour-2027-01-02-1815"
     },
     {
@@ -1486,7 +1486,7 @@
      "info": "",
      "evenement": null,
      "billetterie": "https://www.ticketingcine.com/EMS0541/FRYS0P2#showsession?id=emsx054100036719&ps=EMS0541",
-     "passee": false,
+     "passee": true,
      "id": "gruffalo-de-pere-en-fils-2027-01-02-1645"
     },
     {
